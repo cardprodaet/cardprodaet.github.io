@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каталог — Мясной дом Бородина</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;350;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div id="layout-top"></div>
+
+<section class="wrap" style="padding-top:clamp(22px,3vw,44px)">
+  <p class="xs"><a href="index.html">Главная</a> — Каталог</p>
+  <div class="between" style="margin-top:14px">
+    <div>
+      <h1 class="d2 serif">Каталог</h1>
+      <p class="sm mut" style="margin-top:8px">Показано <span id="cnt">18</span> из 168 позиций</p>
+    </div>
+    <div style="display:flex; gap:10px; flex-wrap:wrap">
+      <span class="chipf" style="border-color:var(--sand); background:var(--paper-2)">Без усилителей вкуса</span>
+      <span class="chipf" style="border-color:var(--sand); background:var(--paper-2)">Доставка сегодня</span>
+    </div>
+  </div>
+
+  <div class="toolbar">
+    <button class="chipf on" data-f="all">Все</button>
+    <button class="chipf" data-f="delic">Деликатесы</button>
+    <button class="chipf" data-f="kolb">Колбасы</button>
+    <button class="chipf" data-f="vet">Ветчины</button>
+    <button class="chipf" data-f="sos">Сосиски</button>
+    <button class="chipf" data-f="nar">Нарезки и наборы</button>
+    <div class="sortbox">
+      <label for="sort">Сортировка</label>
+      <select id="sort">
+        <option value="pop">по популярности</option>
+        <option value="asc">сначала дешевле</option>
+        <option value="desc">сначала дороже</option>
+      </select>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap" style="padding-top:clamp(24px,3vw,44px)">
+  <div class="row c4" data-grid="all"></div>
+  <div style="margin-top:clamp(34px,4vw,60px); text-align:center">
+    <button class="btn ghost"><span>Показать ещё 150 позиций</span></button>
+  </div>
+</section>
+
+<!-- Тёмный блок -->
+<section class="dark-blk">
+  <div class="split">
+    <div class="vis"><img src="https://images.unsplash.com/photo-1592228533283-d78f7c1cf453?auto=format&fit=crop&w=1600&q=85" alt="Холодный склад"></div>
+    <div class="txt">
+      <p class="ovl rv">Как мы храним и везём</p>
+      <h2 class="d2 serif rv dl1" style="margin-top:14px">Холодовая цепь<br>без единого разрыва</h2>
+      <p class="lead rv dl2" style="margin-top:20px; color:rgba(247,245,241,.78)">
+        Продукт не выходит из температурного коридора с момента упаковки до вашей двери.
+        Курьер везёт в термоконтейнере, межгород — рефрижератором с записью температуры.
+      </p>
+      <div class="spec">
+        <div class="rv dl2"><b>+2 °C</b><span>в пути</span></div>
+        <div class="rv dl3"><b>62</b><span>рефрижератора</span></div>
+        <div class="rv dl4"><b>12 ч</b><span>цех → полка</span></div>
+      </div>
+      <div class="rv dl4" style="margin-top:clamp(24px,3vw,40px)">
+        <a class="btn light" href="delivery.html"><span>Условия доставки</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap">
+  <div class="usp">
+    <div class="rv"><b>Свежесть 12 часов</b><p class="sm">От выхода из цеха до полки магазина.</p></div>
+    <div class="rv dl1"><b>Чистый состав</b><p class="sm">Без сои, ГМО, каррагинана и жидкого дыма.</p></div>
+    <div class="rv dl2"><b>Оплата при получении</b><p class="sm">Картой курьеру или онлайн — как удобнее.</p></div>
+    <div class="rv dl3"><b>Замена без споров</b><p class="sm">Не устроило — вернём деньги в течение суток.</p></div>
+  </div>
+</section>
+
+<div id="layout-foot"></div>
+
+<script src="assets/layout.js"></script>
+<script src="assets/shop.js"></script>
+</body>
+</html>

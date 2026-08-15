@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каталог — Мясной дом Бородина</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="cur"></div><div class="cur-d"></div>
+<div id="nav-root"></div>
+
+<section class="page-hero" style="min-height:60svh">
+  <div class="hero-bg" data-px="0.1">
+    <img src="https://images.unsplash.com/photo-1460122109654-7e46ab4fc9b9?auto=format&fit=crop&w=2400&q=88" alt="Деликатесы">
+  </div>
+  <div class="hero-in wrap">
+    <div class="crumb"><a href="index.html">Главная</a> — Каталог</div>
+    <h1 class="t-lg"><span class="mk"><span>Каталог продукции</span></span></h1>
+    <p class="lead rv d2" style="margin-top:26px">168 позиций в постоянной линейке. Цены указаны за килограмм, если не отмечено иное.</p>
+  </div>
+</section>
+
+<section class="sec tight">
+  <div class="wrap">
+    <div class="tabs rv">
+      <button class="tab on" data-filter="all">Все позиции</button>
+      <button class="tab" data-filter="delic">Деликатесы</button>
+      <button class="tab" data-filter="vet">Ветчины</button>
+      <button class="tab" data-filter="var">Варёные колбасы</button>
+      <button class="tab" data-filter="vk">Варёно-копчёные</button>
+      <button class="tab" data-filter="pk">Полукопчёные</button>
+      <button class="tab" data-filter="sos">Сосиски и сардельки</button>
+      <button class="tab" data-filter="nar">Нарезки</button>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="grid g4" style="gap:clamp(22px,2.4vw,44px)">
+
+      <a class="card rv" data-cat="delic" href="#">
+        <div class="m ir"><span class="tag">Выдержка 14 мес.</span><img src="https://images.unsplash.com/photo-1614473491229-17bf47b9e487?auto=format&fit=crop&w=900&q=85" alt="Хамон выдержанный"></div>
+        <div class="row"><h3>Хамон выдержанный</h3><span class="pr">от <b>1 890 ₽</b></span></div>
+        <p class="sb">Сыровяленый окорок · ручная нарезка</p>
+      </a>
+      <a class="card rv d1" data-cat="delic" href="#">
+        <div class="m ir"><img src="https://images.unsplash.com/photo-1529241160658-a8a2a0d86620?auto=format&fit=crop&w=900&q=85" alt="Салями Резерв"></div>
+        <div class="row"><h3>Салями «Резерв»</h3><span class="pr">от <b>1 640 ₽</b></span></div>
+        <p class="sb">Сыровяленая · благородная плесень</p>
+      </a>
+      <a class="card rv d2" data-cat="delic" href="#">
+        <div class="m ir"><img src="https://images.unsplash.com/photo-1542901031-ec5eeb518e83?auto=format&fit=crop&w=900&q=85" alt="Прошутто"></div>
+        <div class="row"><h3>Прошутто крудо</h3><span class="pr">от <b>2 240 ₽</b></span></div>
+        <p class="sb">Выдержка 18 месяцев</p>
+      </a>
+      <a class="card rv d3" data-cat="delic" href="#">
+        <div class="m ir"><span class="tag">Новинка</span><img src="https://images.unsplash.com/photo-1606677661991-446cea8ee182?auto=format&fit=crop&w=900&q=85" alt="Ростбиф"></div>
+        <div class="row"><h3>Ростбиф «Классический»</h3><span class="pr">от <b>1 480 ₽</b></span></div>
+        <p class="sb">Запечённый · мраморная говядина</p>
+      </a>
+
+      <a class="card rv" data-cat="vet" href="#">
+        <div class="m ir"><img src="https://images.unsplash.com/photo-1592686092916-672fa9e86866?auto=format&fit=crop&w=900&q=85" alt="Ветчина Премиум"></div>
+        <div class="row"><h3>Ветчина «Премиум»</h3><span class="pr">от <b>790 ₽</b></span></div>
+        <p class="sb">Из цельного мышечного сырья</p>
+      </a>
+      <a class="card rv d1" data-cat="vet" href="#">
+        <div class="m ir"><img src="https://images.unsplash.com/photo-1625604086816-4bfaf603e842?auto=format&fit=crop&w=900&q=85" alt="Ветчина деревенская"></div>
+        <div class="row"><h3>Ветчина «Деревенская»</h3><span class="pr">от <b>690 ₽</b></span></div>
+        <p class="sb">Крупный кусок · буковый дым</p>
+      </a>
+      <a class="card rv d2" data-cat="vet" href="#">
+        <div class="m ir"><img src="https://images.unsplash.com/photo-1628268909376-e8c44bb3153f?auto=format&fit=crop&w=900&q=85" alt="Ветчина из индейки"></div>
+        <div class="row"><h3>Ветчина из индейки</h3><span class="pr">от <b>740 ₽</b></span></div>
+        <p class="sb">Диетическая линейка · 4 % жира</p>
+      </a>
+      <a class="card rv d3" data-cat="var" href="#">
+        <div class="m ir"><span class="tag">ГОСТ</span><img src="https://images.unsplash.com/photo-1602470521007-20293bd1fd31?auto=format&fit=crop&w=900&q=85" alt="Докторская"></div>
+        <div class="row"><h3>Колбаса «Докторская»</h3><span class="pr">от <b>620 ₽</b></span></div>
+        <p class="sb">ГОСТ 33673-2015 · высший сорт</p>
+      </a>
+
+      <a class="card rv" data-cat="var" href="#">
+        <div class="m ir"><img src="https://images.unsplash.com/photo-1551028150-64b9f398f678?auto=format&fit=crop&w=900&q=85" alt="Молочная"></div>
+        <div class="row"><h3>Колбаса «Молочная»</h3><span class="pr">от <b>580 ₽</b></span></div>
+        <p class="sb">Варёная · натуральная оболочка</p>
+      </a>
+      <a class="card rv d1" data-cat="vk" href="#">
+        <div class="m ir"><img src="https://images.unsplash.com/photo-1700486338138-5cc21dae205a?auto=format&fit=crop&w=900&q=85" alt="Бородинская"></div>
+        <div class="row"><h3>Колбаса «Бородинская»</h3><span class="pr">от <b>890 ₽</b></span></div>
+        <p class="sb">Варёно-копчёная · фирменная рецептура</p>
+      </a>
+      <a class="card rv d2" data-cat="vk" href="#">
+        <div class="m ir"><img src="https://images.unsplash.com/photo-1690983322840-3bde693e178d?auto=format&fit=crop&w=900&q=85" alt="Сервелат"></div>
+        <div class="row"><h3>Сервелат «Финский»</h3><span class="pr">от <b>940 ₽</b></span></div>
+        <p class="sb">Варёно-копчёный · крупный шпик</p>
+      </a>
+      <a class="card rv d3" data-cat="pk" href="#">
+        <div class="m ir"><img src="https://images.unsplash.com/photo-1766589152317-2bafe6f2923c?auto=format&fit=crop&w=900&q=85" alt="Краковская"></div>
+        <div class="row"><h3>Колбаса «Краковская»</h3><span class="pr">от <b>860 ₽</b></span></div>
+        <p class="sb">Полукопчёная · натуральная черева</p>
+      </a>
+
+      <a class="card rv" data-cat="pk" href="#">
+        <div class="m ir"><img src="https://images.unsplash.com/photo-1502333052765-1424f32cf5ca?auto=format&fit=crop&w=900&q=85" alt="Охотничьи"></div>
+        <div class="row"><h3>Колбаски «Охотничьи»</h3><span class="pr">от <b>980 ₽</b></span></div>
+        <p class="sb">Полукопчёные · подсушенные</p>
+      </a>
+      <a class="card rv d1" data-cat="sos" href="#">
+        <div class="m ir"><img src="https://images.unsplash.com/photo-1624772398061-bbfa87ec6b5a?auto=format&fit=crop&w=900&q=85" alt="Сосиски молочные"></div>
+        <div class="row"><h3>Сосиски «Молочные»</h3><span class="pr">от <b>420 ₽</b></span></div>
+        <p class="sb">Натуральная оболочка · без сои</p>
+      </a>
+      <a class="card rv d2" data-cat="sos" href="#">
+        <div class="m ir"><img src="https://images.unsplash.com/photo-1598577789978-b87168a57b69?auto=format&fit=crop&w=900&q=85" alt="Сардельки"></div>
+        <div class="row"><h3>Сардельки «Домашние»</h3><span class="pr">от <b>460 ₽</b></span></div>
+        <p class="sb">С кусочками шпика · для гриля</p>
+      </a>
+      <a class="card rv d3" data-cat="nar" href="#">
+        <div class="m ir"><img src="https://images.unsplash.com/photo-1460122109654-7e46ab4fc9b9?auto=format&fit=crop&w=900&q=85" alt="Ассорти нарезка"></div>
+        <div class="row"><h3>Ассорти деликатесов</h3><span class="pr"><b>740 ₽</b> / 180 г</span></div>
+        <p class="sb">Четыре сорта · MAP-упаковка</p>
+      </a>
+
+    </div>
+
+    <div class="rv" style="margin-top:66px; text-align:center">
+      <a class="btn" href="#"><span>Показать ещё 152 позиции</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="background:var(--surface)">
+  <div class="wrap">
+    <div class="grid g3">
+      <div class="glass rv">
+        <p class="kicker plain">Свежесть</p>
+        <h3 class="t-xs">От производства до полки — 12 часов</h3>
+        <p class="note" style="margin-top:16px">Собственная логистика доставляет продукцию в фирменную розницу в день выпуска.</p>
+      </div>
+      <div class="glass rv d1">
+        <p class="kicker plain">Упаковка</p>
+        <h3 class="t-xs">Модифицированная газовая среда</h3>
+        <p class="note" style="margin-top:16px">Продлевает срок годности без консервантов и сохраняет цвет среза.</p>
+      </div>
+      <div class="glass rv d2">
+        <p class="kicker plain">Опт</p>
+        <h3 class="t-xs">Отдельный прайс для партнёров</h3>
+        <p class="note" style="margin-top:16px">Индивидуальные условия, отсрочка платежа, персональный менеджер.</p>
+        <a class="ln" style="margin-top:24px" href="wholesale.html">Условия →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <img src="https://images.unsplash.com/photo-1584048603508-4b31894439a9?auto=format&fit=crop&w=2200&q=88" alt="" data-px="0.07">
+  <div class="wrap">
+    <h2 class="t-lg rv" style="max-width:17ch; margin-inline:auto">Полный прайс-лист<br>по запросу</h2>
+    <div class="rv d2" style="margin-top:44px; display:flex; gap:16px; justify-content:center; flex-wrap:wrap">
+      <a class="btn fill" href="wholesale.html"><span>Получить прайс</span></a>
+      <a class="btn" href="retail.html"><span>Где купить</span></a>
+    </div>
+  </div>
+</section>
+
+<div id="foot-root"></div>
+<script src="assets/layout.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Завод — Мясной дом Бородина</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .hall{ display:grid; grid-template-columns:1fr 1fr; min-height:86svh }
+  .hall .m{ height:100% }
+  .hall .m img{ width:100%; height:100%; object-fit:cover; min-height:50svh; filter:brightness(.84) saturate(.85) }
+  .hall .txt{ display:flex; flex-direction:column; justify-content:center; padding:clamp(32px,5.6vw,104px); background:var(--surface) }
+  .hall:nth-of-type(even) .txt{ background:var(--surface2) }
+  .hall.rev .m{ order:2 }
+  .hall .sp{ display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:34px }
+  .hall .sp b{ display:block; font-family:var(--serif); font-size:27px; font-weight:300; line-height:1 }
+  @media(max-width:900px){ .hall{ grid-template-columns:1fr } .hall.rev .m{ order:0 } }
+</style>
+</head>
+<body>
+
+<div class="cur"></div><div class="cur-d"></div>
+<div id="nav-root"></div>
+
+<!-- Вход -->
+<section class="hero">
+  <div class="hero-bg" data-px="0.09">
+    <img src="https://images.unsplash.com/photo-1764565686713-de4ace49dccd?auto=format&fit=crop&w=2400&q=88" alt="Завод ночью">
+  </div>
+  <div class="hero-in wrap">
+    <div class="crumb"><a href="index.html">Главная</a> — Завод</div>
+    <h1 class="t-xl">
+      <span class="mk"><span>Войдите</span></span>
+      <span class="mk"><span class="it br">на завод</span></span>
+    </h1>
+    <div class="hero-foot">
+      <p class="lead rv d2" style="max-width:50ch">
+        Девять залов, четыре климатических контура, три смены. Ниже — маршрут,
+        по которому мы водим партнёров: от разгрузочного терминала до последней машины,
+        уходящей в город.
+      </p>
+      <div class="rv d3" style="margin-left:auto; text-align:right">
+        <p class="caps">Хронометраж маршрута</p>
+        <p class="note" style="margin-top:8px; color:var(--cream)">04:00 — 23:40</p>
+      </div>
+    </div>
+  </div>
+  <div class="cue">Начать маршрут</div>
+</section>
+
+<!-- Видео -->
+<section class="sec">
+  <div class="wrap">
+    <div class="vid ir rv">
+      <img src="https://images.unsplash.com/photo-1774887810190-5de1cc9cb06e?auto=format&fit=crop&w=2400&q=88" alt="Фильм о заводе">
+      <div class="vid-ui"><button class="play" aria-label="Смотреть фильм"></button></div>
+      <div class="vid-meta">
+        <div><p class="caps">Съёмка с воздуха</p><p class="note" style="color:var(--cream)">Площадка Бородино</p></div>
+        <div><p class="caps">Формат</p><p class="note" style="color:var(--cream)">4K · без монтажа</p></div>
+      </div>
+      <div class="vid-tc"><p class="caps">04:12</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Залы -->
+<div class="hall">
+  <div class="m ir"><img src="https://images.unsplash.com/photo-1630959302661-0005f0bb0b1c?auto=format&fit=crop&w=1600&q=85" alt="Ветеринарный контроль"></div>
+  <div class="txt">
+    <p class="caps br rv">Зал 01 · 04:40</p>
+    <h2 class="t-sm rv d1" style="margin:18px 0 20px">Ветеринарное отделение</h2>
+    <p class="lead rv d2">Врач государственной ветеринарной службы работает на площадке постоянно.
+    Клейма, документы во ФГИС «Меркурий», температура в толще партии — до того,
+    как машину разрешат разгрузить.</p>
+    <div class="sp">
+      <div class="rv d3"><b>38</b><span class="caps">показателей приёмки</span></div>
+      <div class="rv d3"><b>+4 °C</b><span class="caps">предельная температура</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="hall rev">
+  <div class="m ir"><img src="https://images.unsplash.com/photo-1560166444-441876015a70?auto=format&fit=crop&w=1600&q=85" alt="Свежая разделка"></div>
+  <div class="txt">
+    <p class="caps br rv">Зал 02 · 06:15</p>
+    <h2 class="t-sm rv d1" style="margin:18px 0 20px">Разделка свежего мяса</h2>
+    <p class="lead rv d2">Полутуши расходятся на отрубы. Здесь решается, какая часть уйдёт
+    в деликатесную линейку, а какая — в варёную группу. Ошибку этого стола
+    не исправят ни специи, ни выдержка.</p>
+    <div class="sp">
+      <div class="rv d3"><b>+2 °C</b><span class="caps">температура цеха</span></div>
+      <div class="rv d3"><b>3</b><span class="caps">сорта жиловки</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="hall">
+  <div class="m ir"><img src="https://images.unsplash.com/photo-1708974140638-8554bc01690d?auto=format&fit=crop&w=1600&q=85" alt="Точная обвалка"></div>
+  <div class="txt">
+    <p class="caps br rv">Зал 03 · 07:30</p>
+    <h2 class="t-sm rv d1" style="margin:18px 0 20px">Точная обвалка</h2>
+    <p class="lead rv d2">Шестьдесят четыре рабочих места. Обвальщик обрабатывает до полутора тонн
+    сырья за смену и проходит внутреннюю аттестацию раз в полгода. Единственная операция,
+    которую мы принципиально не автоматизируем.</p>
+    <div class="sp">
+      <div class="rv d3"><b>64</b><span class="caps">рабочих места</span></div>
+      <div class="rv d3"><b>100 %</b><span class="caps">ручной обвалки</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="hall rev">
+  <div class="m ir"><img src="https://images.unsplash.com/photo-1762330018258-2cf9b8f80618?auto=format&fit=crop&w=1600&q=85" alt="Роботизированная линия"></div>
+  <div class="txt">
+    <p class="caps br rv">Зал 04 · 09:05</p>
+    <h2 class="t-sm rv d1" style="margin:18px 0 20px">Роботизированное производство</h2>
+    <p class="lead rv d2">Там, где машина точнее человека, работает машина. Девять линий формовки
+    и порционирования, вакуумные куттеры с контролем температуры фарша до трёх десятых градуса:
+    перегрев на два градуса разрушает эмульсию.</p>
+    <div class="sp">
+      <div class="rv d3"><b>9</b><span class="caps">автоматических линий</span></div>
+      <div class="rv d3"><b>0,3 °C</b><span class="caps">точность контроля</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- Пауза -->
+<section class="band">
+  <img src="https://images.unsplash.com/photo-1529241160658-a8a2a0d86620?auto=format&fit=crop&w=2400&q=88" alt="Камеры созревания" data-px="0.08">
+  <div class="band-in wrap">
+    <div style="max-width:48ch">
+      <p class="caps br rv">Зал 05 · 11:00</p>
+      <h2 class="t-md rv d1" style="margin-top:18px">Здесь время работает<br>вместо технолога</h2>
+      <p class="lead rv d2" style="margin-top:26px">
+        Четырнадцать климатических камер, каждая со своим режимом влажности, температуры
+        и скорости воздушного потока. Самая долгая позиция проводит здесь четыреста двадцать суток.
+      </p>
+    </div>
+  </div>
+</section>
+
+<div class="hall" id="lab">
+  <div class="m ir"><img src="https://images.unsplash.com/photo-1566216867955-5b2e8c77e45f?auto=format&fit=crop&w=1600&q=85" alt="Лаборатория качества"></div>
+  <div class="txt">
+    <p class="caps br rv">Зал 06 · 12:20</p>
+    <h2 class="t-sm rv d1" style="margin:18px 0 20px">Лаборатория качества</h2>
+    <p class="lead rv d2">Микробиология, физико-химия, гистология. Две смены, сорок шесть методик
+    в области аккредитации. Лаборатория подчиняется напрямую генеральному директору
+    и вправе остановить любую партию — включая упакованную и готовую к отгрузке.</p>
+    <div class="sp">
+      <div class="rv d3"><b data-count="2400">0</b><span class="caps">испытаний в месяц</span></div>
+      <div class="rv d3"><b>5 лет</b><span class="caps">архив протоколов</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="hall rev">
+  <div class="m ir"><img src="https://images.unsplash.com/photo-1624772398061-bbfa87ec6b5a?auto=format&fit=crop&w=1600&q=85" alt="Упаковка"></div>
+  <div class="txt">
+    <p class="caps br rv">Зал 07 · 18:30</p>
+    <h2 class="t-sm rv d1" style="margin:18px 0 20px">Упаковка</h2>
+    <p class="lead rv d2">Модифицированная газовая среда продлевает срок годности без единого консерванта.
+    Металлодетектор и чек-вейер проверяют сто процентов упаковок; отбракованная единица
+    физически выталкивается с линии.</p>
+    <div class="sp">
+      <div class="rv d3"><b>100 %</b><span class="caps">металлодетекция</span></div>
+      <div class="rv d3"><b>MAP</b><span class="caps">газовая среда</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="hall">
+  <div class="m ir"><img src="https://images.unsplash.com/photo-1592228533283-d78f7c1cf453?auto=format&fit=crop&w=1600&q=85" alt="Холодное хранение"></div>
+  <div class="txt">
+    <p class="caps br rv">Зал 08 · 20:00</p>
+    <h2 class="t-sm rv d1" style="margin:18px 0 20px">Холодное хранение</h2>
+    <p class="lead rv d2">Два раздельных температурных контура: минус восемнадцать и плюс два.
+    Девятьсот тонн единовременного хранения. Свет включается по датчику движения —
+    большую часть суток склад стоит в темноте.</p>
+    <div class="sp">
+      <div class="rv d3"><b>900 т</b><span class="caps">единовременно</span></div>
+      <div class="rv d3"><b>−18 / +2</b><span class="caps">два контура</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="hall rev">
+  <div class="m ir"><img src="https://images.unsplash.com/photo-1671656202170-d382ace43d3c?auto=format&fit=crop&w=1600&q=85" alt="Отгрузка и распределение"></div>
+  <div class="txt">
+    <p class="caps br rv">Зал 09 · 22:15</p>
+    <h2 class="t-sm rv d1" style="margin:18px 0 20px">Отгрузка и распределение</h2>
+    <p class="lead rv d2">Кузов стыкуется с рампой герметично: продукт не соприкасается с наружным
+    воздухом ни на секунду. Шестьдесят два рефрижератора собственного автопарка,
+    температурный график каждой ходки хранится год.</p>
+    <div class="sp">
+      <div class="rv d3"><b>62</b><span class="caps">рефрижератора</span></div>
+      <div class="rv d3"><b>12 ч</b><span class="caps">цех → полка</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- Цифры -->
+<section class="sec tight" style="background:var(--surface)">
+  <div class="wrap">
+    <div class="stat">
+      <div class="rv"><b data-count="18400" data-suf=" м²">0</b><span>площадь площадки</span></div>
+      <div class="rv d1"><b data-count="14">0</b><span>климатических камер</span></div>
+      <div class="rv d2"><b data-count="9">0</b><span>автоматических линий</span></div>
+      <div class="rv d3"><b data-count="365">0</b><span>дней работы в году</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Галерея -->
+<section class="sec">
+  <div class="wrap">
+    <p class="kicker rv">Фотохроника</p>
+    <h2 class="t-lg rv d1" style="max-width:14ch">Как это выглядит<br>изнутри</h2>
+    <div class="grid g3" style="margin-top:clamp(42px,6vh,78px)">
+      <div class="m ir r34"><img src="https://images.unsplash.com/photo-1651525670114-2b8117390b28?auto=format&fit=crop&w=900&q=85" alt="Смена в цехе"></div>
+      <div class="m ir r34" style="margin-top:clamp(18px,5vw,68px)"><img src="https://images.unsplash.com/photo-1617448570768-09ae7a069496?auto=format&fit=crop&w=900&q=85" alt="Технолог"></div>
+      <div class="m ir r34"><img src="https://images.unsplash.com/photo-1502333052765-1424f32cf5ca?auto=format&fit=crop&w=900&q=85" alt="Ручная работа"></div>
+      <div class="m ir r34" style="margin-top:clamp(18px,5vw,68px)"><img src="https://images.unsplash.com/photo-1684259498900-afdea87b1a97?auto=format&fit=crop&w=900&q=85" alt="Лаборант"></div>
+      <div class="m ir r34"><img src="https://images.unsplash.com/photo-1592686092916-672fa9e86866?auto=format&fit=crop&w=900&q=85" alt="Готовая продукция"></div>
+      <div class="m ir r34" style="margin-top:clamp(18px,5vw,68px)"><img src="https://images.unsplash.com/photo-1652211955967-99c892925469?auto=format&fit=crop&w=900&q=85" alt="Производственная линия"></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <img src="https://images.unsplash.com/photo-1652211955967-99c892925469?auto=format&fit=crop&w=2200&q=88" alt="" data-px="0.07">
+  <div class="wrap">
+    <p class="kicker mid plain rv">Открытое производство</p>
+    <h2 class="t-lg rv d1" style="max-width:18ch; margin-inline:auto">Экскурсия<br>по заводу</h2>
+    <p class="lead rv d2" style="margin:30px auto 0; text-align:center">
+      Полтора часа, полный маршрут, группы до восьми человек. По будням, запись за неделю.
+    </p>
+    <div class="rv d3" style="margin-top:44px; display:flex; justify-content:center; gap:16px; flex-wrap:wrap">
+      <a class="btn fill" href="contacts.html"><span>Записаться</span></a>
+      <a class="btn" href="technology.html"><span>Технология</span></a>
+    </div>
+  </div>
+</section>
+
+<div id="foot-root"></div>
+<script src="assets/layout.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

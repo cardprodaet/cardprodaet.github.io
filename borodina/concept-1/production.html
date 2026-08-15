@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Производственный процесс — Мясной дом Бородина</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .flow{ counter-reset:f; }
+  .flow-item{ display:grid; grid-template-columns:1fr 1fr; gap:clamp(28px,5vw,90px); align-items:center; padding-block:clamp(48px,8vh,110px); border-bottom:1px solid rgba(241,237,230,.1); }
+  .flow-item:nth-child(even) .flow-media{ order:2; }
+  .flow-num{ font-family:var(--serif); font-size:clamp(60px,9vw,150px); line-height:.85; color:transparent; -webkit-text-stroke:1px var(--wine); margin-bottom:26px; }
+  .param{ display:flex; flex-wrap:wrap; gap:10px; margin-top:30px; }
+  @media(max-width:900px){ .flow-item{ grid-template-columns:1fr; } .flow-item:nth-child(even) .flow-media{ order:0; } }
+</style>
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<section class="page-hero">
+  <div class="hero-media" data-px="0.1">
+    <img src="https://images.unsplash.com/photo-1762330018258-2cf9b8f80618?auto=format&fit=crop&w=2400&q=85" alt="Производственная линия">
+  </div>
+  <div class="hero-inner wrap">
+    <div class="crumbs"><a href="index.html">Главная</a> — Производственный процесс</div>
+    <h1 class="h1">
+      <span class="mask-up"><span>Семь этапов.</span></span>
+      <span class="mask-up"><span class="italic wine-text">Ни одного лишнего.</span></span>
+    </h1>
+    <p class="lead reveal d2" style="margin-top:32px">
+      От разгрузочного терминала до докшелтера продукт проходит семь технологических переделов.
+      Каждый из них можно наблюдать через смотровые окна цехов.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="flow">
+
+      <div class="flow-item">
+        <div class="flow-media media img-reveal ratio-4-5"><img src="https://images.unsplash.com/photo-1690983325551-b922137727be?auto=format&fit=crop&w=1100&q=85" alt="Приёмка сырья"></div>
+        <div>
+          <div class="flow-num reveal">01</div>
+          <h2 class="h3 reveal d1">Приёмка и входной контроль</h2>
+          <p class="reveal d2">Машина заезжает в закрытый терминал, двери фиксируются на докшелтере.
+          Ветеринарный врач измеряет температуру в толще продукта, проверяет клейма, документы и органолептику.
+          Отбирается проба для лаборатории. До получения заключения партия физически изолирована.</p>
+          <div class="param reveal d3">
+            <span class="pill">Температура ≤ +4 °C</span>
+            <span class="pill">Проба в лабораторию</span>
+            <span class="pill">Карантинная зона</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-media media img-reveal ratio-4-5"><img src="https://images.unsplash.com/photo-1708974140638-8554bc01690d?auto=format&fit=crop&w=1100&q=85" alt="Обвалка"></div>
+        <div>
+          <div class="flow-num reveal">02</div>
+          <h2 class="h3 reveal d1">Разделка, обвалка, жиловка</h2>
+          <p class="reveal d2">Полутуши разделяются на отрубы, мышечная ткань отделяется от кости и жировой прослойки.
+          Жиловка — сортировка мяса по содержанию соединительной ткани: высший, первый и второй сорт.
+          Именно на этом этапе решается, какой будет структура готового продукта.</p>
+          <div class="param reveal d3">
+            <span class="pill">Ручная операция</span>
+            <span class="pill">Цех +2 °C</span>
+            <span class="pill">Три сорта жиловки</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-media media img-reveal ratio-4-5"><img src="https://images.unsplash.com/photo-1547637205-fde0c9011f9d?auto=format&fit=crop&w=1100&q=85" alt="Посол"></div>
+        <div>
+          <div class="flow-num reveal">03</div>
+          <h2 class="h3 reveal d1">Посол и массирование</h2>
+          <p class="reveal d2">Сырьё солится в вакуумных массажёрах: механическое воздействие раскрывает волокно
+          и обеспечивает равномерное распределение рассола. Никаких инъекционных ускорителей —
+          посол занимает от 18 до 72 часов в зависимости от рецептуры.</p>
+          <div class="param reveal d3">
+            <span class="pill">Вакуумное массирование</span>
+            <span class="pill">18—72 часа</span>
+            <span class="pill">Без фосфатов</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-media media img-reveal ratio-4-5"><img src="https://images.unsplash.com/photo-1625604086988-6e41981275fa?auto=format&fit=crop&w=1100&q=85" alt="Куттерование"></div>
+        <div>
+          <div class="flow-num reveal">04</div>
+          <h2 class="h3 reveal d1">Куттерование и составление фарша</h2>
+          <p class="reveal d2">Для варёных групп фарш готовится в вакуумном куттере с непрерывным контролем температуры.
+          Специи закладываются в строгой последовательности — она определяет, раскроется вкус или останется плоским.
+          Все рецептуры разработаны нашими технологами и не покидают предприятие.</p>
+          <div class="param reveal d3">
+            <span class="pill">Вакуум</span>
+            <span class="pill">Контроль до 0,3 °C</span>
+            <span class="pill">Собственные рецептуры</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-media media img-reveal ratio-4-5"><img src="https://images.unsplash.com/photo-1529241160658-a8a2a0d86620?auto=format&fit=crop&w=1100&q=85" alt="Созревание"></div>
+        <div>
+          <div class="flow-num reveal">05</div>
+          <h2 class="h3 reveal d1">Осадка и созревание</h2>
+          <p class="reveal d2">Батоны выдерживаются в климатических камерах, где ферментация идёт естественным путём.
+          Технолог оценивает готовность по плотности, срезу и запаху — прибор этого не заменяет.
+          Сыровяленые позиции проводят здесь до 420 суток.</p>
+          <div class="param reveal d3">
+            <span class="pill">14 камер</span>
+            <span class="pill">Естественная ферментация</span>
+            <span class="pill">До 420 суток</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-media media img-reveal ratio-4-5"><img src="https://images.unsplash.com/photo-1598577789978-b87168a57b69?auto=format&fit=crop&w=1100&q=85" alt="Термообработка"></div>
+        <div>
+          <div class="flow-num reveal">06</div>
+          <h2 class="h3 reveal d1">Термообработка и копчение</h2>
+          <p class="reveal d2">Универсальные термокамеры ведут продукт по программе: подсушка, обжарка, варка, копчение, охлаждение.
+          Дым получаем сжиганием буковой щепы в дымогенераторе — жидкий дым на нашем производстве
+          не применяется ни в одной рецептуре.</p>
+          <div class="param reveal d3">
+            <span class="pill">Буковая щепа</span>
+            <span class="pill">Натуральный дым</span>
+            <span class="pill">Контроль до 71 °C в центре</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-media media img-reveal ratio-4-5"><img src="https://images.unsplash.com/photo-1624772398061-bbfa87ec6b5a?auto=format&fit=crop&w=1100&q=85" alt="Упаковка"></div>
+        <div>
+          <div class="flow-num reveal">07</div>
+          <h2 class="h3 reveal d1">Упаковка и отгрузка</h2>
+          <p class="reveal d2">Нарезка и упаковка в модифицированной газовой среде продлевают срок годности
+          без единого консерванта. Металлодетектор и чек-вейер проверяют каждую упаковку.
+          Отгрузка — только через закрытые докшелтеры.</p>
+          <div class="param reveal d3">
+            <span class="pill">MAP-упаковка</span>
+            <span class="pill">Металлодетекция 100 %</span>
+            <span class="pill">Без консервантов</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Технологические принципы -->
+<section class="section" style="background:var(--graphite)">
+  <div class="wrap">
+    <div class="grid g2 align-c">
+      <div>
+        <p class="eyebrow reveal">Чего вы не найдёте в нашем составе</p>
+        <h2 class="h1 reveal d1">Короткий состав —<br>это сложнее,<br><span class="italic wine-text">а не проще</span></h2>
+        <p class="lead reveal d2" style="margin-top:32px">
+          Каждый исключённый компонент приходится компенсировать технологией:
+          более качественным сырьём, более длинным циклом, более точным режимом.
+          Именно поэтому короткий состав дороже в производстве.
+        </p>
+      </div>
+      <div class="panel-2">
+        <table class="tbl">
+          <tr><td><b>Усилители вкуса</b><br><span class="small muted">Глутамат натрия и аналоги</span></td><td style="text-align:right; color:var(--wine-lt)">Не применяем</td></tr>
+          <tr><td><b>Соевый белок</b><br><span class="small muted">Изолят, концентрат, текстурат</span></td><td style="text-align:right; color:var(--wine-lt)">Не применяем</td></tr>
+          <tr><td><b>Каррагинан</b><br><span class="small muted">Влагоудерживающий агент</span></td><td style="text-align:right; color:var(--wine-lt)">Не применяем</td></tr>
+          <tr><td><b>ГМО-компоненты</b><br><span class="small muted">Любого происхождения</span></td><td style="text-align:right; color:var(--wine-lt)">Не применяем</td></tr>
+          <tr><td><b>Жидкий дым</b><br><span class="small muted">Коптильные ароматизаторы</span></td><td style="text-align:right; color:var(--wine-lt)">Не применяем</td></tr>
+          <tr><td><b>Мясо механической обвалки</b><br><span class="small muted">ММО в премиальных линейках</span></td><td style="text-align:right; color:var(--wine-lt)">Не применяем</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <img src="https://images.unsplash.com/photo-1592228533283-d78f7c1cf453?auto=format&fit=crop&w=2000&q=85" alt="" data-px="0.08">
+  <div class="wrap">
+    <h2 class="h1 reveal" style="max-width:20ch; margin-inline:auto">Как мы проверяем<br>то, что производим</h2>
+    <div class="reveal d2" style="margin-top:44px; display:flex; gap:16px; justify-content:center; flex-wrap:wrap">
+      <a class="btn solid" href="quality.html"><span>Контроль качества</span></a>
+      <a class="btn" href="certificates.html"><span>Сертификаты</span></a>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="assets/layout.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

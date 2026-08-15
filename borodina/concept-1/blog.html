@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Журнал — Мясной дом Бородина</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .feature{ display:grid; grid-template-columns:1.25fr .75fr; gap:0; align-items:stretch; }
+  .feature .txt{ background:var(--graphite); padding:clamp(34px,5vw,84px); display:flex; flex-direction:column; justify-content:center; }
+  .press-row{ display:grid; grid-template-columns:.9fr 3fr 1fr; gap:clamp(18px,3vw,50px); padding:clamp(26px,3vw,40px) 0;
+    border-bottom:1px solid rgba(241,237,230,.1); align-items:center; transition:.7s var(--ease); }
+  .press-row:hover{ background:linear-gradient(90deg, rgba(122,30,35,.1), transparent 70%); padding-inline:clamp(10px,2vw,26px); }
+  .press-row .src{ font-family:var(--serif); font-size:19px; }
+  .press-row .ttl{ font-size:16px; color:var(--bone-dim); }
+  .press-row .dt{ font-size:12px; color:var(--steel-dim); text-align:right; }
+  @media(max-width:900px){ .feature{ grid-template-columns:1fr; } .press-row{ grid-template-columns:1fr; gap:8px; } .press-row .dt{ text-align:left; } }
+</style>
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<section class="page-hero" style="min-height:60svh">
+  <div class="hero-media" data-px="0.1">
+    <img src="https://images.unsplash.com/photo-1648197752056-86e65cbfe0cb?auto=format&fit=crop&w=2400&q=85" alt="Хозяйство-партнёр">
+  </div>
+  <div class="hero-inner wrap">
+    <div class="crumbs"><a href="index.html">Главная</a> — Журнал</div>
+    <h1 class="h1"><span class="mask-up"><span>Журнал</span></span></h1>
+    <p class="lead reveal d2" style="margin-top:28px">
+      Новости производства, материалы о технологии, культуре еды и людях, которые её делают.
+    </p>
+  </div>
+</section>
+
+<!-- Главный материал -->
+<section class="section" style="padding-bottom:0">
+  <div class="wrap"><p class="eyebrow reveal">Главное</p></div>
+  <div class="feature" style="margin-top:34px">
+    <div class="media img-reveal"><img style="width:100%;height:100%;object-fit:cover;min-height:52vh" src="https://images.unsplash.com/photo-1566216867955-5b2e8c77e45f?auto=format&fit=crop&w=1600&q=85" alt="Лаборатория получила аккредитацию"></div>
+    <div class="txt">
+      <div class="date" style="font-size:10.5px; letter-spacing:.22em; text-transform:uppercase; color:var(--wine-lt)">20 июля 2026 · Производство</div>
+      <h2 class="h2 reveal" style="margin-top:20px">Лаборатория получила международную аккредитацию</h2>
+      <p class="lead reveal d1" style="margin-top:26px">
+        Испытательный центр завода прошёл аудит и включён в реестр ILAC.
+        Теперь протоколы наших испытаний признаются за пределами страны — это открывает
+        дорогу к экспортным поставкам и снимает вопросы у партнёров.
+      </p>
+      <div class="reveal d2" style="margin-top:36px"><a class="link-arrow" href="#">Читать материал →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- Сетка материалов -->
+<section class="section">
+  <div class="wrap">
+    <div class="tabs reveal" style="margin-bottom:clamp(40px,5vh,64px)">
+      <button class="tab active">Все материалы</button>
+      <button class="tab">Новости</button>
+      <button class="tab">Производство</button>
+      <button class="tab">Культура еды</button>
+      <button class="tab">Люди</button>
+    </div>
+
+    <div class="grid g3">
+      <a class="news-item reveal" href="#">
+        <div class="media img-reveal"><img src="https://images.unsplash.com/photo-1663530761401-15eefb544889?auto=format&fit=crop&w=1000&q=85" alt="Пресс-бранч"></div>
+        <div><div class="date">3 августа 2026</div><h3>Пресс-бранч Novikov School</h3>
+        <p class="small">Мы снова стали партнёром проекта «Школа Шефа: Кухня нового времени».</p></div>
+      </a>
+      <a class="news-item reveal d1" href="#">
+        <div class="media img-reveal"><img src="https://images.unsplash.com/photo-1648197752056-86e65cbfe0cb?auto=format&fit=crop&w=1000&q=85" alt="Новое хозяйство"></div>
+        <div><div class="date">26 июня 2026</div><h3>Новое хозяйство-партнёр в Тульской области</h3>
+        <p class="small">Ещё 1 200 гектаров под наблюдением наших ветеринарных врачей.</p></div>
+      </a>
+      <a class="news-item reveal d2" href="#">
+        <div class="media img-reveal"><img src="https://images.unsplash.com/photo-1529241160658-a8a2a0d86620?auto=format&fit=crop&w=1000&q=85" alt="Выдержка"></div>
+        <div><div class="date">14 июня 2026</div><h3>Почему выдержка не терпит спешки</h3>
+        <p class="small">Технолог объясняет, что происходит с продуктом в камере на 60-е и на 400-е сутки.</p></div>
+      </a>
+      <a class="news-item reveal" href="#">
+        <div class="media img-reveal"><img src="https://images.unsplash.com/photo-1617448570768-09ae7a069496?auto=format&fit=crop&w=1000&q=85" alt="Люди производства"></div>
+        <div><div class="date">2 июня 2026</div><h3>Одиннадцать лет у одной линии</h3>
+        <p class="small">История главного технолога, которая пришла на завод стажёром в 2015 году.</p></div>
+      </a>
+      <a class="news-item reveal d1" href="#">
+        <div class="media img-reveal"><img src="https://images.unsplash.com/photo-1592686092916-672fa9e86866?auto=format&fit=crop&w=1000&q=85" alt="Состав продукта"></div>
+        <div><div class="date">21 мая 2026</div><h3>Как читать состав на этикетке</h3>
+        <p class="small">Разбираем маркировку честно: что скрывается за «мясным продуктом» и Е-индексами.</p></div>
+      </a>
+      <a class="news-item reveal d2" href="#">
+        <div class="media img-reveal"><img src="https://images.unsplash.com/photo-1758646352078-dd1c83ef7027?auto=format&fit=crop&w=1000&q=85" alt="Новый магазин"></div>
+        <div><div class="date">8 мая 2026</div><h3>Открылся гастробутик на Патриарших</h3>
+        <p class="small">Первый магазин нового формата: дегустационная зона и нарезка при госте.</p></div>
+      </a>
+    </div>
+
+    <div class="reveal" style="margin-top:64px; text-align:center">
+      <a class="btn" href="#"><span>Показать ещё</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- СМИ -->
+<section class="section" style="background:var(--graphite)">
+  <div class="wrap">
+    <p class="eyebrow reveal">СМИ о нас</p>
+    <h2 class="h1 reveal d1" style="max-width:14ch; margin-bottom:clamp(40px,6vh,72px)">Публикации</h2>
+
+    <div style="border-top:1px solid rgba(241,237,230,.12)">
+      <a class="press-row reveal" href="#"><span class="src">Forbes</span><span class="ttl">Ярко и дерзко: как «Мясной дом Бородина» работает с современными художниками</span><span class="dt">17.12.2024</span></a>
+      <a class="press-row reveal" href="#"><span class="src">The Art Newspaper</span><span class="ttl">Прививая вкус к современному искусству</span><span class="dt">12.12.2024</span></a>
+      <a class="press-row reveal" href="#"><span class="src">U Magazine</span><span class="ttl">Бизнес и искусство: когда продукт становится метафорой</span><span class="dt">16.10.2025</span></a>
+      <a class="press-row reveal" href="#"><span class="src">РБК Стиль</span><span class="ttl">Гастрономия без компромиссов: разговор с основателем производства</span><span class="dt">04.03.2026</span></a>
+      <a class="press-row reveal" href="#"><span class="src">Ведомости</span><span class="ttl">Как подмосковный завод вышел в премиальный сегмент мясной гастрономии</span><span class="dt">19.05.2026</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <img src="https://images.unsplash.com/photo-1635340038191-96eea7fbd056?auto=format&fit=crop&w=2000&q=85" alt="" data-px="0.08">
+  <div class="wrap">
+    <h2 class="h1 reveal" style="max-width:20ch; margin-inline:auto">Подпишитесь<br>на письма завода</h2>
+    <p class="lead reveal d2" style="margin:26px auto 0; text-align:center">Раз в месяц: новые позиции, рецепты шефов и материалы о производстве.</p>
+    <form class="reveal d3" style="margin:42px auto 0; max-width:520px; display:flex; gap:16px; flex-wrap:wrap; justify-content:center">
+      <input type="email" placeholder="Ваш e-mail" required
+        style="flex:1; min-width:240px; background:transparent; border:0; border-bottom:1px solid rgba(241,237,230,.3); color:var(--bone); padding:14px 0; font-family:var(--sans); font-size:16px">
+      <button class="btn solid" type="submit"><span>Подписаться</span></button>
+    </form>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="assets/layout.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

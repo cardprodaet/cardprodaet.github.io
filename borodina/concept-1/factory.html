@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Наш завод — Мясной дом Бородина</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .film{ position:relative; min-height:100svh; display:flex; align-items:center; overflow:hidden; }
+  .film video, .film img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .film img{ filter:brightness(.55) saturate(.75) contrast(1.05); }
+  .film::after{
+    content:""; position:absolute; inset:0;
+    background:
+      linear-gradient(to right, rgba(10,10,11,.94), rgba(10,10,11,.6) 55%, rgba(10,10,11,.85)),
+      linear-gradient(to top, rgba(10,10,11,.9), transparent 45%);
+  }
+  .film .wrap{ position:relative; z-index:3; }
+  .play{
+    width:96px; height:96px; border-radius:50%; border:1px solid rgba(241,237,230,.4);
+    display:flex; align-items:center; justify-content:center; background:rgba(10,10,11,.3);
+    backdrop-filter:blur(6px); transition:.6s var(--ease);
+  }
+  .play:hover{ background:var(--wine); border-color:var(--wine); transform:scale(1.06); }
+  .play::after{ content:""; border-left:14px solid var(--bone); border-block:9px solid transparent; margin-left:4px; }
+  .zone{ display:grid; grid-template-columns:1fr 1fr; min-height:78svh; }
+  .zone.flip > .media{ order:2; }
+  .zone .media img{ width:100%; height:100%; object-fit:cover; }
+  .zone .txt{ display:flex; flex-direction:column; justify-content:center; padding:clamp(36px,6vw,110px); background:var(--graphite); }
+  .zone:nth-child(even) .txt{ background:var(--graphite-2); }
+  .spec{ display:grid; grid-template-columns:repeat(2,1fr); gap:26px; margin-top:38px; }
+  .spec div b{ display:block; font-family:var(--serif); font-size:26px; font-weight:400; }
+  .spec div span{ font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--steel); }
+  @media(max-width:900px){ .zone{ grid-template-columns:1fr; } .zone.flip > .media{ order:0; } .zone .media{ height:52vh; } }
+</style>
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<!-- Кинематографичный герой -->
+<section class="film">
+  <img src="https://images.unsplash.com/photo-1652211955967-99c892925469?auto=format&fit=crop&w=2400&q=85" alt="Производственные линии завода" data-px="0.08">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Главная</a> — Наш завод</div>
+    <h1 class="display" style="max-width:11ch">
+      <span class="mask-up"><span>18 400 м²</span></span>
+      <span class="mask-up"><span class="italic wine-text">точности</span></span>
+    </h1>
+    <p class="lead reveal d2" style="margin-top:36px">
+      Завод полного цикла в 30 километрах от Москвы. Шесть технологических зон,
+      четыре климатических контура, одна система контроля.
+    </p>
+    <div class="reveal d3" style="margin-top:52px; display:flex; align-items:center; gap:28px; flex-wrap:wrap">
+      <button class="play" aria-label="Смотреть фильм о заводе"></button>
+      <div>
+        <div style="font-size:11px; letter-spacing:.24em; text-transform:uppercase; color:var(--steel)">Фильм о производстве</div>
+        <div style="font-family:var(--serif); font-size:22px; margin-top:6px">Один день на заводе · 4:12</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">Пролистайте</div>
+</section>
+
+<!-- Вступление -->
+<section class="section">
+  <div class="wrap">
+    <div class="grid g-5-7">
+      <div><p class="eyebrow reveal">Площадка</p></div>
+      <div>
+        <h2 class="h2 reveal">Производство спроектировано как единый непрерывный поток — сырьё движется только вперёд.</h2>
+        <p class="lead reveal d1" style="margin-top:34px">
+          Принцип «чистых и грязных зон» заложен в архитектуру: потоки сырья, полуфабриката,
+          готовой продукции, персонала и отходов физически не пересекаются. Это исключает
+          перекрёстное загрязнение на уровне планировки, а не инструкций.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Зоны завода -->
+<div class="zone">
+  <div class="media img-reveal"><img src="https://images.unsplash.com/photo-1560166444-441876015a70?auto=format&fit=crop&w=1600&q=85" alt="Цех первичной разделки"></div>
+  <div class="txt">
+    <p class="eyebrow reveal">Зона 01</p>
+    <h2 class="h3 reveal d1">Приёмка и первичная разделка</h2>
+    <p class="reveal d2">Сырьё поступает в закрытый разгрузочный терминал с воздушной завесой.
+    Ветеринарный врач проверяет сопроводительные документы, температуру в толще продукта
+    и органолептику каждой партии до момента постановки на приёмку.</p>
+    <div class="spec">
+      <div class="reveal d3"><b>+2 °C</b><span>температура цеха</span></div>
+      <div class="reveal d3"><b>38</b><span>показателей входного контроля</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="zone flip">
+  <div class="media img-reveal"><img src="https://images.unsplash.com/photo-1708974140638-8554bc01690d?auto=format&fit=crop&w=1600&q=85" alt="Ручная обвалка и жиловка"></div>
+  <div class="txt">
+    <p class="eyebrow reveal">Зона 02</p>
+    <h2 class="h3 reveal d1">Обвалка и жиловка</h2>
+    <p class="reveal d2">Самая ручная операция на заводе. Мышечная ткань отделяется от жировой,
+    соединительной и костной вручную — только человек различает эти ткани на ощупь достаточно точно.
+    Каждый обвальщик проходит внутреннюю аттестацию раз в полгода.</p>
+    <div class="spec">
+      <div class="reveal d3"><b>64</b><span>рабочих места в цехе</span></div>
+      <div class="reveal d3"><b>100 %</b><span>ручной обвалки</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="zone">
+  <div class="media img-reveal"><img src="https://images.unsplash.com/photo-1762330018258-2cf9b8f80618?auto=format&fit=crop&w=1600&q=85" alt="Автоматизированная линия"></div>
+  <div class="txt">
+    <p class="eyebrow reveal">Зона 03</p>
+    <h2 class="h3 reveal d1">Куттерование и формовка</h2>
+    <p class="reveal d2">Вакуумные куттеры с контролем температуры фарша до десятых долей градуса.
+    Перегрев на два градуса разрушает эмульсию — поэтому процесс ведётся под непрерывным
+    приборным наблюдением, а не по таймеру.</p>
+    <div class="spec">
+      <div class="reveal d3"><b>0,3 °C</b><span>точность контроля</span></div>
+      <div class="reveal d3"><b>9</b><span>автоматических линий</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="zone flip">
+  <div class="media img-reveal"><img src="https://images.unsplash.com/photo-1529241160658-a8a2a0d86620?auto=format&fit=crop&w=1600&q=85" alt="Камеры созревания"></div>
+  <div class="txt">
+    <p class="eyebrow reveal">Зона 04</p>
+    <h2 class="h3 reveal d1">Камеры созревания</h2>
+    <p class="reveal d2">Четырнадцать климатических камер, каждая со своим режимом влажности,
+    температуры и скорости воздушного потока. Сыровяленые деликатесы проводят здесь
+    от 60 до 420 суток. Ускорить этот процесс нельзя — можно только испортить.</p>
+    <div class="spec">
+      <div class="reveal d3"><b>14</b><span>климатических камер</span></div>
+      <div class="reveal d3"><b>420</b><span>суток максимальная выдержка</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="zone">
+  <div class="media img-reveal"><img src="https://images.unsplash.com/photo-1658387575528-88b316c42371?auto=format&fit=crop&w=1600&q=85" alt="Лаборатория"></div>
+  <div class="txt">
+    <p class="eyebrow reveal">Зона 05</p>
+    <h2 class="h3 reveal d1">Испытательная лаборатория</h2>
+    <p class="reveal d2">Микробиология, физико-химия, гистология. Собственная лаборатория работает
+    в две смены и имеет право остановить любую партию — включая уже упакованную и готовую к отгрузке.
+    Протоколы хранятся пять лет и доступны партнёрам по запросу.</p>
+    <div class="spec">
+      <div class="reveal d3"><b>2 400</b><span>испытаний в месяц</span></div>
+      <div class="reveal d3"><b>5 лет</b><span>архив протоколов</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="zone flip">
+  <div class="media img-reveal"><img src="https://images.unsplash.com/photo-1592228533283-d78f7c1cf453?auto=format&fit=crop&w=1600&q=85" alt="Склад-холодильник"></div>
+  <div class="txt">
+    <p class="eyebrow reveal">Зона 06</p>
+    <h2 class="h3 reveal d1">Склад-холодильник и отгрузка</h2>
+    <p class="reveal d2">Единовременное хранение до 900 тонн при −18 °C и +2 °C в раздельных контурах.
+    Отгрузка через докшелтеры: продукт не соприкасается с наружным воздухом ни на секунду.
+    Температурный график каждой машины пишется в реальном времени.</p>
+    <div class="spec">
+      <div class="reveal d3"><b>900 т</b><span>единовременное хранение</span></div>
+      <div class="reveal d3"><b>24/7</b><span>телеметрия температуры</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- Кино-полоса -->
+<section class="cine">
+  <img src="https://images.unsplash.com/photo-1764565686713-de4ace49dccd?auto=format&fit=crop&w=2400&q=85" alt="Завод ночью" data-px="0.09">
+  <div class="cine-txt wrap">
+    <div style="align-self:center; max-width:50ch">
+      <h2 class="h2 reveal">Завод не останавливается<br>ни на один день в году</h2>
+      <p class="lead reveal d1" style="margin-top:26px">
+        Три смены, непрерывный цикл, плановое обслуживание оборудования по ночам.
+        Свежесть — это не обещание, а логистический расчёт.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Галерея -->
+<section class="section">
+  <div class="wrap">
+    <p class="eyebrow reveal">Фотохроника</p>
+    <h2 class="h1 reveal d1" style="max-width:15ch">Как это выглядит<br>изнутри</h2>
+    <div class="grid g3" style="margin-top:clamp(44px,6vh,80px)">
+      <div class="media img-reveal ratio-3-4"><img src="https://images.unsplash.com/photo-1651525670114-2b8117390b28?auto=format&fit=crop&w=900&q=85" alt="Смена в цехе"></div>
+      <div class="media img-reveal ratio-3-4" style="margin-top:clamp(20px,5vw,70px)"><img src="https://images.unsplash.com/photo-1617448570768-09ae7a069496?auto=format&fit=crop&w=900&q=85" alt="Технолог"></div>
+      <div class="media img-reveal ratio-3-4"><img src="https://images.unsplash.com/photo-1502333052765-1424f32cf5ca?auto=format&fit=crop&w=900&q=85" alt="Ручная нарезка"></div>
+      <div class="media img-reveal ratio-3-4" style="margin-top:clamp(20px,5vw,70px)"><img src="https://images.unsplash.com/photo-1630959302661-0005f0bb0b1c?auto=format&fit=crop&w=900&q=85" alt="Приборный контроль"></div>
+      <div class="media img-reveal ratio-3-4"><img src="https://images.unsplash.com/photo-1684259498900-afdea87b1a97?auto=format&fit=crop&w=900&q=85" alt="Лаборант"></div>
+      <div class="media img-reveal ratio-3-4" style="margin-top:clamp(20px,5vw,70px)"><img src="https://images.unsplash.com/photo-1671656202170-d382ace43d3c?auto=format&fit=crop&w=900&q=85" alt="Отгрузочный терминал"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <img src="https://images.unsplash.com/photo-1774887810190-5de1cc9cb06e?auto=format&fit=crop&w=2000&q=85" alt="" data-px="0.08">
+  <div class="wrap">
+    <p class="eyebrow center no-rule reveal">Открытое производство</p>
+    <h2 class="h1 reveal d1" style="max-width:19ch; margin-inline:auto">Экскурсия по заводу<br>для партнёров</h2>
+    <p class="lead reveal d2" style="margin:30px auto 0; text-align:center">
+      Полтора часа, полный маршрут от приёмки до отгрузки, без парадных декораций.
+      Проводим по будням, группы до восьми человек.
+    </p>
+    <div class="reveal d3" style="margin-top:44px; display:flex; justify-content:center">
+      <a class="btn solid" href="contacts.html"><span>Записаться</span></a>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="assets/layout.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

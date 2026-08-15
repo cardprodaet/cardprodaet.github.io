@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Контроль качества — Мясной дом Бородина</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .gate{ border:1px solid rgba(241,237,230,.12); padding:clamp(28px,3.4vw,52px); height:100%; transition:.7s var(--ease); position:relative; overflow:hidden; }
+  .gate:hover{ border-color:var(--wine); background:linear-gradient(160deg, rgba(122,30,35,.12), transparent 70%); }
+  .gate .g-num{ font-family:var(--serif); font-size:15px; letter-spacing:.2em; color:var(--wine-lt); margin-bottom:26px; }
+  .gate h3{ margin-bottom:18px; }
+  .gate ul{ list-style:none; padding:0; margin:22px 0 0; display:flex; flex-direction:column; gap:11px; }
+  .gate li{ font-size:14px; color:var(--steel); padding-left:18px; position:relative; }
+  .gate li::before{ content:""; position:absolute; left:0; top:9px; width:6px; height:1px; background:var(--wine-lt); }
+</style>
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<section class="page-hero">
+  <div class="hero-media" data-px="0.1">
+    <img src="https://images.unsplash.com/photo-1658387575528-88b316c42371?auto=format&fit=crop&w=2400&q=85" alt="Испытательная лаборатория">
+  </div>
+  <div class="hero-inner wrap">
+    <div class="crumbs"><a href="index.html">Главная</a> — Контроль качества</div>
+    <h1 class="h1">
+      <span class="mask-up"><span>Четыре ступени.</span></span>
+      <span class="mask-up"><span class="italic wine-text">Право вето у каждой.</span></span>
+    </h1>
+    <p class="lead reveal d2" style="margin-top:32px">
+      Партия проходит контроль четыре раза. Любая из ступеней может остановить продукт —
+      и это решение не подлежит пересмотру коммерческой службой.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid g4">
+      <div class="gate reveal">
+        <div class="g-num">СТУПЕНЬ 01</div>
+        <h3 class="h3">Входной контроль сырья</h3>
+        <p class="small">Ни один килограмм не попадает в производство без документов и лабораторного заключения.</p>
+        <ul>
+          <li>Ветеринарные свидетельства</li>
+          <li>Температура в толще продукта</li>
+          <li>Органолептическая оценка</li>
+          <li>Микробиология по 12 показателям</li>
+          <li>Антибиотики и тяжёлые металлы</li>
+        </ul>
+      </div>
+      <div class="gate reveal d1">
+        <div class="g-num">СТУПЕНЬ 02</div>
+        <h3 class="h3">Межоперационный контроль</h3>
+        <p class="small">Контрольные точки HACCP на каждом переделе: если параметр вышел за границы — линия останавливается.</p>
+        <ul>
+          <li>Температура фарша</li>
+          <li>Режимы термокамер</li>
+          <li>Смывы с оборудования</li>
+          <li>Контроль санитарной обработки</li>
+          <li>Взвешивание и рецептурный контроль</li>
+        </ul>
+      </div>
+      <div class="gate reveal d2">
+        <div class="g-num">СТУПЕНЬ 03</div>
+        <h3 class="h3">Лаборатория готовой продукции</h3>
+        <p class="small">Каждая партия проходит испытания до отгрузки. Продукт ждёт результат на складе временного хранения.</p>
+        <ul>
+          <li>Микробиологическая безопасность</li>
+          <li>Физико-химические показатели</li>
+          <li>Массовая доля белка и жира</li>
+          <li>Гистология — состав тканей</li>
+          <li>Дегустационная комиссия</li>
+        </ul>
+      </div>
+      <div class="gate reveal d3">
+        <div class="g-num">СТУПЕНЬ 04</div>
+        <h3 class="h3">Государственный ветнадзор</h3>
+        <p class="small">Внешний независимый контроль: ветеринарный врач государственной службы работает на площадке постоянно.</p>
+        <ul>
+          <li>Оформление во ФГИС «Меркурий»</li>
+          <li>Прослеживаемость каждой партии</li>
+          <li>Плановые и внеплановые отборы</li>
+          <li>Надзор Россельхознадзора</li>
+          <li>Аудиты сертифицирующих органов</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Лаборатория -->
+<section class="section" style="background:var(--graphite)">
+  <div class="wrap">
+    <div class="grid g-7-5 align-c">
+      <div>
+        <p class="eyebrow reveal">Собственная лаборатория</p>
+        <h2 class="h1 reveal d1">2 400 испытаний<br>каждый месяц</h2>
+        <p class="lead reveal d2" style="margin-top:32px">
+          Лаборатория работает в две смены и подчиняется напрямую генеральному директору —
+          не производству и не коммерческой службе. Это единственный способ сделать контроль независимым.
+        </p>
+        <div class="grid g2" style="margin-top:52px; gap:34px">
+          <div class="reveal d3">
+            <div style="font-family:var(--serif); font-size:38px" data-count="2400">0</div>
+            <div class="small muted">испытаний в месяц</div>
+          </div>
+          <div class="reveal d3">
+            <div style="font-family:var(--serif); font-size:38px" data-count="0.7" data-dec="1" data-suf=" %">0</div>
+            <div class="small muted">партий отклонено в 2025</div>
+          </div>
+          <div class="reveal d4">
+            <div style="font-family:var(--serif); font-size:38px" data-count="38">0</div>
+            <div class="small muted">показателей входного контроля</div>
+          </div>
+          <div class="reveal d4">
+            <div style="font-family:var(--serif); font-size:38px" data-count="5" data-suf=" лет">0</div>
+            <div class="small muted">хранение протоколов</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="media img-reveal ratio-4-5"><img src="https://images.unsplash.com/photo-1566216867955-5b2e8c77e45f?auto=format&fit=crop&w=1100&q=85" alt="Микробиологические испытания"></div>
+        <p class="figcap">Микробиологический отдел · посев проб</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Что проверяем -->
+<section class="section">
+  <div class="wrap">
+    <p class="eyebrow reveal">Показатели</p>
+    <h2 class="h1 reveal d1" style="max-width:16ch">Что именно<br>мы измеряем</h2>
+
+    <div style="margin-top:clamp(44px,6vh,80px)">
+      <table class="tbl">
+        <thead><tr><th>Группа показателей</th><th>Что определяем</th><th>Периодичность</th><th style="text-align:right">Норматив</th></tr></thead>
+        <tbody>
+          <tr class="reveal"><td><b>Микробиология</b></td><td>КМАФАнМ, БГКП, сальмонелла, листерия</td><td>Каждая партия</td><td style="text-align:right">ТР ТС 034/2013</td></tr>
+          <tr class="reveal"><td><b>Физико-химия</b></td><td>Влага, белок, жир, соль, нитрит натрия</td><td>Каждая партия</td><td style="text-align:right">ГОСТ 33673-2015</td></tr>
+          <tr class="reveal"><td><b>Гистология</b></td><td>Состав тканей, наличие растительного белка</td><td>Еженедельно</td><td style="text-align:right">ГОСТ 31479-2012</td></tr>
+          <tr class="reveal"><td><b>Антибиотики</b></td><td>Тетрациклиновая группа, левомицетин</td><td>Каждая партия сырья</td><td style="text-align:right">ТР ТС 021/2011</td></tr>
+          <tr class="reveal"><td><b>Тяжёлые металлы</b></td><td>Свинец, кадмий, мышьяк, ртуть</td><td>Ежемесячно</td><td style="text-align:right">ТР ТС 021/2011</td></tr>
+          <tr class="reveal"><td><b>Санитария</b></td><td>Смывы с оборудования, рук, спецодежды</td><td>Ежесменно</td><td style="text-align:right">Внутренний регламент</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- Дегустация -->
+<section class="cine">
+  <img src="https://images.unsplash.com/photo-1592686092916-672fa9e86866?auto=format&fit=crop&w=2400&q=85" alt="Дегустационная комиссия" data-px="0.09">
+  <div class="cine-txt wrap">
+    <div style="align-self:center; max-width:50ch">
+      <p class="eyebrow reveal">Последняя инстанция</p>
+      <h2 class="h2 reveal d1">Дегустационная комиссия<br>собирается каждый вторник</h2>
+      <p class="lead reveal d2" style="margin-top:26px">
+        Семь человек вслепую оценивают образцы всех выпускаемых позиций по пятибалльной шкале:
+        внешний вид, срез, консистенция, запах, вкус. Позиция с оценкой ниже 4,5 отправляется на пересмотр рецептуры.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <img src="https://images.unsplash.com/photo-1684259498900-afdea87b1a97?auto=format&fit=crop&w=2000&q=85" alt="" data-px="0.08">
+  <div class="wrap">
+    <h2 class="h1 reveal" style="max-width:22ch; margin-inline:auto">Запросите протоколы<br>испытаний по любой партии</h2>
+    <p class="lead reveal d2" style="margin:28px auto 0; text-align:center">Мы предоставляем их партнёрам без дополнительных условий.</p>
+    <div class="reveal d3" style="margin-top:44px; display:flex; justify-content:center; gap:16px; flex-wrap:wrap">
+      <a class="btn solid" href="contacts.html"><span>Запросить документы</span></a>
+      <a class="btn" href="certificates.html"><span>Сертификаты</span></a>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="assets/layout.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

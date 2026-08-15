@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Производство — Мясной дом Бородина</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;350;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .top-hero{ position:relative; min-height:min(72svh,600px); display:flex; align-items:flex-end; overflow:hidden }
+  .top-hero img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover }
+  .top-hero::after{ content:""; position:absolute; inset:0; background:linear-gradient(to top, rgba(19,18,17,.8), rgba(19,18,17,.08) 62%) }
+  .top-hero .in{ position:relative; z-index:3; color:#fff; padding:0 var(--pad) clamp(28px,4vw,56px); width:100% }
+  .stp{ display:grid; grid-template-columns:.5fr 2fr 3fr; gap:clamp(14px,2.4vw,44px); padding:clamp(22px,2.6vw,38px) 0;
+    border-bottom:1px solid var(--line); align-items:start }
+  .stp .n{ font-family:var(--serif); font-size:clamp(20px,2vw,32px); color:var(--wine) }
+  .stp h3{ font-size:clamp(16px,1.4vw,22px) }
+  @media(max-width:900px){ .stp{ grid-template-columns:1fr; gap:8px } }
+</style>
+</head>
+<body>
+
+<div id="layout-top"></div>
+
+<section class="top-hero">
+  <img src="https://images.unsplash.com/photo-1652211955967-99c892925469?auto=format&fit=crop&w=2400&q=88" alt="Производственный цех">
+  <div class="in">
+    <p class="ovl" style="color:rgba(255,255,255,.72)">Наш завод</p>
+    <h1 class="d1 serif" style="margin-top:12px; color:#fff; max-width:16ch">Всё делаем сами —<br>и отвечаем за это</h1>
+    <p style="margin-top:14px; color:rgba(255,255,255,.86); max-width:50ch">
+      18 400 м² в 30 километрах от Москвы. От приёмки сырья до печати даты на упаковке —
+      один контур ответственности.
+    </p>
+  </div>
+</section>
+
+<!-- Цифры -->
+<section class="sec sm wrap">
+  <div class="usp" style="border-top:0">
+    <div class="rv"><b style="font-family:var(--serif); font-size:34px; font-weight:400">27</b><p class="sm">лет производства</p></div>
+    <div class="rv dl1"><b style="font-family:var(--serif); font-size:34px; font-weight:400">640</b><p class="sm">человек в цехах</p></div>
+    <div class="rv dl2"><b style="font-family:var(--serif); font-size:34px; font-weight:400">168</b><p class="sm">позиций в линейке</p></div>
+    <div class="rv dl3"><b style="font-family:var(--serif); font-size:34px; font-weight:400">2 400 т</b><p class="sm">продукции в год</p></div>
+  </div>
+</section>
+
+<!-- Этапы -->
+<section class="sec wrap" style="padding-top:0">
+  <div style="max-width:44ch; margin-bottom:clamp(24px,3vw,44px)">
+    <p class="ovl rv">Как устроен цикл</p>
+    <h2 class="d2 serif rv" style="margin-top:10px">Семь переделов<br>одной партии</h2>
+  </div>
+
+  <div style="border-top:1px solid var(--line)">
+    <div class="stp rv"><span class="n">01</span><h3>Приёмка и входной контроль</h3>
+      <p class="sm">Закрытый терминал, ветеринарный врач проверяет документы, клейма и температуру
+      в толще партии. До заключения лаборатории продукт стоит в изоляторе. 38 показателей.</p></div>
+    <div class="stp rv"><span class="n">02</span><h3>Разделка и обвалка</h3>
+      <p class="sm">Ручная обвалка на охлаждённых столах при +2 °C. Мышечная ткань отделяется
+      от жировой и соединительной вручную — автоматика так не умеет.</p></div>
+    <div class="stp rv"><span class="n">03</span><h3>Посол и массирование</h3>
+      <p class="sm">Вакуумные массажёры распределяют рассол равномерно. Без инъекционных ускорителей:
+      от 18 до 72 часов в зависимости от рецептуры.</p></div>
+    <div class="stp rv"><span class="n">04</span><h3>Куттерование</h3>
+      <p class="sm">Контроль температуры фарша до 0,3 градуса: перегрев на два градуса
+      разрушает эмульсию и структуру готового продукта.</p></div>
+    <div class="stp rv"><span class="n">05</span><h3>Созревание</h3>
+      <p class="sm">Четырнадцать климатических камер. Сыровяленые позиции проводят здесь
+      от 60 до 420 суток. Ускорить нельзя — можно только испортить.</p></div>
+    <div class="stp rv"><span class="n">06</span><h3>Термообработка и копчение</h3>
+      <p class="sm">Дым — от сжигания буковой щепы. Жидкий дым не применяется ни в одной
+      из 168 рецептур. Контроль до 71 °C в центре батона.</p></div>
+    <div class="stp rv"><span class="n">07</span><h3>Упаковка и отгрузка</h3>
+      <p class="sm">Модифицированная газовая среда без консервантов, металлодетекция 100 %,
+      отгрузка через герметичный докшелтер.</p></div>
+  </div>
+</section>
+
+<!-- Тёмный блок: качество -->
+<section class="dark-blk">
+  <div class="split">
+    <div class="vis"><img src="https://images.unsplash.com/photo-1566216867955-5b2e8c77e45f?auto=format&fit=crop&w=1600&q=85" alt="Лаборатория"></div>
+    <div class="txt">
+      <p class="ovl rv">Контроль качества</p>
+      <h2 class="d2 serif rv dl1" style="margin-top:14px">Собственная лаборатория<br>с правом вето</h2>
+      <p class="lead rv dl2" style="margin-top:20px; color:rgba(247,245,241,.78)">
+        Подчиняется напрямую генеральному директору — не производству и не отделу продаж.
+        Может остановить любую партию, включая упакованную и готовую к отгрузке.
+        За 2025 год отклонено 0,7 % партий: они утилизированы, а не уценены.
+      </p>
+      <div class="spec">
+        <div class="rv dl2"><b>2 400</b><span>испытаний в месяц</span></div>
+        <div class="rv dl3"><b>46</b><span>методик в аккредитации</span></div>
+        <div class="rv dl4"><b>5 лет</b><span>архив протоколов</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Чистый состав -->
+<section class="sec wrap">
+  <div class="setrow" style="display:grid; grid-template-columns:1fr 1fr; gap:clamp(20px,3vw,56px); align-items:center">
+    <div>
+      <p class="ovl rv">Состав</p>
+      <h2 class="d2 serif rv" style="margin-top:10px">Чего вы не найдёте<br>в наших продуктах</h2>
+      <p class="lead rv dl1" style="margin-top:18px">
+        Каждый исключённый компонент приходится компенсировать технологией: лучшим сырьём,
+        более длинным циклом, более точным режимом. Поэтому короткий состав дороже в производстве,
+        а не дешевле.
+      </p>
+    </div>
+    <div class="rv dl1" style="background:var(--paper-2); padding:clamp(22px,2.6vw,40px)">
+      <div style="display:flex; flex-direction:column; gap:14px">
+        <div style="display:flex; justify-content:space-between; padding-bottom:13px; border-bottom:1px solid var(--sand)"><span>Усилители вкуса</span><span class="mut sm">не применяем</span></div>
+        <div style="display:flex; justify-content:space-between; padding-bottom:13px; border-bottom:1px solid var(--sand)"><span>Соевый белок</span><span class="mut sm">не применяем</span></div>
+        <div style="display:flex; justify-content:space-between; padding-bottom:13px; border-bottom:1px solid var(--sand)"><span>Каррагинан</span><span class="mut sm">не применяем</span></div>
+        <div style="display:flex; justify-content:space-between; padding-bottom:13px; border-bottom:1px solid var(--sand)"><span>ГМО-компоненты</span><span class="mut sm">не применяем</span></div>
+        <div style="display:flex; justify-content:space-between; padding-bottom:13px; border-bottom:1px solid var(--sand)"><span>Жидкий дым</span><span class="mut sm">не применяем</span></div>
+        <div style="display:flex; justify-content:space-between"><span>Мясо механической обвалки</span><span class="mut sm">не применяем</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Сертификаты -->
+<section class="sec wrap" style="padding-top:0">
+  <div class="between" style="margin-bottom:clamp(18px,2vw,30px)">
+    <div><p class="ovl rv">Документы</p><h2 class="d3 serif rv" style="margin-top:8px">Сертификаты и стандарты</h2></div>
+  </div>
+  <div class="row c4">
+    <div class="rv" style="background:var(--paper-2); padding:clamp(20px,2.2vw,32px)">
+      <b style="font-family:var(--serif); font-size:21px; font-weight:400">ISO 22000</b>
+      <p class="sm" style="margin-top:10px">Менеджмент безопасности пищевой продукции. Действует до 12.2027.</p>
+    </div>
+    <div class="rv dl1" style="background:var(--paper-2); padding:clamp(20px,2.2vw,32px)">
+      <b style="font-family:var(--serif); font-size:21px; font-weight:400">ISO 9001</b>
+      <p class="sm" style="margin-top:10px">Менеджмент качества. Надзорный аудит пройден в марте 2026.</p>
+    </div>
+    <div class="rv dl2" style="background:var(--paper-2); padding:clamp(20px,2.2vw,32px)">
+      <b style="font-family:var(--serif); font-size:21px; font-weight:400">ХАССП</b>
+      <p class="sm" style="margin-top:10px">14 критических контрольных точек, ежесменный мониторинг.</p>
+    </div>
+    <div class="rv dl3" style="background:var(--paper-2); padding:clamp(20px,2.2vw,32px)">
+      <b style="font-family:var(--serif); font-size:21px; font-weight:400">ТР ТС 034</b>
+      <p class="sm" style="margin-top:10px">Декларации соответствия на все восемь товарных групп.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Промо -->
+<section class="promo wrap" style="min-height:min(58svh,460px)">
+  <img src="https://images.unsplash.com/photo-1764565686713-de4ace49dccd?auto=format&fit=crop&w=2000&q=85" alt="Завод">
+  <div class="promo-in">
+    <p class="ovl" style="color:rgba(255,255,255,.72)">Открытое производство</p>
+    <h2 class="d2 serif rv" style="margin-top:12px; color:#fff">Приезжайте<br>и посмотрите сами</h2>
+    <p class="rv dl1" style="margin-top:14px">Экскурсии по будням для партнёров и шеф-поваров. Группы до восьми человек.</p>
+    <div class="rv dl2" style="margin-top:24px"><a class="btn light" href="delivery.html#contacts"><span>Записаться</span></a></div>
+  </div>
+</section>
+
+<div id="layout-foot"></div>
+
+<script src="assets/layout.js"></script>
+<script src="assets/shop.js"></script>
+</body>
+</html>

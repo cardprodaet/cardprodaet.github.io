@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Подборки — Мясной дом Бородина</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;350;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .look{ position:relative; min-height:min(86svh,700px); display:flex; align-items:flex-end; overflow:hidden }
+  .look img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover }
+  .look::after{ content:""; position:absolute; inset:0; background:linear-gradient(to top, rgba(19,18,17,.78), rgba(19,18,17,.05) 62%) }
+  .look-in{ position:relative; z-index:3; color:#fff; padding:0 var(--pad) clamp(28px,4vw,56px); width:100% }
+  .look-in p{ color:rgba(255,255,255,.84); max-width:52ch }
+  .setrow{ display:grid; grid-template-columns:1.1fr .9fr; gap:clamp(20px,3vw,56px); align-items:center }
+  @media(max-width:900px){ .setrow{ grid-template-columns:1fr } }
+</style>
+</head>
+<body>
+
+<div id="layout-top"></div>
+
+<!-- Обложка -->
+<section class="look">
+  <img src="https://images.unsplash.com/photo-1695606452981-bd5e7dab4e6d?auto=format&fit=crop&w=2400&q=88" alt="Мясная доска">
+  <div class="look-in">
+    <p class="ovl" style="color:rgba(255,255,255,.72)">Подборка · осень 2026</p>
+    <h1 class="d1 serif" style="margin-top:12px; color:#fff; max-width:15ch">Мясная доска<br>на четверых</h1>
+    <p style="margin-top:14px">Пять позиций, которые не спорят друг с другом: две сыровяленые,
+    одна варёно-копчёная, ветчина и паштет. Плюс хлеб, горчица и корнишоны.</p>
+    <div style="margin-top:26px; display:flex; gap:12px; flex-wrap:wrap">
+      <a class="btn light" href="catalog.html"><span>Купить набор · 2 480 ₽</span></a>
+      <a class="btn" style="background:transparent; border-color:rgba(255,255,255,.5); color:#fff" href="#how"><span>Как собрать</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- Состав набора -->
+<section class="sec wrap">
+  <div class="between" style="margin-bottom:clamp(18px,2vw,32px)">
+    <div>
+      <p class="ovl rv">Что внутри</p>
+      <h2 class="d2 serif rv" style="margin-top:8px">Пять позиций набора</h2>
+    </div>
+    <a class="tlink rv" href="catalog.html">Собрать свой</a>
+  </div>
+  <div class="row c5" data-grid="new"></div>
+</section>
+
+<!-- Как собрать -->
+<section class="dark-blk" id="how">
+  <div class="split">
+    <div class="vis"><img src="https://images.unsplash.com/photo-1680457142833-9de226488fbb?auto=format&fit=crop&w=1600&q=85" alt="Сборка доски"></div>
+    <div class="txt">
+      <p class="ovl rv">Инструкция</p>
+      <h2 class="d2 serif rv dl1" style="margin-top:14px">Двенадцать минут<br>до готового стола</h2>
+      <div style="margin-top:clamp(22px,3vw,36px); display:flex; flex-direction:column; gap:20px">
+        <div class="rv dl1" style="display:grid; grid-template-columns:auto 1fr; gap:18px">
+          <span class="serif" style="font-size:26px; color:var(--grey-2)">01</span>
+          <p style="margin:0; color:rgba(247,245,241,.78)">Достаньте деликатесы из холодильника за двадцать минут до подачи —
+          холодный жир не отдаёт аромат.</p>
+        </div>
+        <div class="rv dl2" style="display:grid; grid-template-columns:auto 1fr; gap:18px">
+          <span class="serif" style="font-size:26px; color:var(--grey-2)">02</span>
+          <p style="margin:0; color:rgba(247,245,241,.78)">Разложите от светлого к тёмному: ветчина, варёно-копчёная,
+          хамон, салями. Глаз читает доску слева направо.</p>
+        </div>
+        <div class="rv dl3" style="display:grid; grid-template-columns:auto 1fr; gap:18px">
+          <span class="serif" style="font-size:26px; color:var(--grey-2)">03</span>
+          <p style="margin:0; color:rgba(247,245,241,.78)">Между мясом положите кислое и сладкое: корнишоны, груша, инжир.
+          Они снимают жирность и обновляют вкус.</p>
+        </div>
+        <div class="rv dl4" style="display:grid; grid-template-columns:auto 1fr; gap:18px">
+          <span class="serif" style="font-size:26px; color:var(--grey-2)">04</span>
+          <p style="margin:0; color:rgba(247,245,241,.78)">Хлеб — отдельно, чтобы не впитывал влагу.
+          Нож для каждого сорта свой, иначе вкусы смешаются.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Другие подборки -->
+<section class="sec wrap">
+  <div class="between" style="margin-bottom:clamp(18px,2vw,32px)">
+    <div>
+      <p class="ovl rv">Ещё идеи</p>
+      <h2 class="d2 serif rv" style="margin-top:8px">Другие подборки</h2>
+    </div>
+  </div>
+  <div class="row c3">
+    <a class="tile rv" style="aspect-ratio:4/5" href="#">
+      <img src="https://images.unsplash.com/photo-1766589152317-2bafe6f2923c?auto=format&fit=crop&w=900&q=85" alt="Гриль на выходные">
+      <span class="tile-t"><b>Гриль на выходные</b><span>4 позиции · от 1 940 ₽</span></span>
+    </a>
+    <a class="tile rv dl1" style="aspect-ratio:4/5" href="#">
+      <img src="https://images.unsplash.com/photo-1691480241974-92481cef09ff?auto=format&fit=crop&w=900&q=85" alt="Завтрак">
+      <span class="tile-t"><b>Завтрак на двоих</b><span>3 позиции · от 1 180 ₽</span></span>
+    </a>
+    <a class="tile rv dl2" style="aspect-ratio:4/5" href="#">
+      <img src="https://images.unsplash.com/photo-1579366948929-444eb79881eb?auto=format&fit=crop&w=900&q=85" alt="К бокалу вина">
+      <span class="tile-t"><b>К бокалу вина</b><span>3 позиции · от 1 620 ₽</span></span>
+    </a>
+  </div>
+</section>
+
+<!-- Совет шефа -->
+<section class="promo wrap" style="min-height:min(60svh,480px)">
+  <img src="https://images.unsplash.com/photo-1663530761401-15eefb544889?auto=format&fit=crop&w=2000&q=85" alt="Шеф-повар">
+  <div class="promo-in">
+    <p class="ovl" style="color:rgba(255,255,255,.72)">Совет шефа</p>
+    <p class="serif rv" style="font-size:clamp(20px,2.2vw,34px); line-height:1.32; color:#fff; margin-top:14px; font-style:italic">
+      «Хорошему продукту нужно минимум вмешательства. Задача повара — не мешать ему быть собой.»
+    </p>
+    <p class="xs rv dl1" style="margin-top:18px; color:rgba(255,255,255,.7)">Артём Волошин · шеф-повар ресторана «Обсерватория»</p>
+  </div>
+</section>
+
+<div id="layout-foot"></div>
+
+<script src="assets/layout.js"></script>
+<script src="assets/shop.js"></script>
+</body>
+</html>

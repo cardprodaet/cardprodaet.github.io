@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Доставка — Мясной дом Бородина</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .chain{ display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid rgba(241,237,230,.12); }
+  .chain > div{ padding:clamp(30px,4vw,56px) clamp(14px,2vw,32px); border-right:1px solid rgba(241,237,230,.12); position:relative; }
+  .chain > div:last-child{ border-right:0; }
+  .chain .t{ font-family:var(--serif); font-size:clamp(30px,3.4vw,52px); color:var(--wine-lt); line-height:1; }
+  .chain h3{ font-size:19px; margin:20px 0 12px; }
+  @media(max-width:900px){ .chain{ grid-template-columns:1fr; } .chain > div{ border-right:0; border-bottom:1px solid rgba(241,237,230,.12); } }
+</style>
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<section class="page-hero" style="min-height:64svh">
+  <div class="hero-media" data-px="0.1">
+    <img src="https://images.unsplash.com/photo-1671656202170-d382ace43d3c?auto=format&fit=crop&w=2400&q=85" alt="Отгрузочный терминал">
+  </div>
+  <div class="hero-inner wrap">
+    <div class="crumbs"><a href="index.html">Главная</a> — Доставка</div>
+    <h1 class="h1">
+      <span class="mask-up"><span>Холодовая цепь</span></span>
+      <span class="mask-up"><span class="italic wine-text">без единого разрыва</span></span>
+    </h1>
+    <p class="lead reveal d2" style="margin-top:30px">
+      Свежесть — это не свойство продукта, а результат логистики.
+      Собственный рефрижераторный автопарк и телеметрия температуры на каждой машине.
+    </p>
+  </div>
+</section>
+
+<!-- Цепь -->
+<section class="section">
+  <div class="wrap">
+    <p class="eyebrow reveal">Как это работает</p>
+    <h2 class="h1 reveal d1" style="max-width:16ch; margin-bottom:clamp(44px,6vh,80px)">Четыре звена<br>одной цепи</h2>
+
+    <div class="chain">
+      <div class="reveal">
+        <div class="t">−18°</div>
+        <h3>Склад-холодильник</h3>
+        <p class="small">Раздельные температурные контуры для замороженной и охлаждённой продукции. Единовременное хранение до 900 тонн.</p>
+      </div>
+      <div class="reveal d1">
+        <div class="t">+2°</div>
+        <h3>Отгрузка через докшелтер</h3>
+        <p class="small">Кузов стыкуется с рампой герметично. Продукт не соприкасается с наружным воздухом ни на секунду.</p>
+      </div>
+      <div class="reveal d2">
+        <div class="t">24/7</div>
+        <h3>Транспорт с телеметрией</h3>
+        <p class="small">62 рефрижератора собственного автопарка. Температурный график каждой ходки пишется и хранится год.</p>
+      </div>
+      <div class="reveal d3">
+        <div class="t">12 ч</div>
+        <h3>Доставка до полки</h3>
+        <p class="small">Средний срок от выхода из цеха до витрины магазина в Москве и ближнем Подмосковье.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Условия -->
+<section class="section" style="background:var(--graphite)">
+  <div class="wrap">
+    <div class="grid g-5-7">
+      <div>
+        <p class="eyebrow reveal">Частным покупателям</p>
+        <h2 class="h2 reveal d1">Доставка из фирменных<br>магазинов</h2>
+        <p class="reveal d2" style="margin-top:26px; max-width:44ch">
+          Заказ, оформленный до 14:00, доставляется в тот же день. Курьер работает
+          с термоконтейнером — продукт приезжает в том же состоянии, в каком покинул витрину.
+        </p>
+        <div class="reveal d3" style="margin-top:40px; display:flex; gap:14px; flex-wrap:wrap">
+          <span class="pill">Термоконтейнер</span>
+          <span class="pill">Оплата при получении</span>
+          <span class="pill">Интервал 2 часа</span>
+        </div>
+      </div>
+      <div>
+        <table class="tbl">
+          <thead><tr><th>Зона</th><th>Срок</th><th>Минимальный заказ</th><th style="text-align:right">Стоимость</th></tr></thead>
+          <tbody>
+            <tr class="reveal"><td><b>Москва в пределах МКАД</b></td><td>в день заказа</td><td>2 500 ₽</td><td style="text-align:right">бесплатно от 5 000 ₽</td></tr>
+            <tr class="reveal"><td><b>До 20 км от МКАД</b></td><td>в день заказа</td><td>3 500 ₽</td><td style="text-align:right">490 ₽</td></tr>
+            <tr class="reveal"><td><b>20—50 км от МКАД</b></td><td>следующий день</td><td>5 000 ₽</td><td style="text-align:right">890 ₽</td></tr>
+            <tr class="reveal"><td><b>Самовывоз с завода</b></td><td>через 2 часа</td><td>—</td><td style="text-align:right">бесплатно</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Опт -->
+<section class="section">
+  <div class="wrap">
+    <div class="grid g2 align-c">
+      <div class="media img-reveal ratio-3-2">
+        <img src="https://images.unsplash.com/photo-1592228533283-d78f7c1cf453?auto=format&fit=crop&w=1400&q=85" alt="Холодный склад">
+      </div>
+      <div>
+        <p class="eyebrow reveal">Партнёрам</p>
+        <h2 class="h2 reveal d1">Логистика<br>для торговых точек</h2>
+        <p class="reveal d2" style="margin-top:26px; max-width:46ch">
+          Поставка шесть дней в неделю по согласованному графику. Для сетей — работа по EDI,
+          для ресторанов — доставка к открытию кухни. Все машины оборудованы регистраторами температуры,
+          отчёт прикладывается к каждой накладной.
+        </p>
+        <div class="reveal d3" style="margin-top:36px">
+          <a class="link-arrow" href="wholesale.html">Условия для партнёров →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" style="background:var(--graphite)">
+  <div class="wrap">
+    <div class="grid g-5-7">
+      <div><p class="eyebrow reveal">Вопросы</p><h2 class="h2 reveal d1">Частые<br>вопросы</h2></div>
+      <div class="acc">
+        <div class="acc-item open">
+          <button class="acc-h">Как сохраняется температура в пути?<i class="pm"></i></button>
+          <div class="acc-c" style="max-height:180px"><div><p>Курьерская доставка выполняется в термоконтейнерах с хладоэлементами,
+          межгородская — рефрижераторами с непрерывной записью температурного графика. Отчёт доступен по запросу.</p></div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-h">Что делать, если продукт не устроил?<i class="pm"></i></button>
+          <div class="acc-c"><div><p>Сообщите в течение суток с момента получения — мы заменим позицию или вернём деньги
+          без разбирательств. Партия при этом отправляется на внутреннее расследование в лабораторию.</p></div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-h">Доставляете ли вы в другие регионы?<i class="pm"></i></button>
+          <div class="acc-c"><div><p>Регулярные поставки — в пределах Московской области. В другие регионы работаем
+          через дистрибьюторов с собственным холодным складом.</p></div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-h">Можно ли заказать нарезку под мероприятие?<i class="pm"></i></button>
+          <div class="acc-c"><div><p>Да. Оформление заказа на банкет — за трое суток. Возможна нестандартная фасовка,
+          подарочная упаковка и подбор ассортимента вместе с нашим технологом.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <img src="https://images.unsplash.com/photo-1764565686713-de4ace49dccd?auto=format&fit=crop&w=2000&q=85" alt="" data-px="0.08">
+  <div class="wrap">
+    <h2 class="h1 reveal" style="max-width:18ch; margin-inline:auto">Оформить заказ<br>с доставкой</h2>
+    <div class="reveal d2" style="margin-top:44px; display:flex; justify-content:center; gap:16px; flex-wrap:wrap">
+      <a class="btn solid" href="catalog.html"><span>В каталог</span></a>
+      <a class="btn" href="contacts.html"><span>Задать вопрос</span></a>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="assets/layout.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

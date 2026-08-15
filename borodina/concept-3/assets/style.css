@@ -1,0 +1,487 @@
+/* ============================================================
+   МЯСНОЙ ДОМ БОРОДИНА — Концепция III «АТЕЛЬЕ»
+   Luxury editorial. Apple × Rolls-Royce × Aman × Michelin.
+   ============================================================ */
+
+:root{
+  --bg:      #0F0F10;
+  --surface: #181818;
+  --surface2:#1F1F20;
+  --cream:   #F5F2ED;
+  --cream-2: #CFC9C0;
+  --mute:    #8B857C;
+  --mute-2:  #5C574F;
+  --wine:    #5E0E13;
+  --wine-lt: #8A1D24;
+  --bronze:  #8A5C3A;
+  --bronze-l:#B5814F;
+
+  --serif: "Cormorant Garamond", "Times New Roman", serif;
+  --sans:  "Inter", -apple-system, "Helvetica Neue", sans-serif;
+
+  --e:   cubic-bezier(.22,.61,.36,1);
+  --eo:  cubic-bezier(.16,1,.3,1);
+  --ei:  cubic-bezier(.7,0,.3,1);
+
+  --pad: clamp(20px, 5vw, 100px);
+  --max: 1680px;
+}
+
+*,*::before,*::after{ box-sizing:border-box }
+
+html{ scroll-behavior:smooth; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale }
+
+body{
+  margin:0; background:var(--bg); color:var(--cream);
+  font-family:var(--sans); font-weight:300; font-size:16px; line-height:1.72;
+  overflow-x:hidden;
+}
+body.lock{ overflow:hidden }
+
+img{ display:block; max-width:100% }
+a{ color:inherit; text-decoration:none }
+button{ font-family:inherit; cursor:pointer }
+::selection{ background:var(--wine); color:var(--cream) }
+::-webkit-scrollbar{ width:9px }
+::-webkit-scrollbar-track{ background:var(--bg) }
+::-webkit-scrollbar-thumb{ background:#2A2A2C }
+::-webkit-scrollbar-thumb:hover{ background:var(--wine-lt) }
+
+/* ---------- Прелоадер ---------- */
+.pre{
+  position:fixed; inset:0; z-index:300; background:var(--bg);
+  display:flex; align-items:center; justify-content:center; flex-direction:column;
+  transition:opacity 1s var(--e), visibility 1s;
+}
+.pre.done{ opacity:0; visibility:hidden }
+.pre-mark{ font-family:var(--serif); font-size:clamp(28px,4vw,60px); letter-spacing:.18em; font-weight:300; overflow:hidden }
+.pre-mark span{ display:inline-block; transform:translateY(105%); animation:preIn 1.1s var(--eo) forwards }
+@keyframes preIn{ to{ transform:none } }
+.pre-bar{ width:min(240px,42vw); height:1px; background:rgba(245,242,237,.16); margin-top:34px; position:relative; overflow:hidden }
+.pre-bar i{ position:absolute; inset:0 auto 0 0; width:0; background:var(--bronze-l); transition:width .35s linear }
+.pre-num{ margin-top:16px; font-size:10px; letter-spacing:.34em; color:var(--mute) }
+
+/* ---------- Кастомный курсор ---------- */
+.cur, .cur-d{
+  position:fixed; top:0; left:0; z-index:250; pointer-events:none;
+  border-radius:50%; mix-blend-mode:difference; will-change:transform;
+}
+.cur{ width:6px; height:6px; background:var(--cream); margin:-3px 0 0 -3px }
+.cur-d{
+  width:38px; height:38px; border:1px solid rgba(245,242,237,.5); margin:-19px 0 0 -19px;
+  transition:width .45s var(--e), height .45s var(--e), margin .45s var(--e), background .45s var(--e), border-color .45s;
+}
+.cur-d.grow{ width:78px; height:78px; margin:-39px 0 0 -39px; background:rgba(245,242,237,.1); border-color:transparent }
+@media (hover:none),(max-width:900px){ .cur,.cur-d{ display:none } }
+
+/* ---------- Типографика ---------- */
+h1,h2,h3,h4{
+  font-family:var(--serif); font-weight:300; line-height:1; letter-spacing:-.018em; margin:0;
+  overflow-wrap:break-word;
+}
+.t-xl{ font-size:clamp(50px,11.5vw,210px); line-height:.87; letter-spacing:-.034em }
+.t-lg{ font-size:clamp(38px,7vw,124px); line-height:.93 }
+.t-md{ font-size:clamp(29px,4.4vw,76px); line-height:1.02 }
+.t-sm{ font-size:clamp(21px,2.2vw,38px); line-height:1.16 }
+.t-xs{ font-size:clamp(18px,1.5vw,25px); line-height:1.24 }
+.it{ font-style:italic }
+.br{ color:var(--bronze-l) }
+.wn{ color:var(--wine-lt) }
+
+.kicker{
+  font-size:10px; font-weight:500; letter-spacing:.4em; text-transform:uppercase;
+  color:var(--mute); margin:0 0 28px; display:flex; align-items:center; gap:15px;
+}
+.kicker::before{ content:""; width:clamp(20px,3.4vw,48px); height:1px; background:var(--bronze); flex:none }
+.kicker.plain::before{ display:none }
+.kicker.mid{ justify-content:center }
+
+.lead{ font-size:clamp(17px,1.32vw,21px); line-height:1.78; color:var(--cream-2); font-weight:250; max-width:62ch }
+p{ color:var(--cream-2); font-weight:250 }
+.note{ font-size:13px; line-height:1.7; color:var(--mute) }
+.caps{ font-size:9.5px; letter-spacing:.32em; text-transform:uppercase; color:var(--mute) }
+
+/* ---------- Раскладка ---------- */
+.wrap{ max-width:var(--max); margin:0 auto; padding-inline:var(--pad) }
+.narrow{ max-width:1120px; margin:0 auto; padding-inline:var(--pad) }
+.sec{ padding-block:clamp(92px,14vh,210px); position:relative }
+.sec.tight{ padding-block:clamp(60px,8vh,120px) }
+.grid{ display:grid; gap:clamp(26px,3.6vw,72px) }
+.g2{ grid-template-columns:repeat(2,1fr) }
+.g3{ grid-template-columns:repeat(3,1fr) }
+.g4{ grid-template-columns:repeat(4,1fr) }
+.g64{ grid-template-columns:6fr 4fr }
+.g46{ grid-template-columns:4fr 6fr }
+.g73{ grid-template-columns:7fr 3fr }
+.ac{ align-items:center } .ae{ align-items:flex-end }
+.line{ height:1px; background:rgba(245,242,237,.1); border:0; margin:0 }
+
+/* ---------- Навигация: стеклянная капсула ---------- */
+.nav{
+  position:fixed; z-index:90; top:22px; left:50%; transform:translateX(-50%);
+  width:min(calc(100% - var(--pad)*2), 1560px);
+  display:flex; align-items:center; justify-content:space-between; gap:24px;
+  padding:14px 16px 14px 26px; border-radius:100px;
+  border:1px solid rgba(245,242,237,.09);
+  background:rgba(15,15,16,.42);
+  backdrop-filter:blur(22px) saturate(150%);
+  -webkit-backdrop-filter:blur(22px) saturate(150%);
+  transition:transform .8s var(--e), background .7s var(--e), border-color .7s, top .7s var(--e), box-shadow .7s;
+}
+.nav.solid{ background:rgba(15,15,16,.8); box-shadow:0 18px 50px rgba(0,0,0,.4) }
+.nav.hide{ transform:translate(-50%,-150%) }
+
+.brand{ display:flex; align-items:baseline; gap:12px; white-space:nowrap }
+.brand b{ font-family:var(--serif); font-size:20px; font-weight:400; letter-spacing:.12em }
+.brand i{ font-style:normal; font-size:7.5px; letter-spacing:.36em; color:var(--mute); text-transform:uppercase }
+
+.nav-links{ display:flex; align-items:center; gap:clamp(14px,1.7vw,30px) }
+.nav-links a{
+  font-size:10.5px; letter-spacing:.19em; text-transform:uppercase; color:var(--cream-2);
+  position:relative; padding-block:5px; transition:color .5s var(--e);
+}
+.nav-links a::after{
+  content:""; position:absolute; left:0; bottom:0; width:100%; height:1px; background:var(--bronze-l);
+  transform:scaleX(0); transform-origin:right; transition:transform .6s var(--eo);
+}
+.nav-links a:hover{ color:var(--cream) }
+.nav-links a:hover::after{ transform:scaleX(1); transform-origin:left }
+.nav-links a.on{ color:var(--cream) }
+.nav-links a.on::after{ transform:scaleX(1); background:var(--wine-lt) }
+
+.nav-r{ display:flex; align-items:center; gap:14px }
+.pill-btn{
+  display:inline-flex; align-items:center; gap:10px; padding:13px 24px; border-radius:100px;
+  border:1px solid rgba(245,242,237,.18); font-size:10px; letter-spacing:.22em; text-transform:uppercase;
+  background:transparent; color:var(--cream); position:relative; overflow:hidden; white-space:nowrap;
+  transition:border-color .6s var(--e), color .6s var(--e);
+}
+.pill-btn span{ position:relative; z-index:2 }
+.pill-btn::before{
+  content:""; position:absolute; inset:0; background:var(--wine); border-radius:100px;
+  transform:scale(0); transition:transform .7s var(--eo);
+}
+.pill-btn:hover{ border-color:var(--wine) }
+.pill-btn:hover::before{ transform:scale(1) }
+
+.burger{
+  width:44px; height:44px; border-radius:50%; border:1px solid rgba(245,242,237,.18);
+  background:transparent; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:5px;
+  transition:border-color .5s, background .5s; flex:none;
+}
+.burger:hover{ border-color:var(--bronze-l) }
+.burger i{ width:15px; height:1px; background:var(--cream); transition:transform .5s var(--e) }
+body.menu .burger i:first-child{ transform:translateY(3px) rotate(45deg) }
+body.menu .burger i:last-child{ transform:translateY(-3px) rotate(-45deg) }
+
+/* ---------- Полноэкранное меню ---------- */
+.sheet{
+  position:fixed; inset:0; z-index:85; background:var(--bg);
+  clip-path:circle(0% at calc(100% - 60px) 46px);
+  transition:clip-path 1.1s var(--eo); pointer-events:none;
+  display:grid; grid-template-columns:1.1fr .9fr;
+}
+body.menu .sheet{ clip-path:circle(150% at calc(100% - 60px) 46px); pointer-events:auto }
+.sheet-l{ padding:clamp(100px,15vh,170px) var(--pad) 60px; align-self:center; column-count:2; column-gap:clamp(20px,4vw,70px) }
+.sheet-l a{
+  display:block; break-inside:avoid; font-family:var(--serif); font-size:clamp(20px,2.4vw,38px);
+  line-height:1.42; opacity:0; transform:translateY(18px);
+  transition:opacity .7s var(--e), transform .7s var(--e), color .4s, padding-left .5s var(--e);
+}
+body.menu .sheet-l a{ opacity:1; transform:none }
+.sheet-l a:hover{ color:var(--bronze-l); padding-left:14px }
+.sheet-l a em{ font-style:normal; font-family:var(--sans); font-size:9px; letter-spacing:.2em; color:var(--mute-2); margin-right:12px; vertical-align:super }
+.sheet-r{ position:relative; overflow:hidden }
+.sheet-r img{ width:100%; height:100%; object-fit:cover; filter:brightness(.45) saturate(.7) }
+.sheet-r::after{ content:""; position:absolute; inset:0; background:linear-gradient(90deg, var(--bg), transparent 42%) }
+.sheet-meta{ position:absolute; left:clamp(24px,3vw,54px); bottom:clamp(30px,5vh,60px); z-index:3 }
+
+/* ---------- Кнопки ---------- */
+.btn{
+  display:inline-flex; align-items:center; gap:14px; padding:19px 40px;
+  border:1px solid rgba(245,242,237,.22); font-size:10px; font-weight:500;
+  letter-spacing:.28em; text-transform:uppercase; position:relative; overflow:hidden;
+  transition:color .6s var(--e), border-color .6s var(--e);
+}
+.btn span{ position:relative; z-index:2 }
+.btn::before{ content:""; position:absolute; inset:0; background:var(--wine); transform:translateY(101%); transition:transform .75s var(--eo) }
+.btn:hover{ border-color:var(--wine); color:#fff }
+.btn:hover::before{ transform:none }
+.btn.fill{ background:var(--wine); border-color:var(--wine) }
+.btn.fill::before{ background:var(--cream) }
+.btn.fill:hover{ color:var(--bg); border-color:var(--cream) }
+
+.ln{
+  display:inline-flex; align-items:center; gap:12px; font-size:10px; letter-spacing:.26em;
+  text-transform:uppercase; padding-bottom:9px; border-bottom:1px solid rgba(245,242,237,.22);
+  transition:.6s var(--e);
+}
+.ln:hover{ color:var(--bronze-l); border-color:var(--bronze); gap:22px }
+
+/* ---------- Hero ---------- */
+.hero{ position:relative; min-height:100svh; display:flex; align-items:flex-end; overflow:hidden }
+.hero-bg{ position:absolute; inset:-8% 0; z-index:0 }
+.hero-bg img{ width:100%; height:100%; object-fit:cover; filter:brightness(.6) saturate(.78) contrast(1.06) }
+.hero-bg::after{
+  content:""; position:absolute; inset:0;
+  background:
+    linear-gradient(to top, rgba(15,15,16,.97) 2%, rgba(15,15,16,.34) 48%, rgba(15,15,16,.7) 100%),
+    radial-gradient(90% 70% at 50% 108%, rgba(94,14,19,.3), transparent 60%);
+}
+.hero-in{ position:relative; z-index:3; width:100%; padding-bottom:clamp(56px,9vh,116px) }
+.hero-foot{
+  display:flex; flex-wrap:wrap; gap:clamp(24px,4.6vw,80px); align-items:flex-end;
+  margin-top:clamp(36px,6vh,70px); padding-top:32px; border-top:1px solid rgba(245,242,237,.13);
+}
+.hero-foot .it-b b{ display:block; font-family:var(--serif); font-size:clamp(24px,2.4vw,40px); font-weight:300; line-height:1 }
+.hero-foot .it-b span{ font-size:9.5px; letter-spacing:.24em; text-transform:uppercase; color:var(--mute) }
+
+.page-hero{ position:relative; min-height:74svh; display:flex; align-items:flex-end; overflow:hidden }
+.page-hero .hero-bg img{ filter:brightness(.5) saturate(.75) contrast(1.05) }
+.page-hero .hero-in{ padding-bottom:clamp(48px,7vh,90px) }
+.crumb{ font-size:9.5px; letter-spacing:.26em; text-transform:uppercase; color:var(--mute); margin-bottom:24px }
+.crumb a:hover{ color:var(--cream) }
+
+.cue{
+  position:absolute; right:var(--pad); bottom:clamp(56px,9vh,116px); z-index:4;
+  writing-mode:vertical-rl; font-size:9px; letter-spacing:.34em; text-transform:uppercase; color:var(--mute);
+  display:flex; align-items:center; gap:14px;
+}
+.cue::after{ content:""; width:1px; height:64px; background:linear-gradient(var(--mute),transparent); animation:cue 2.8s var(--e) infinite }
+@keyframes cue{
+  0%{transform:scaleY(0);transform-origin:top} 45%{transform:scaleY(1);transform-origin:top}
+  55%{transform:scaleY(1);transform-origin:bottom} 100%{transform:scaleY(0);transform-origin:bottom}
+}
+
+/* ---------- Появления ---------- */
+.rv{ opacity:0; transform:translateY(30px); transition:opacity 1.2s var(--eo), transform 1.2s var(--eo) }
+.rv.in{ opacity:1; transform:none }
+.d1{transition-delay:.1s} .d2{transition-delay:.2s} .d3{transition-delay:.3s}
+.d4{transition-delay:.4s} .d5{transition-delay:.5s} .d6{transition-delay:.6s}
+
+.mk{ display:block; overflow:hidden }
+.mk > *{ display:block; transform:translateY(106%); transition:transform 1.35s var(--eo) }
+.mk.in > *{ transform:none }
+
+.ir{ position:relative; overflow:hidden }
+.ir img{ transform:scale(1.18); transition:transform 2.1s var(--eo) }
+.ir.in img{ transform:scale(1) }
+.ir::after{ content:""; position:absolute; inset:0; background:var(--bg); transform-origin:bottom; transition:transform 1.35s var(--eo) }
+.ir.in::after{ transform:scaleY(0) }
+
+/* ---------- Медиа ---------- */
+.m{ position:relative; overflow:hidden }
+.m img{ width:100%; height:100%; object-fit:cover }
+.r45{aspect-ratio:4/5} .r34{aspect-ratio:3/4} .r11{aspect-ratio:1/1}
+.r32{aspect-ratio:3/2} .r169{aspect-ratio:16/9} .r219{aspect-ratio:21/9} .r1610{aspect-ratio:16/10}
+.cap{ margin-top:15px; font-size:10px; letter-spacing:.22em; text-transform:uppercase; color:var(--mute-2) }
+
+/* Кинематографичная полоса */
+.band{ position:relative; height:clamp(380px,76vh,820px); overflow:hidden }
+.band img{ position:absolute; inset:-8% 0; width:100%; height:116%; object-fit:cover; filter:brightness(.6) saturate(.8) }
+.band::after{ content:""; position:absolute; inset:0; background:linear-gradient(100deg, rgba(15,15,16,.88), rgba(15,15,16,.22) 62%) }
+.band-in{ position:absolute; inset:0; z-index:3; display:flex; align-items:center }
+
+/* Видео-блок */
+.vid{ position:relative; overflow:hidden; aspect-ratio:21/9 }
+.vid img{ width:100%; height:100%; object-fit:cover; filter:brightness(.5) saturate(.78); transition:transform 2.4s var(--eo), filter 1.2s }
+.vid:hover img{ transform:scale(1.04); filter:brightness(.42) }
+.vid-ui{ position:absolute; inset:0; z-index:3; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:26px }
+.play{
+  width:clamp(74px,7vw,112px); aspect-ratio:1; border-radius:50%;
+  border:1px solid rgba(245,242,237,.42); display:flex; align-items:center; justify-content:center;
+  background:rgba(15,15,16,.26); backdrop-filter:blur(8px); transition:.7s var(--eo);
+}
+.vid:hover .play{ background:var(--wine); border-color:var(--wine); transform:scale(1.07) }
+.play::after{ content:""; border-left:15px solid var(--cream); border-block:10px solid transparent; margin-left:4px }
+.vid-meta{ position:absolute; left:clamp(20px,3vw,44px); bottom:clamp(18px,2.4vw,34px); z-index:4; display:flex; gap:26px; flex-wrap:wrap }
+.vid-tc{ position:absolute; right:clamp(20px,3vw,44px); bottom:clamp(18px,2.4vw,34px); z-index:4 }
+
+/* ---------- Стеклянные карточки ---------- */
+.glass{
+  background:linear-gradient(150deg, rgba(245,242,237,.055), rgba(245,242,237,.015));
+  border:1px solid rgba(245,242,237,.09);
+  backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+  padding:clamp(26px,3vw,48px); position:relative; overflow:hidden;
+  transition:border-color .8s var(--e), transform .8s var(--e), background .8s var(--e);
+}
+.glass::before{
+  content:""; position:absolute; inset:0; opacity:0; transition:opacity .9s var(--e);
+  background:radial-gradient(70% 80% at 20% 0%, rgba(138,92,58,.16), transparent 62%);
+}
+.glass:hover{ border-color:rgba(245,242,237,.22); transform:translateY(-5px) }
+.glass:hover::before{ opacity:1 }
+.glass > *{ position:relative; z-index:2 }
+
+.panel{ background:var(--surface); padding:clamp(26px,3.2vw,52px) }
+.panel2{ background:var(--surface2); padding:clamp(26px,3.2vw,52px) }
+
+/* ---------- Горизонтальная галерея ---------- */
+.rail{ overflow-x:auto; scrollbar-width:none; -ms-overflow-style:none }
+.rail::-webkit-scrollbar{ display:none }
+.rail-track{ display:flex; gap:clamp(18px,2.2vw,40px); padding-bottom:14px }
+.rail-item{ flex:0 0 clamp(280px,30vw,470px) }
+.rail-item .m img{ aspect-ratio:4/5; transition:transform 1.5s var(--eo), filter 1s; filter:brightness(.85) }
+.rail-item:hover .m img{ transform:scale(1.05); filter:brightness(1) }
+.rail-bar{ display:flex; align-items:center; gap:16px; margin-top:30px }
+.rail-bar .track{ flex:1; height:1px; background:rgba(245,242,237,.13); position:relative }
+.rail-bar .track i{ position:absolute; inset:0 auto 0 0; background:var(--bronze-l); width:20%; transition:width .25s linear }
+
+/* ---------- Этапы ---------- */
+.steps{ border-top:1px solid rgba(245,242,237,.1) }
+.step{
+  display:grid; grid-template-columns:.75fr 3fr 4.2fr; gap:clamp(18px,3.4vw,56px);
+  padding:clamp(30px,4vw,56px) 0; border-bottom:1px solid rgba(245,242,237,.1); align-items:start;
+  transition:background .8s var(--e), padding-inline .8s var(--e);
+}
+.step:hover{ background:linear-gradient(90deg, rgba(94,14,19,.16), transparent 72%); padding-inline:clamp(10px,2vw,28px) }
+.step .n{ font-family:var(--serif); font-size:clamp(24px,2.7vw,46px); color:var(--bronze-l); line-height:1 }
+.step h3{ font-size:clamp(20px,1.9vw,31px) }
+.step p{ margin:0; font-size:15.5px }
+.step .mt{ margin-top:14px; font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--mute-2) }
+
+/* ---------- Цифры ---------- */
+.stat{ display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid rgba(245,242,237,.11) }
+.stat > div{ padding:clamp(30px,4.4vw,64px) clamp(14px,2vw,32px); border-right:1px solid rgba(245,242,237,.11) }
+.stat > div:last-child{ border-right:0 }
+.stat b{ display:block; font-family:var(--serif); font-size:clamp(40px,5.4vw,92px); font-weight:300; line-height:.94 }
+.stat span{ display:block; margin-top:15px; font-size:9.5px; letter-spacing:.24em; text-transform:uppercase; color:var(--mute) }
+
+/* ---------- Продукты ---------- */
+.card{ display:block; position:relative }
+.card .m img{ aspect-ratio:4/5; transition:transform 1.5s var(--eo), filter 1.1s; filter:brightness(.9) saturate(.9) }
+.card:hover .m img{ transform:scale(1.055); filter:brightness(1) saturate(1) }
+.card .tag{
+  position:absolute; top:16px; left:16px; z-index:3; background:rgba(15,15,16,.5);
+  backdrop-filter:blur(8px); border:1px solid rgba(245,242,237,.2);
+  font-size:9px; letter-spacing:.2em; text-transform:uppercase; padding:8px 13px;
+}
+.card .row{
+  display:flex; justify-content:space-between; align-items:baseline; gap:18px;
+  margin-top:20px; padding-bottom:18px; border-bottom:1px solid rgba(245,242,237,.11); transition:border-color .7s;
+}
+.card:hover .row{ border-color:rgba(245,242,237,.3) }
+.card h3{ font-size:clamp(18px,1.4vw,25px) }
+.card .pr{ font-size:12.5px; color:var(--mute); white-space:nowrap }
+.card .pr b{ color:var(--cream); font-weight:400 }
+.card .sb{ margin-top:11px; font-size:12px; color:var(--mute-2) }
+
+/* ---------- Аккордеон ---------- */
+.acc{ border-top:1px solid rgba(245,242,237,.11) }
+.acc-i{ border-bottom:1px solid rgba(245,242,237,.11) }
+.acc-h{
+  width:100%; background:none; border:0; color:var(--cream); text-align:left; padding:28px 0;
+  display:flex; justify-content:space-between; align-items:center; gap:28px;
+  font-family:var(--serif); font-size:clamp(18px,1.65vw,27px); transition:color .5s, padding-left .6s var(--e);
+}
+.acc-h:hover{ color:var(--bronze-l); padding-left:12px }
+.acc-h .pm{ position:relative; width:14px; height:14px; flex:none }
+.acc-h .pm::before,.acc-h .pm::after{ content:""; position:absolute; background:currentColor; transition:transform .6s var(--e) }
+.acc-h .pm::before{ inset:6.5px 0; height:1px }
+.acc-h .pm::after{ inset:0 6.5px; width:1px }
+.acc-i.open .acc-h .pm::after{ transform:scaleY(0) }
+.acc-c{ max-height:0; overflow:hidden; transition:max-height .9s var(--eo) }
+.acc-c > div{ padding:0 0 32px; max-width:76ch }
+
+/* ---------- Награды ---------- */
+.award{ display:grid; grid-template-columns:.8fr 2.4fr 1.4fr .9fr; gap:clamp(16px,2.6vw,44px);
+  padding:clamp(24px,2.8vw,38px) 0; border-bottom:1px solid rgba(245,242,237,.1); align-items:center;
+  transition:background .7s var(--e), padding-inline .7s var(--e) }
+.award:hover{ background:linear-gradient(90deg, rgba(138,92,58,.12), transparent 70%); padding-inline:clamp(8px,1.6vw,22px) }
+.award .yr{ font-family:var(--serif); font-size:clamp(20px,1.9vw,30px); color:var(--bronze-l) }
+.award .nm{ font-size:clamp(16px,1.3vw,21px); font-family:var(--serif) }
+.award .org{ font-size:13px; color:var(--mute) }
+.award .pl{ font-size:9.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--cream-2); text-align:right }
+@media(max-width:900px){ .award{ grid-template-columns:1fr; gap:6px } .award .pl{ text-align:left } }
+
+/* ---------- Отзывы ---------- */
+.quote{ border-left:1px solid var(--wine-lt); padding-left:clamp(22px,2.8vw,44px) }
+.quote p{ font-family:var(--serif); font-style:italic; font-size:clamp(19px,1.7vw,30px); line-height:1.4; color:var(--cream); margin:0 0 24px }
+.quote .who{ font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--mute) }
+
+/* ---------- Таблицы, формы, метки ---------- */
+.tbl{ width:100%; border-collapse:collapse }
+.tbl th{ text-align:left; font-size:9.5px; letter-spacing:.24em; text-transform:uppercase; color:var(--mute-2);
+  font-weight:500; padding:0 0 16px; border-bottom:1px solid rgba(245,242,237,.13) }
+.tbl td{ padding:20px 0; border-bottom:1px solid rgba(245,242,237,.08); font-size:15px; color:var(--cream-2); vertical-align:top }
+.tbl td b{ color:var(--cream); font-weight:400; font-family:var(--serif); font-size:19px }
+
+.fld{ display:flex; flex-direction:column; gap:9px }
+.fld label{ font-size:9.5px; letter-spacing:.24em; text-transform:uppercase; color:var(--mute-2) }
+.fld input,.fld textarea,.fld select{
+  background:transparent; border:0; border-bottom:1px solid rgba(245,242,237,.2); color:var(--cream);
+  font-family:var(--sans); font-size:16px; font-weight:300; padding:12px 0; transition:border-color .5s;
+}
+.fld input:focus,.fld textarea:focus,.fld select:focus{ outline:none; border-color:var(--bronze-l) }
+.fld select option{ background:var(--surface) }
+
+.chip{
+  display:inline-flex; align-items:center; gap:9px; padding:9px 17px; border-radius:100px;
+  border:1px solid rgba(245,242,237,.16); font-size:9.5px; letter-spacing:.18em;
+  text-transform:uppercase; color:var(--cream-2);
+}
+.chip::before{ content:""; width:5px; height:5px; border-radius:50%; background:var(--bronze-l) }
+
+.tabs{ display:flex; flex-wrap:wrap; gap:9px }
+.tab{
+  padding:12px 24px; border-radius:100px; border:1px solid rgba(245,242,237,.15); background:transparent;
+  color:var(--cream-2); font-size:10px; letter-spacing:.2em; text-transform:uppercase; transition:.5s var(--e);
+}
+.tab:hover{ border-color:var(--cream-2); color:var(--cream) }
+.tab.on{ background:var(--wine); border-color:var(--wine); color:#fff }
+
+.mapbox{ position:relative; height:clamp(320px,54vh,580px); background:var(--surface2); overflow:hidden }
+.mapbox img{ width:100%; height:100%; object-fit:cover; filter:grayscale(1) brightness(.44) contrast(1.12) }
+.pin{ position:absolute; width:12px; height:12px; border-radius:50%; background:var(--wine-lt);
+  box-shadow:0 0 0 0 rgba(138,29,36,.55); animation:pulse 2.6s infinite }
+@keyframes pulse{ to{ box-shadow:0 0 0 32px rgba(138,29,36,0) } }
+
+/* ---------- CTA ---------- */
+.cta{ position:relative; overflow:hidden; text-align:center; padding-block:clamp(96px,16vh,220px) }
+.cta img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:brightness(.32) saturate(.7) }
+.cta::after{ content:""; position:absolute; inset:0; background:radial-gradient(78% 88% at 50% 50%, rgba(94,14,19,.36), rgba(15,15,16,.9) 72%) }
+.cta > .wrap{ position:relative; z-index:3 }
+
+/* ---------- Подвал ---------- */
+.foot{ background:var(--surface); padding-top:clamp(70px,10vh,130px) }
+.foot-g{ display:grid; grid-template-columns:1.7fr 1fr 1fr 1.2fr; gap:clamp(26px,4vw,60px); padding-bottom:66px }
+.foot h5{ font-size:9.5px; letter-spacing:.3em; text-transform:uppercase; color:var(--mute-2); margin:0 0 20px; font-weight:500 }
+.foot ul{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:11px }
+.foot a{ font-size:14px; color:var(--cream-2); transition:color .45s, padding-left .45s var(--e) }
+.foot a:hover{ color:var(--bronze-l); padding-left:6px }
+.foot-b{ border-top:1px solid rgba(245,242,237,.08); padding-block:28px; display:flex; justify-content:space-between;
+  flex-wrap:wrap; gap:20px; font-size:11.5px; color:var(--mute-2) }
+
+/* ---------- Прогресс ---------- */
+.prog{ position:fixed; top:0; left:0; height:2px; width:0; background:var(--bronze-l); z-index:120 }
+
+/* ---------- Адаптив ---------- */
+@media(max-width:1300px){ .nav-links{ display:none } }
+@media(max-width:1180px){
+  .g4{ grid-template-columns:repeat(2,1fr) }
+  .stat{ grid-template-columns:repeat(2,1fr) }
+  .stat > div:nth-child(2n){ border-right:0 }
+  .stat > div:nth-child(n+3){ border-top:1px solid rgba(245,242,237,.11) }
+  .foot-g{ grid-template-columns:1fr 1fr }
+  .t-xl{ font-size:clamp(42px,9vw,92px) }
+}
+@media(max-width:900px){
+  .g2,.g3,.g64,.g46,.g73{ grid-template-columns:1fr }
+  .sheet{ grid-template-columns:1fr } .sheet-r{ display:none } .sheet-l{ column-count:1 }
+  .step{ grid-template-columns:1fr; gap:12px }
+  .band{ height:60vh }
+  .vid{ aspect-ratio:4/3 }
+  .nav{ padding:12px 12px 12px 20px }
+}
+@media(max-width:640px){
+  .g4{ grid-template-columns:1fr }
+  .stat{ grid-template-columns:1fr }
+  .stat > div{ border-right:0; border-top:1px solid rgba(245,242,237,.11) }
+  .foot-g{ grid-template-columns:1fr }
+  .cue{ display:none }
+}
+@media (prefers-reduced-motion:reduce){
+  *{ animation-duration:.01ms !important; transition-duration:.01ms !important }
+  .rv,.mk>*,.ir img{ opacity:1 !important; transform:none !important }
+  .ir::after{ display:none }
+}

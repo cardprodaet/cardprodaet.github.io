@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Рецепты и рекомендации шефов — Мясной дом Бородина</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .video-card{ position:relative; overflow:hidden; }
+  .video-card img{ aspect-ratio:16/9; width:100%; object-fit:cover; transition:transform 1.5s var(--ease-out), filter 1s; filter:brightness(.72); }
+  .video-card:hover img{ transform:scale(1.05); filter:brightness(.55); }
+  .video-card .play-s{
+    position:absolute; inset:0; display:flex; align-items:center; justify-content:center; z-index:3;
+  }
+  .video-card .play-s i{
+    width:74px; height:74px; border-radius:50%; border:1px solid rgba(241,237,230,.5);
+    display:flex; align-items:center; justify-content:center; background:rgba(10,10,11,.3);
+    backdrop-filter:blur(4px); transition:.6s var(--ease);
+  }
+  .video-card:hover .play-s i{ background:var(--wine); border-color:var(--wine); transform:scale(1.08); }
+  .video-card .play-s i::after{ content:""; border-left:12px solid var(--bone); border-block:8px solid transparent; margin-left:3px; }
+  .video-card .dur{ position:absolute; right:16px; bottom:16px; z-index:3; font-size:11px; letter-spacing:.16em; color:var(--bone); }
+  .recipe-hero{ display:grid; grid-template-columns:1.15fr .85fr; gap:0; align-items:stretch; }
+  .recipe-hero .txt{ padding:clamp(34px,5vw,80px); background:var(--graphite); display:flex; flex-direction:column; justify-content:center; }
+  .ingr{ list-style:none; padding:0; margin:0; }
+  .ingr li{ display:flex; justify-content:space-between; gap:20px; padding:14px 0; border-bottom:1px solid rgba(241,237,230,.1); font-size:15px; color:var(--bone-dim); }
+  .ingr li span{ color:var(--steel); white-space:nowrap; }
+  @media(max-width:900px){ .recipe-hero{ grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<section class="page-hero">
+  <div class="hero-media" data-px="0.1">
+    <img src="https://images.unsplash.com/photo-1663530761401-15eefb544889?auto=format&fit=crop&w=2400&q=85" alt="Шеф-повар за подачей">
+  </div>
+  <div class="hero-inner wrap">
+    <div class="crumbs"><a href="index.html">Главная</a> — Рецепты</div>
+    <h1 class="h1">
+      <span class="mask-up"><span>Рецепты</span></span>
+      <span class="mask-up"><span class="italic wine-text">от шефов</span></span>
+    </h1>
+    <p class="lead reveal d2" style="margin-top:32px">
+      Блюда, которые готовят из нашей продукции в ресторанах-партнёрах.
+      С точными граммовками, техникой и подачей — так, как это делают на профессиональной кухне.
+    </p>
+  </div>
+</section>
+
+<!-- Главный рецепт -->
+<section class="section">
+  <div class="wrap">
+    <p class="eyebrow reveal">Рецепт месяца</p>
+    <h2 class="h1 reveal d1" style="max-width:16ch; margin-bottom:clamp(40px,6vh,72px)">Ростбиф су-вид<br>с копчёным маслом</h2>
+  </div>
+
+  <div class="recipe-hero">
+    <div class="media img-reveal"><img style="width:100%;height:100%;object-fit:cover;min-height:56vh" src="https://images.unsplash.com/photo-1686994562893-001a18e5bc43?auto=format&fit=crop&w=1600&q=85" alt="Ростбиф су-вид"></div>
+    <div class="txt">
+      <div class="reveal" style="display:flex; gap:26px; flex-wrap:wrap; margin-bottom:34px">
+        <div><div class="small muted">Время</div><div style="font-family:var(--serif); font-size:24px">6 часов</div></div>
+        <div><div class="small muted">Порций</div><div style="font-family:var(--serif); font-size:24px">4</div></div>
+        <div><div class="small muted">Сложность</div><div style="font-family:var(--serif); font-size:24px">Средняя</div></div>
+      </div>
+      <h3 class="h3 reveal d1" style="margin-bottom:24px">Ингредиенты</h3>
+      <ul class="ingr reveal d2">
+        <li>Ростбиф «Классический» <span>800 г</span></li>
+        <li>Сливочное масло 82,5 % <span>120 г</span></li>
+        <li>Тимьян свежий <span>4 веточки</span></li>
+        <li>Чеснок <span>3 зубчика</span></li>
+        <li>Соль морская крупная <span>по вкусу</span></li>
+        <li>Перец чёрный дроблёный <span>8 г</span></li>
+        <li>Щепа буковая для копчения масла <span>1 горсть</span></li>
+      </ul>
+      <div class="reveal d3" style="margin-top:36px">
+        <a class="link-arrow" href="#">Смотреть весь рецепт →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Видео -->
+<section class="section" style="background:var(--graphite)">
+  <div class="wrap">
+    <div class="grid g2 align-e" style="margin-bottom:clamp(40px,6vh,72px)">
+      <div>
+        <p class="eyebrow reveal">Видео</p>
+        <h2 class="h1 reveal d1">Техника<br>крупным планом</h2>
+      </div>
+      <div style="justify-self:end"><a class="link-arrow reveal d2" href="#">Все видео →</a></div>
+    </div>
+
+    <div class="grid g2">
+      <a class="video-card img-reveal reveal" href="#">
+        <img src="https://images.unsplash.com/photo-1577219492769-b63a779fac28?auto=format&fit=crop&w=1400&q=85" alt="Как правильно нарезать деликатесы">
+        <span class="play-s"><i></i></span><span class="dur">07:24</span>
+      </a>
+      <a class="video-card img-reveal reveal d1" href="#">
+        <img src="https://images.unsplash.com/photo-1681270543584-8e541a1bb056?auto=format&fit=crop&w=1400&q=85" alt="Мясная доска: сборка и баланс">
+        <span class="play-s"><i></i></span><span class="dur">11:08</span>
+      </a>
+    </div>
+    <div class="grid g2" style="margin-top:clamp(24px,3vw,48px)">
+      <div class="reveal">
+        <h3 class="h3">Нарезка сыровяленых деликатесов</h3>
+        <p class="small" style="margin-top:12px">Шеф Артём Волошин объясняет, почему толщина среза меняет вкус, и показывает работу ножом и слайсером.</p>
+      </div>
+      <div class="reveal d1">
+        <h3 class="h3">Мясная доска для гостей</h3>
+        <p class="small" style="margin-top:12px">Как собрать сбалансированную композицию из четырёх фактур и не перегрузить вкус.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Сетка рецептов -->
+<section class="section">
+  <div class="wrap">
+    <div class="tabs reveal" style="margin-bottom:clamp(40px,5vh,64px)">
+      <button class="tab active">Все рецепты</button>
+      <button class="tab">Горячее</button>
+      <button class="tab">Закуски</button>
+      <button class="tab">Гриль</button>
+      <button class="tab">Для гостей</button>
+    </div>
+
+    <div class="grid g3">
+      <a class="prod reveal" href="#">
+        <div class="media img-reveal"><img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?auto=format&fit=crop&w=1000&q=85" alt="Стейк с обжаркой"></div>
+        <div class="prod-b"><h3>Стейк на чугуне</h3><span class="price">25 мин</span></div>
+        <div class="sub">Шеф Артём Волошин · «Обсерватория»</div>
+      </a>
+      <a class="prod reveal d1" href="#">
+        <div class="media img-reveal"><img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=1000&q=85" alt="Мясо с овощами"></div>
+        <div class="prod-b"><h3>Ветчина, запечённая с травами</h3><span class="price">1 ч 10 мин</span></div>
+        <div class="sub">Домашняя классика</div>
+      </a>
+      <a class="prod reveal d2" href="#">
+        <div class="media img-reveal"><img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1460122109654-7e46ab4fc9b9?auto=format&fit=crop&w=1000&q=85" alt="Мясная доска"></div>
+        <div class="prod-b"><h3>Доска деликатесов на четверых</h3><span class="price">15 мин</span></div>
+        <div class="sub">Закуска · подача для гостей</div>
+      </a>
+      <a class="prod reveal" href="#">
+        <div class="media img-reveal"><img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1766589152317-2bafe6f2923c?auto=format&fit=crop&w=1000&q=85" alt="Колбаски на гриле"></div>
+        <div class="prod-b"><h3>Охотничьи на углях</h3><span class="price">20 мин</span></div>
+        <div class="sub">Гриль · с горчичным соусом</div>
+      </a>
+      <a class="prod reveal d1" href="#">
+        <div class="media img-reveal"><img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1579366948929-444eb79881eb?auto=format&fit=crop&w=1000&q=85" alt="Подача с вином"></div>
+        <div class="prod-b"><h3>Хамон с грушей и пармезаном</h3><span class="price">10 мин</span></div>
+        <div class="sub">Закуска · сомелье рекомендует</div>
+      </a>
+      <a class="prod reveal d2" href="#">
+        <div class="media img-reveal"><img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1676300185292-e23bb3db50fa?auto=format&fit=crop&w=1000&q=85" alt="Ужин"></div>
+        <div class="prod-b"><h3>Ростбиф с корневым пюре</h3><span class="price">45 мин</span></div>
+        <div class="sub">Горячее · ресторанная подача</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Шеф -->
+<section class="cine">
+  <img src="https://images.unsplash.com/photo-1488992783499-418eb1f62d08?auto=format&fit=crop&w=2400&q=85" alt="Шеф на кухне" data-px="0.09">
+  <div class="cine-txt wrap">
+    <div style="align-self:center; max-width:52ch">
+      <div class="quote reveal">
+        <p>«Хорошему продукту нужно минимум вмешательства. Моя задача как шефа — не мешать ему быть собой.»</p>
+        <div class="who">Артём Волошин · шеф-повар ресторана «Обсерватория», амбассадор бренда</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <img src="https://images.unsplash.com/photo-1598577789978-b87168a57b69?auto=format&fit=crop&w=2000&q=85" alt="" data-px="0.08">
+  <div class="wrap">
+    <h2 class="h1 reveal" style="max-width:20ch; margin-inline:auto">Соберите ужин<br>из нашего каталога</h2>
+    <div class="reveal d2" style="margin-top:44px; display:flex; justify-content:center; gap:16px; flex-wrap:wrap">
+      <a class="btn solid" href="catalog.html"><span>Перейти в каталог</span></a>
+      <a class="btn" href="delivery.html"><span>Доставка</span></a>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="assets/layout.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

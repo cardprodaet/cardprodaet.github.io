@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сертификаты и документы — Мясной дом Бородина</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  /* Интерактивная лента */
+  .tl{ position:relative; padding-top:70px; }
+  .tl-axis{ position:relative; height:1px; background:rgba(241,237,230,.16); margin-bottom:64px; }
+  .tl-axis .fill{ position:absolute; inset:0 auto 0 0; background:var(--wine); width:0; transition:width 1s var(--ease-out); }
+  .tl-years{ display:flex; justify-content:space-between; margin-bottom:0; position:relative; }
+  .tl-year{
+    background:none; border:0; color:var(--steel-dim); font-family:var(--serif); font-size:clamp(15px,1.3vw,20px);
+    padding:0 0 24px; position:relative; transition:color .5s var(--ease);
+  }
+  .tl-year::after{
+    content:""; position:absolute; left:50%; bottom:-4px; width:7px; height:7px; border-radius:50%;
+    background:var(--graphite); border:1px solid rgba(241,237,230,.3); transform:translateX(-50%); transition:.5s var(--ease);
+  }
+  .tl-year:hover{ color:var(--bone-dim); }
+  .tl-year.on{ color:var(--bone); font-size:clamp(19px,1.9vw,28px); }
+  .tl-year.on::after{ background:var(--wine-lt); border-color:var(--wine-lt); width:11px; height:11px; box-shadow:0 0 0 6px rgba(158,43,49,.16); }
+  .tl-panels{ position:relative; min-height:240px; }
+  .tl-panel{ position:absolute; inset:0; opacity:0; transform:translateY(20px); pointer-events:none; transition:opacity .8s var(--ease-out), transform .8s var(--ease-out); }
+  .tl-panel.on{ opacity:1; transform:none; pointer-events:auto; position:relative; }
+  .doc{
+    border:1px solid rgba(241,237,230,.12); padding:clamp(22px,2.4vw,34px); display:flex; flex-direction:column; gap:16px;
+    transition:.7s var(--ease); background:var(--graphite);
+  }
+  .doc:hover{ border-color:var(--wine); transform:translateY(-6px); }
+  .doc .sheet{
+    aspect-ratio:3/4; background:
+      repeating-linear-gradient(transparent 0 12px, rgba(241,237,230,.05) 12px 13px),
+      linear-gradient(150deg, #202024, #17171A);
+    border:1px solid rgba(241,237,230,.1); position:relative; overflow:hidden;
+  }
+  .doc .sheet::before{
+    content:""; position:absolute; left:14%; right:14%; top:14%; height:2px; background:var(--wine); opacity:.7;
+  }
+  .doc .sheet::after{
+    content:"ДОКУМЕНТ"; position:absolute; inset:auto 0 16% 0; text-align:center;
+    font-size:9px; letter-spacing:.34em; color:var(--steel-dim);
+  }
+  .doc .stamp{
+    position:absolute; right:12%; bottom:26%; width:64px; height:64px; border:1.5px solid rgba(158,43,49,.6);
+    border-radius:50%; display:flex; align-items:center; justify-content:center; transform:rotate(-14deg);
+    font-size:7.5px; letter-spacing:.16em; color:rgba(158,43,49,.85); text-align:center; line-height:1.3;
+  }
+</style>
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<section class="page-hero" style="min-height:62svh">
+  <div class="hero-media" data-px="0.1">
+    <img src="https://images.unsplash.com/photo-1630959302661-0005f0bb0b1c?auto=format&fit=crop&w=2400&q=85" alt="Приборный контроль">
+  </div>
+  <div class="hero-inner wrap">
+    <div class="crumbs"><a href="index.html">Главная</a> — Сертификаты</div>
+    <h1 class="h1">
+      <span class="mask-up"><span>Документы,</span></span>
+      <span class="mask-up"><span class="italic wine-text">которые можно проверить</span></span>
+    </h1>
+    <p class="lead reveal d2" style="margin-top:30px">
+      Декларации соответствия, сертификаты систем менеджмента, протоколы испытаний.
+      Любой документ предоставляем партнёрам по запросу в оригинале.
+    </p>
+  </div>
+</section>
+
+<!-- Интерактивная лента -->
+<section class="section">
+  <div class="wrap">
+    <p class="eyebrow reveal">Хронология сертификации</p>
+    <h2 class="h1 reveal d1" style="max-width:16ch">Как выстраивалась<br>система</h2>
+
+    <div class="tl reveal d2">
+      <div class="tl-years" id="tlYears">
+        <button class="tl-year on" data-y="0">2004</button>
+        <button class="tl-year" data-y="1">2011</button>
+        <button class="tl-year" data-y="2">2017</button>
+        <button class="tl-year" data-y="3">2021</button>
+        <button class="tl-year" data-y="4">2024</button>
+        <button class="tl-year" data-y="5">2026</button>
+      </div>
+      <div class="tl-axis"><span class="fill" id="tlFill"></span></div>
+
+      <div class="tl-panels" id="tlPanels">
+        <div class="tl-panel on">
+          <div class="grid g-5-7 align-c">
+            <div><h3 class="h2">Собственная испытательная лаборатория</h3></div>
+            <div>
+              <p class="lead">Аттестация лаборатории на право проведения микробиологических и физико-химических испытаний.
+              С этого момента внутренний контроль перестал зависеть от сторонних организаций.</p>
+              <p class="small muted">Аттестат аккредитации · область: мясо и мясная продукция</p>
+            </div>
+          </div>
+        </div>
+        <div class="tl-panel">
+          <div class="grid g-5-7 align-c">
+            <div><h3 class="h2">Технические регламенты Таможенного союза</h3></div>
+            <div>
+              <p class="lead">Полный переход на декларирование по ТР ТС 021/2011 «О безопасности пищевой продукции»
+              и ТР ТС 034/2013 «О безопасности мяса и мясной продукции».</p>
+              <p class="small muted">Декларации соответствия на все товарные группы</p>
+            </div>
+          </div>
+        </div>
+        <div class="tl-panel">
+          <div class="grid g-5-7 align-c">
+            <div><h3 class="h2">Внедрение принципов ХАССП</h3></div>
+            <div>
+              <p class="lead">Формализована система анализа рисков и критических контрольных точек.
+              Определены 14 ККТ, для каждой — предельные значения, мониторинг и корректирующие действия.</p>
+              <p class="small muted">14 критических контрольных точек · ежесменный мониторинг</p>
+            </div>
+          </div>
+        </div>
+        <div class="tl-panel">
+          <div class="grid g-5-7 align-c">
+            <div><h3 class="h2">ISO 22000 и ISO 9001</h3></div>
+            <div>
+              <p class="lead">Система менеджмента безопасности пищевой продукции и система менеджмента качества
+              подтверждены международным аудитом. Надзорные аудиты проходят ежегодно.</p>
+              <p class="small muted">Сертификаты действуют · надзорный аудит ежегодно</p>
+            </div>
+          </div>
+        </div>
+        <div class="tl-panel">
+          <div class="grid g-5-7 align-c">
+            <div><h3 class="h2">Государственная регистрация «Халяль»</h3></div>
+            <div>
+              <p class="lead">Отдельная производственная линия сертифицирована по стандарту «Халяль»
+              с постоянным присутствием представителя сертифицирующего органа.</p>
+              <p class="small muted">Выделенная линия · раздельные потоки сырья</p>
+            </div>
+          </div>
+        </div>
+        <div class="tl-panel">
+          <div class="grid g-5-7 align-c">
+            <div><h3 class="h2">Международная аккредитация ILAC</h3></div>
+            <div>
+              <p class="lead">Протоколы испытаний нашей лаборатории признаются за рубежом.
+              Следующий шаг — сертификация по стандарту IFS Food для экспортных поставок.</p>
+              <p class="small muted">Реестр ILAC · признание протоколов за пределами страны</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Документы -->
+<section class="section" style="background:var(--graphite)">
+  <div class="wrap">
+    <p class="eyebrow reveal">Архив</p>
+    <h2 class="h1 reveal d1" style="max-width:15ch; margin-bottom:clamp(44px,6vh,80px)">Действующие<br>документы</h2>
+
+    <div class="grid g4">
+      <div class="doc reveal">
+        <div class="sheet"><span class="stamp">ISO<br>22000</span></div>
+        <div>
+          <h3 class="h3" style="font-size:20px">ISO 22000:2018</h3>
+          <p class="small muted" style="margin-top:8px">Система менеджмента безопасности пищевой продукции. Действует до 12.2027.</p>
+        </div>
+        <a class="link-arrow" href="#">Открыть →</a>
+      </div>
+      <div class="doc reveal d1">
+        <div class="sheet"><span class="stamp">ISO<br>9001</span></div>
+        <div>
+          <h3 class="h3" style="font-size:20px">ISO 9001:2015</h3>
+          <p class="small muted" style="margin-top:8px">Система менеджмента качества. Надзорный аудит пройден в марте 2026.</p>
+        </div>
+        <a class="link-arrow" href="#">Открыть →</a>
+      </div>
+      <div class="doc reveal d2">
+        <div class="sheet"><span class="stamp">ТР ТС<br>034</span></div>
+        <div>
+          <h3 class="h3" style="font-size:20px">Декларации ТР ТС</h3>
+          <p class="small muted" style="margin-top:8px">021/2011 и 034/2013 — на все восемь товарных групп.</p>
+        </div>
+        <a class="link-arrow" href="#">Открыть →</a>
+      </div>
+      <div class="doc reveal d3">
+        <div class="sheet"><span class="stamp">ХАССП<br>14 ККТ</span></div>
+        <div>
+          <h3 class="h3" style="font-size:20px">Система ХАССП</h3>
+          <p class="small muted" style="margin-top:8px">Сертификат соответствия принципам ХАССП, 14 контрольных точек.</p>
+        </div>
+        <a class="link-arrow" href="#">Открыть →</a>
+      </div>
+      <div class="doc reveal">
+        <div class="sheet"><span class="stamp">ЛАБО<br>РАТОРИЯ</span></div>
+        <div>
+          <h3 class="h3" style="font-size:20px">Аттестат лаборатории</h3>
+          <p class="small muted" style="margin-top:8px">Область аккредитации: мясо и мясная продукция, 46 методик.</p>
+        </div>
+        <a class="link-arrow" href="#">Открыть →</a>
+      </div>
+      <div class="doc reveal d1">
+        <div class="sheet"><span class="stamp">ХАЛЯЛЬ</span></div>
+        <div>
+          <h3 class="h3" style="font-size:20px">Сертификат «Халяль»</h3>
+          <p class="small muted" style="margin-top:8px">Выделенная производственная линия, раздельные потоки сырья.</p>
+        </div>
+        <a class="link-arrow" href="#">Открыть →</a>
+      </div>
+      <div class="doc reveal d2">
+        <div class="sheet"><span class="stamp">ВЕТ<br>НАДЗОР</span></div>
+        <div>
+          <h3 class="h3" style="font-size:20px">Регистрация в «Меркурии»</h3>
+          <p class="small muted" style="margin-top:8px">Электронная ветеринарная сертификация каждой партии.</p>
+        </div>
+        <a class="link-arrow" href="#">Открыть →</a>
+      </div>
+      <div class="doc reveal d3">
+        <div class="sheet"><span class="stamp">ПРОТО<br>КОЛЫ</span></div>
+        <div>
+          <h3 class="h3" style="font-size:20px">Протоколы испытаний</h3>
+          <p class="small muted" style="margin-top:8px">Архив за 5 лет. Доступ для партнёров по запросу.</p>
+        </div>
+        <a class="link-arrow" href="#">Запросить →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Стандарты -->
+<section class="section">
+  <div class="wrap">
+    <div class="grid g-5-7">
+      <div>
+        <p class="eyebrow reveal">Стандарты</p>
+        <h2 class="h2 reveal d1">По каким документам<br>мы производим</h2>
+        <p class="reveal d2" style="margin-top:24px; max-width:42ch">
+          Часть линейки выпускается по государственным стандартам, часть — по собственным
+          техническим условиям, которые в ряде показателей строже ГОСТ.
+        </p>
+      </div>
+      <div>
+        <table class="tbl">
+          <thead><tr><th>Товарная группа</th><th>Документ</th><th style="text-align:right">Статус</th></tr></thead>
+          <tbody>
+            <tr class="reveal"><td><b>Варёные колбасы</b></td><td>ГОСТ 33673-2015</td><td style="text-align:right">высший сорт</td></tr>
+            <tr class="reveal"><td><b>Ветчины</b></td><td>ГОСТ 31798-2012</td><td style="text-align:right">категория А</td></tr>
+            <tr class="reveal"><td><b>Сосиски и сардельки</b></td><td>ГОСТ 34159-2017</td><td style="text-align:right">высший сорт</td></tr>
+            <tr class="reveal"><td><b>Варёно-копчёные</b></td><td>ГОСТ 33708-2015</td><td style="text-align:right">высший сорт</td></tr>
+            <tr class="reveal"><td><b>Деликатесы сыровяленые</b></td><td>ТУ 10.13.14-004</td><td style="text-align:right">собственные ТУ</td></tr>
+            <tr class="reveal"><td><b>Нарезки</b></td><td>ТУ 10.13.14-011</td><td style="text-align:right">собственные ТУ</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <img src="https://images.unsplash.com/photo-1684259498900-afdea87b1a97?auto=format&fit=crop&w=2000&q=85" alt="" data-px="0.08">
+  <div class="wrap">
+    <h2 class="h1 reveal" style="max-width:22ch; margin-inline:auto">Нужны документы<br>по конкретной партии?</h2>
+    <div class="reveal d2" style="margin-top:44px; display:flex; justify-content:center">
+      <a class="btn solid" href="contacts.html"><span>Запросить документы</span></a>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="assets/layout.js"></script>
+<script src="assets/app.js"></script>
+<script>
+  // Интерактивная лента сертификации
+  (function(){
+    const years = document.querySelectorAll('.tl-year');
+    const panels = document.querySelectorAll('.tl-panel');
+    const fill = document.getElementById('tlFill');
+    function set(i){
+      years.forEach((y,k)=>y.classList.toggle('on', k===i));
+      panels.forEach((p,k)=>p.classList.toggle('on', k===i));
+      fill.style.width = ((i)/(years.length-1))*100 + '%';
+    }
+    years.forEach((y,i)=>y.addEventListener('click', ()=>set(i)));
+    set(0);
+  })();
+</script>
+</body>
+</html>

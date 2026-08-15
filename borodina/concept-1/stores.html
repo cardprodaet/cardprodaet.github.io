@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Фирменные магазины — Мясной дом Бородина</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .store-row{
+    display:grid; grid-template-columns:.5fr 2fr 1.6fr 1fr .8fr; gap:clamp(16px,2.4vw,44px);
+    padding:clamp(26px,3vw,40px) 0; border-bottom:1px solid rgba(241,237,230,.1);
+    align-items:center; transition:background .7s var(--ease), padding-inline .7s var(--ease);
+  }
+  .store-row:hover{ background:linear-gradient(90deg, rgba(122,30,35,.1), transparent 70%); padding-inline:clamp(10px,2vw,26px); }
+  .store-row .idx{ font-family:var(--serif); color:var(--steel-dim); font-size:15px; }
+  .store-row h3{ font-size:clamp(19px,1.5vw,25px); }
+  .store-row .addr{ font-size:14.5px; color:var(--bone-dim); }
+  .store-row .hrs{ font-size:13px; color:var(--steel); }
+  .store-row .type{ font-size:10px; letter-spacing:.18em; text-transform:uppercase; color:var(--wine-lt); text-align:right; }
+  @media(max-width:900px){ .store-row{ grid-template-columns:1fr; gap:8px; } .store-row .type{ text-align:left; } }
+</style>
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<section class="page-hero">
+  <div class="hero-media" data-px="0.1">
+    <img src="https://images.unsplash.com/photo-1668179456105-d46c56bf258a?auto=format&fit=crop&w=2400&q=85" alt="Фирменный магазин">
+  </div>
+  <div class="hero-inner wrap">
+    <div class="crumbs"><a href="index.html">Главная</a> — Магазины</div>
+    <h1 class="h1">
+      <span class="mask-up"><span>34 магазина</span></span>
+      <span class="mask-up"><span class="italic wine-text">в Москве и области</span></span>
+    </h1>
+    <p class="lead reveal d2" style="margin-top:32px">
+      Фирменная розница с полным ассортиментом, включая позиции ограниченного выпуска,
+      которые не поставляются в сети.
+    </p>
+  </div>
+</section>
+
+<!-- Флагманы -->
+<section class="section">
+  <div class="wrap">
+    <p class="eyebrow reveal">Флагманские магазины</p>
+    <h2 class="h1 reveal d1" style="max-width:15ch">Три адреса,<br>где есть всё</h2>
+
+    <div class="grid g3" style="margin-top:clamp(48px,7vh,90px)">
+      <a class="prod reveal" href="#">
+        <div class="media img-reveal"><span class="tag">При заводе</span>
+          <img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1584048603508-4b31894439a9?auto=format&fit=crop&w=1000&q=85" alt="Магазин при заводе"></div>
+        <div class="prod-b"><h3>Бородино · флагман</h3><span class="price">08:00 — 22:00</span></div>
+        <div class="sub">Осташковское шоссе, 59 · весь ассортимент и продукция дня</div>
+      </a>
+      <a class="prod reveal d1" href="#">
+        <div class="media img-reveal"><span class="tag">Гастробутик</span>
+          <img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1758646352078-dd1c83ef7027?auto=format&fit=crop&w=1000&q=85" alt="Магазин на Патриарших"></div>
+        <div class="prod-b"><h3>Москва · Патриаршие</h3><span class="price">09:00 — 23:00</span></div>
+        <div class="sub">Малая Бронная, 24 · деликатесы, выдержка, дегустации</div>
+      </a>
+      <a class="prod reveal d2" href="#">
+        <div class="media img-reveal">
+          <img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1511018055524-56183e65e850?auto=format&fit=crop&w=1000&q=85" alt="Магазин в Мытищах"></div>
+        <div class="prod-b"><h3>Мытищи · Центральный</h3><span class="price">08:00 — 22:00</span></div>
+        <div class="sub">улица Мира, 12 · дегустационная зона и гриль-бар</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Карта -->
+<section class="section tight">
+  <div class="wrap">
+    <div class="map-box img-reveal">
+      <img src="https://images.unsplash.com/photo-1671656202170-d382ace43d3c?auto=format&fit=crop&w=2000&q=85" alt="Карта расположения магазинов">
+      <span class="map-pin" style="left:32%; top:44%"></span>
+      <span class="map-pin" style="left:48%; top:38%; animation-delay:.4s"></span>
+      <span class="map-pin" style="left:57%; top:56%; animation-delay:.8s"></span>
+      <span class="map-pin" style="left:41%; top:63%; animation-delay:1.2s"></span>
+      <span class="map-pin" style="left:66%; top:31%; animation-delay:1.6s"></span>
+    </div>
+    <p class="figcap">Интерактивная карта · 34 точки продаж в Москве и Московской области</p>
+  </div>
+</section>
+
+<!-- Список -->
+<section class="section" style="background:var(--graphite)">
+  <div class="wrap">
+    <div class="grid g2 align-e" style="margin-bottom:clamp(36px,5vh,64px)">
+      <div>
+        <p class="eyebrow reveal">Все адреса</p>
+        <h2 class="h2 reveal d1">Полный список<br>фирменной розницы</h2>
+      </div>
+      <div style="justify-self:end">
+        <div class="tabs reveal d2">
+          <button class="tab active">Все</button>
+          <button class="tab">Москва</button>
+          <button class="tab">Область</button>
+        </div>
+      </div>
+    </div>
+
+    <div style="border-top:1px solid rgba(241,237,230,.12)">
+      <div class="store-row reveal"><span class="idx">01</span><h3>Бородино · флагман</h3><span class="addr">Осташковское шоссе, 59</span><span class="hrs">08:00 — 22:00</span><span class="type">Флагман</span></div>
+      <div class="store-row reveal"><span class="idx">02</span><h3>Патриаршие</h3><span class="addr">Малая Бронная, 24</span><span class="hrs">09:00 — 23:00</span><span class="type">Гастробутик</span></div>
+      <div class="store-row reveal"><span class="idx">03</span><h3>Мытищи · Центральный</h3><span class="addr">улица Мира, 12</span><span class="hrs">08:00 — 22:00</span><span class="type">Флагман</span></div>
+      <div class="store-row reveal"><span class="idx">04</span><h3>Хамовники</h3><span class="addr">Комсомольский проспект, 32</span><span class="hrs">09:00 — 22:00</span><span class="type">Магазин</span></div>
+      <div class="store-row reveal"><span class="idx">05</span><h3>Сокол</h3><span class="addr">Ленинградский проспект, 75</span><span class="hrs">08:00 — 22:00</span><span class="type">Магазин</span></div>
+      <div class="store-row reveal"><span class="idx">06</span><h3>Строгино</h3><span class="addr">Таллинская улица, 7</span><span class="hrs">08:00 — 21:00</span><span class="type">Магазин</span></div>
+      <div class="store-row reveal"><span class="idx">07</span><h3>Королёв</h3><span class="addr">проспект Космонавтов, 18</span><span class="hrs">08:00 — 21:00</span><span class="type">Магазин</span></div>
+      <div class="store-row reveal"><span class="idx">08</span><h3>Пушкино</h3><span class="addr">Московский проспект, 44</span><span class="hrs">08:00 — 21:00</span><span class="type">Магазин</span></div>
+      <div class="store-row reveal"><span class="idx">09</span><h3>Химки · Куркино</h3><span class="addr">Юбилейный проспект, 6</span><span class="hrs">09:00 — 22:00</span><span class="type">Магазин</span></div>
+      <div class="store-row reveal"><span class="idx">10</span><h3>Одинцово</h3><span class="addr">улица Маршала Жукова, 21</span><span class="hrs">08:00 — 21:00</span><span class="type">Магазин</span></div>
+    </div>
+
+    <div class="reveal" style="margin-top:56px; text-align:center">
+      <a class="btn" href="#"><span>Показать все 34 адреса</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- Что внутри -->
+<section class="section">
+  <div class="wrap">
+    <div class="grid g-7-5 align-c">
+      <div>
+        <p class="eyebrow reveal">Формат</p>
+        <h2 class="h1 reveal d1">Магазин при заводе —<br>это другой продукт</h2>
+        <p class="lead reveal d2" style="margin-top:30px">
+          В фирменную розницу продукция поступает в день выпуска. Здесь же продаются позиции,
+          которые технологически невозможно поставлять в сети: свежие сардельки без упаковки,
+          деликатесы малых партий, продукция ограниченной выдержки.
+        </p>
+        <div class="reveal d3" style="margin-top:44px; display:flex; gap:14px; flex-wrap:wrap">
+          <span class="pill">Продукция дня</span>
+          <span class="pill">Нарезка при вас</span>
+          <span class="pill">Дегустации по субботам</span>
+          <span class="pill">Заказ на праздник</span>
+        </div>
+      </div>
+      <div class="media img-reveal ratio-3-4">
+        <img src="https://images.unsplash.com/photo-1598902507944-679c1f6d4081?auto=format&fit=crop&w=1100&q=85" alt="Витрина фирменного магазина">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <img src="https://images.unsplash.com/photo-1676038860054-d0fed79b9ce2?auto=format&fit=crop&w=2000&q=85" alt="" data-px="0.08">
+  <div class="wrap">
+    <h2 class="h1 reveal" style="max-width:18ch; margin-inline:auto">Не нашли<br>магазин рядом?</h2>
+    <p class="lead reveal d2" style="margin:28px auto 0; text-align:center">Доставляем по Москве и области в день заказа.</p>
+    <div class="reveal d3" style="margin-top:44px; display:flex; justify-content:center; gap:16px; flex-wrap:wrap">
+      <a class="btn solid" href="delivery.html"><span>Условия доставки</span></a>
+      <a class="btn" href="catalog.html"><span>Каталог</span></a>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="assets/layout.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

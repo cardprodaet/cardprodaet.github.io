@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Технология производства — Мясной дом Бородина</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .flow-i{ display:grid; grid-template-columns:1fr 1fr; gap:clamp(26px,4.6vw,86px); align-items:center;
+    padding-block:clamp(44px,7vh,100px); border-bottom:1px solid rgba(245,242,237,.1) }
+  .flow-i:nth-child(even) .fm{ order:2 }
+  .fn{ font-family:var(--serif); font-size:clamp(54px,8vw,132px); line-height:.85; color:transparent;
+    -webkit-text-stroke:1px var(--wine-lt); margin-bottom:24px }
+  @media(max-width:900px){ .flow-i{ grid-template-columns:1fr } .flow-i:nth-child(even) .fm{ order:0 } }
+</style>
+</head>
+<body>
+
+<div class="cur"></div><div class="cur-d"></div>
+<div id="nav-root"></div>
+
+<section class="page-hero">
+  <div class="hero-bg" data-px="0.1">
+    <img src="https://images.unsplash.com/photo-1762330018258-2cf9b8f80618?auto=format&fit=crop&w=2400&q=88" alt="Производственная линия">
+  </div>
+  <div class="hero-in wrap">
+    <div class="crumb"><a href="index.html">Главная</a> — Технология</div>
+    <h1 class="t-lg">
+      <span class="mk"><span>Семь переделов.</span></span>
+      <span class="mk"><span class="it br">Ни одного лишнего.</span></span>
+    </h1>
+    <p class="lead rv d2" style="margin-top:30px">
+      Технология — это последовательность решений, каждое из которых можно проверить приборами
+      и документами. Ниже — все семь, с параметрами.
+    </p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+
+    <div class="flow-i">
+      <div class="fm m ir r45"><img src="https://images.unsplash.com/photo-1690983325551-b922137727be?auto=format&fit=crop&w=1100&q=85" alt="Приёмка сырья"></div>
+      <div>
+        <div class="fn rv">01</div>
+        <h2 class="t-sm rv d1">Приёмка и входной контроль</h2>
+        <p class="lead rv d2" style="margin-top:20px">Закрытый разгрузочный терминал с воздушной завесой.
+        Ветеринарный врач проверяет документы, клейма, температуру в толще продукта и органолептику.
+        Отбирается проба. До заключения лаборатории партия физически изолирована.</p>
+        <div class="rv d3" style="margin-top:28px; display:flex; gap:10px; flex-wrap:wrap">
+          <span class="chip">Температура ≤ +4 °C</span><span class="chip">38 показателей</span><span class="chip">Карантинная зона</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow-i">
+      <div class="fm m ir r45"><img src="https://images.unsplash.com/photo-1708974140638-8554bc01690d?auto=format&fit=crop&w=1100&q=85" alt="Обвалка и жиловка"></div>
+      <div>
+        <div class="fn rv">02</div>
+        <h2 class="t-sm rv d1">Разделка, обвалка, жиловка</h2>
+        <p class="lead rv d2" style="margin-top:20px">Мышечная ткань отделяется от кости, жировой и соединительной.
+        Жиловка сортирует мясо по содержанию соединительной ткани на три сорта — именно здесь
+        закладывается структура готового продукта.</p>
+        <div class="rv d3" style="margin-top:28px; display:flex; gap:10px; flex-wrap:wrap">
+          <span class="chip">Ручная операция</span><span class="chip">Цех +2 °C</span><span class="chip">Три сорта</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow-i">
+      <div class="fm m ir r45"><img src="https://images.unsplash.com/photo-1547637205-fde0c9011f9d?auto=format&fit=crop&w=1100&q=85" alt="Посол"></div>
+      <div>
+        <div class="fn rv">03</div>
+        <h2 class="t-sm rv d1">Посол и массирование</h2>
+        <p class="lead rv d2" style="margin-top:20px">Вакуумные массажёры раскрывают волокно и распределяют рассол
+        равномерно. Инъекционные ускорители не применяются — посол занимает от восемнадцати
+        до семидесяти двух часов в зависимости от рецептуры.</p>
+        <div class="rv d3" style="margin-top:28px; display:flex; gap:10px; flex-wrap:wrap">
+          <span class="chip">Вакуум</span><span class="chip">18—72 часа</span><span class="chip">Без фосфатов</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow-i">
+      <div class="fm m ir r45"><img src="https://images.unsplash.com/photo-1625604086988-6e41981275fa?auto=format&fit=crop&w=1100&q=85" alt="Куттерование"></div>
+      <div>
+        <div class="fn rv">04</div>
+        <h2 class="t-sm rv d1">Куттерование и составление фарша</h2>
+        <p class="lead rv d2" style="margin-top:20px">Вакуумный куттер с непрерывным контролем температуры.
+        Специи закладываются в строгой последовательности — она определяет, раскроется вкус
+        или останется плоским. Все рецептуры разработаны нашими технологами.</p>
+        <div class="rv d3" style="margin-top:28px; display:flex; gap:10px; flex-wrap:wrap">
+          <span class="chip">Точность 0,3 °C</span><span class="chip">Вакуум</span><span class="chip">Собственные рецептуры</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow-i">
+      <div class="fm m ir r45"><img src="https://images.unsplash.com/photo-1529241160658-a8a2a0d86620?auto=format&fit=crop&w=1100&q=85" alt="Созревание"></div>
+      <div>
+        <div class="fn rv">05</div>
+        <h2 class="t-sm rv d1">Осадка и созревание</h2>
+        <p class="lead rv d2" style="margin-top:20px">Ферментация идёт естественным путём в климатических камерах.
+        Технолог оценивает готовность по плотности, срезу и запаху: прибор фиксирует режим,
+        но решение принимает человек.</p>
+        <div class="rv d3" style="margin-top:28px; display:flex; gap:10px; flex-wrap:wrap">
+          <span class="chip">14 камер</span><span class="chip">До 420 суток</span><span class="chip">Естественная ферментация</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow-i">
+      <div class="fm m ir r45"><img src="https://images.unsplash.com/photo-1598577789978-b87168a57b69?auto=format&fit=crop&w=1100&q=85" alt="Термообработка"></div>
+      <div>
+        <div class="fn rv">06</div>
+        <h2 class="t-sm rv d1">Термообработка и копчение</h2>
+        <p class="lead rv d2" style="margin-top:20px">Универсальные термокамеры ведут продукт по программе:
+        подсушка, обжарка, варка, копчение, охлаждение. Дым получаем сжиганием буковой щепы —
+        жидкий дым не применяется ни в одной рецептуре.</p>
+        <div class="rv d3" style="margin-top:28px; display:flex; gap:10px; flex-wrap:wrap">
+          <span class="chip">Буковая щепа</span><span class="chip">71 °C в центре</span><span class="chip">Натуральный дым</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow-i" style="border-bottom:0">
+      <div class="fm m ir r45"><img src="https://images.unsplash.com/photo-1624772398061-bbfa87ec6b5a?auto=format&fit=crop&w=1100&q=85" alt="Упаковка"></div>
+      <div>
+        <div class="fn rv">07</div>
+        <h2 class="t-sm rv d1">Упаковка и отгрузка</h2>
+        <p class="lead rv d2" style="margin-top:20px">Нарезка и упаковка в модифицированной газовой среде
+        продлевают срок годности без консервантов. Металлодетектор и чек-вейер проверяют
+        каждую упаковку, отгрузка идёт через закрытые докшелтеры.</p>
+        <div class="rv d3" style="margin-top:28px; display:flex; gap:10px; flex-wrap:wrap">
+          <span class="chip">MAP-упаковка</span><span class="chip">Металлодетекция 100 %</span><span class="chip">Без консервантов</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Чего нет в составе -->
+<section class="sec" style="background:var(--surface)">
+  <div class="wrap">
+    <div class="grid g2 ac">
+      <div>
+        <p class="kicker rv">Чего нет в нашем составе</p>
+        <h2 class="t-lg rv d1">Короткий состав —<br>это сложнее,<br><span class="it wn">а не проще</span></h2>
+        <p class="lead rv d2" style="margin-top:30px">
+          Каждый исключённый компонент приходится компенсировать технологией: лучшим сырьём,
+          более длинным циклом, более точным режимом. Именно поэтому короткий состав
+          дороже в производстве, а не дешевле.
+        </p>
+      </div>
+      <div class="panel2">
+        <table class="tbl">
+          <tr><td><b>Усилители вкуса</b><br><span class="note">Глутамат натрия и аналоги</span></td><td style="text-align:right; color:var(--wine-lt)">Не применяем</td></tr>
+          <tr><td><b>Соевый белок</b><br><span class="note">Изолят, концентрат, текстурат</span></td><td style="text-align:right; color:var(--wine-lt)">Не применяем</td></tr>
+          <tr><td><b>Каррагинан</b><br><span class="note">Влагоудерживающий агент</span></td><td style="text-align:right; color:var(--wine-lt)">Не применяем</td></tr>
+          <tr><td><b>ГМО-компоненты</b><br><span class="note">Любого происхождения</span></td><td style="text-align:right; color:var(--wine-lt)">Не применяем</td></tr>
+          <tr><td><b>Жидкий дым</b><br><span class="note">Коптильные ароматизаторы</span></td><td style="text-align:right; color:var(--wine-lt)">Не применяем</td></tr>
+          <tr><td><b>Мясо механической обвалки</b><br><span class="note">ММО в премиальных линейках</span></td><td style="text-align:right; color:var(--wine-lt)">Не применяем</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <img src="https://images.unsplash.com/photo-1774887810190-5de1cc9cb06e?auto=format&fit=crop&w=2200&q=88" alt="" data-px="0.07">
+  <div class="wrap">
+    <h2 class="t-lg rv" style="max-width:20ch; margin-inline:auto">Как мы проверяем<br>то, что производим</h2>
+    <div class="rv d2" style="margin-top:44px; display:flex; gap:16px; justify-content:center; flex-wrap:wrap">
+      <a class="btn fill" href="standards.html"><span>Стандарты качества</span></a>
+      <a class="btn" href="certificates.html"><span>Сертификаты</span></a>
+    </div>
+  </div>
+</section>
+
+<div id="foot-root"></div>
+<script src="assets/layout.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
