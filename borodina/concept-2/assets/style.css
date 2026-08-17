@@ -11,8 +11,8 @@
   --wgray-dk: #57534C;
   --cream:    #EDE6DA;
   --cream-dm: #C4BBAC;
-  --burgundy: #6E1B21;
-  --burg-lt:  #99282F;
+  --burgundy: #35164C;
+  --burg-lt:  #9C6FC9;
   --copper:   #B87333;
 
   --serif: "Cormorant Garamond", "Times New Roman", serif;
@@ -81,7 +81,7 @@ h1,h2,h3,h4{
   font-family:var(--sans); font-size:10px; font-weight:500; letter-spacing:.44em;
   text-transform:uppercase; color:var(--wgray); margin:0 0 30px;
 }
-.chapter b{ color:var(--copper); font-weight:500; }
+.chapter b{ color:var(--burg-lt); font-weight:500; }
 
 .body-lg{ font-size:clamp(17px,1.35vw,21px); line-height:1.8; color:var(--cream-dm); max-width:62ch; font-weight:200; }
 p{ color:var(--cream-dm); font-weight:200; }
@@ -340,7 +340,7 @@ body.open .overlay-l a{ opacity:1; transform:none; }
 
 /* ---------- Прочее ---------- */
 .tagline{ display:inline-flex; align-items:center; gap:10px; font-size:9.5px; letter-spacing:.28em; text-transform:uppercase; color:var(--wgray) }
-.tagline::before{ content:""; width:26px; height:1px; background:var(--copper) }
+.tagline::before{ content:""; width:26px; height:1px; background:var(--burg-lt) }
 
 .scrollcue{
   position:absolute; left:var(--pad); bottom:34px; z-index:6; display:flex; align-items:center; gap:14px;

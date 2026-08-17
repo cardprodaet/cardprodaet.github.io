@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
 <style>
-  :root{ --ink:#08080A; --panel:#131316; --bone:#F1EDE6; --dim:#C9C4BB; --steel:#8A8D93; --wine:#7A1E23; --copper:#B08350; }
+  :root{ --ink:#08080A; --panel:#131316; --bone:#F1EDE6; --dim:#C9C4BB; --steel:#8A8D93; --wine:#35164C; --copper:#B08350; }
   *{ box-sizing:border-box }
   body{ margin:0; background:#08080A; color:#F1EDE6; font-family:Inter,-apple-system,sans-serif; font-weight:300; line-height:1.7; -webkit-font-smoothing:antialiased }
   a{ color:inherit; text-decoration:none }
@@ -26,7 +26,7 @@
   .shot{ position:relative; overflow:hidden; aspect-ratio:16/10; background:#08080A }
   .shot img{ width:100%; height:100%; object-fit:cover; filter:brightness(.66) saturate(.8); transition:transform 1.6s cubic-bezier(.16,1,.3,1), filter 1s }
   .card:hover .shot img{ transform:scale(1.05); filter:brightness(.78) saturate(.92) }
-  .badge{ position:absolute; top:18px; left:18px; z-index:2; background:#7A1E23; color:#fff; font-size:9.5px; letter-spacing:.24em; text-transform:uppercase; padding:8px 14px }
+  .badge{ position:absolute; top:18px; left:18px; z-index:2; background:#35164C; color:#fff; font-size:9.5px; letter-spacing:.24em; text-transform:uppercase; padding:8px 14px }
   .body{ padding:clamp(26px,3vw,44px); display:flex; flex-direction:column; flex:1 }
   .body h2{ font-family:"Playfair Display",serif; font-weight:400; font-size:clamp(26px,2.6vw,42px); margin:0 0 6px; letter-spacing:-.01em }
   .body .sub{ font-size:11px; letter-spacing:.24em; text-transform:uppercase; color:#B08350; margin-bottom:22px }
@@ -38,9 +38,9 @@
   .pages a:hover{ color:#B08350 }
   .btn{ display:inline-flex; align-items:center; gap:12px; padding:17px 32px; font-size:10.5px; font-weight:500; letter-spacing:.26em; text-transform:uppercase; border:1px solid rgba(241,237,230,.24); position:relative; overflow:hidden; align-self:flex-start; margin-bottom:26px }
   .btn span{ position:relative; z-index:2 }
-  .btn::before{ content:""; position:absolute; inset:0; background:#7A1E23; transform:translateY(101%); transition:transform .7s cubic-bezier(.16,1,.3,1) }
+  .btn::before{ content:""; position:absolute; inset:0; background:#35164C; transform:translateY(101%); transition:transform .7s cubic-bezier(.16,1,.3,1) }
   .btn:hover::before{ transform:none }
-  .btn:hover{ border-color:#7A1E23; color:#fff }
+  .btn:hover{ border-color:#35164C; color:#fff }
   .note{ border-top:1px solid rgba(241,237,230,.1); padding-block:36px clamp(50px,7vh,90px); font-size:13px; color:#8A8D93; display:grid; grid-template-columns:repeat(3,1fr); gap:30px }
   .note b{ display:block; color:#F1EDE6; font-weight:400; font-family:"Playfair Display",serif; font-size:17px; margin-bottom:8px }
   @media(max-width:900px){ .grid{ grid-template-columns:1fr } .note{ grid-template-columns:1fr } }
@@ -70,13 +70,13 @@
       <h2>Графит</h2>
       <div class="sub">Премиальный корпоративный</div>
       <p>
-        Спокойная уверенность крупного производителя. Тёмный графит, глубокое бордо,
+        Спокойная уверенность крупного производителя. Тёмный графит, глубокий фиолетовый,
         классическая антиква и очень много воздуха. Структура привычная и удобная:
         каждый раздел на своей странице, полноэкранное меню, аккуратные каталожные карточки.
         Такой сайт одинаково хорошо работает и на закупщика, и на конечного покупателя.
       </p>
       <div class="tags">
-        <span>13 страниц</span><span>Тёмный графит + бордо</span><span>Playfair + Inter</span>
+        <span>13 страниц</span><span>Графит + фиолетовый</span><span>Playfair + Inter</span>
         <span>Параллакс</span><span>Каталог с фильтром</span><span>Лента сертификации</span>
       </div>
       <a class="btn" href="concept-1/index.html"><span>Открыть концепцию I</span></a>
@@ -113,7 +113,7 @@
         «сырьё → подача». Продажа здесь не проговаривается вслух — доверие возникает раньше текста.
       </p>
       <div class="tags">
-        <span>Скролл-сторителлинг</span><span>Чёрный + медь</span><span>Cormorant + Manrope</span>
+        <span>Скролл-сторителлинг</span><span>Чёрный + фиолетовый</span><span>Cormorant + Manrope</span>
         <span>Плёночное зерно</span><span>Интерактивная карта</span><span>Before / After</span>
       </div>
       <a class="btn" href="concept-2/index.html"><span>Открыть концепцию II</span></a>
@@ -135,12 +135,12 @@
       <div class="sub">Люксовый флагман</div>
       <p>
         Максимальный уровень исполнения: стеклянная навигация-капсула, прелоадер, кастомный курсор,
-        магнитные кнопки, горизонтальная галерея залов завода. Палитра графит — вино — бронза,
+        магнитные кнопки, горизонтальная галерея залов завода. Палитра графит — фиолетовый — бронза,
         Cormorant Garamond в огромных кеглях. Полный набор из пятнадцати страниц,
         включая карьеру, партнёров и логистику.
       </p>
       <div class="tags">
-        <span>15 страниц</span><span>Графит + вино + бронза</span><span>Cormorant + Inter</span>
+        <span>15 страниц</span><span>Графит + фиолетовый + бронза</span><span>Cormorant + Inter</span>
         <span>Glassmorphism</span><span>Кастомный курсор</span><span>Микровзаимодействия</span>
       </div>
       <a class="btn" href="concept-3/index.html"><span>Открыть концепцию III</span></a>
@@ -178,7 +178,7 @@
         фильтры и сортировка. Между светлыми секциями — тёмные продуктовые блоки в духе BORK.
       </p>
       <div class="tags">
-        <span>6 страниц</span><span>Тёплый белый + вино</span><span>Inter + Cormorant</span>
+        <span>6 страниц</span><span>Тёплый белый + фиолетовый</span><span>Inter + Cormorant</span>
         <span>Рабочая корзина</span><span>Мега-меню</span><span>Карточка товара</span>
       </div>
       <a class="btn" href="concept-4/index.html"><span>Открыть концепцию IV</span></a>
