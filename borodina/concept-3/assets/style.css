@@ -157,8 +157,9 @@ p{ color:var(--cream-2); font-weight:250 }
   transition:border-color .6s var(--e), color .6s var(--e);
 }
 .pill-btn span{ position:relative; z-index:2 }
+.pill-btn{ background:var(--wine); border-color:var(--wine) }
 .pill-btn::before{
-  content:""; position:absolute; inset:0; background:var(--wine); border-radius:100px;
+  content:""; position:absolute; inset:0; background:var(--bronze); border-radius:100px;
   transform:scale(0); transition:transform .7s var(--eo);
 }
 .pill-btn:hover{ border-color:var(--wine) }

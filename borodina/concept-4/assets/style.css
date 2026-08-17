@@ -71,7 +71,7 @@ p{ color:var(--ink-2) }
 
 /* ---------- Верхняя плашка ---------- */
 .strip{
-  background:var(--ink); color:var(--paper); font-size:11px; letter-spacing:.1em;
+  background:var(--wine); color:var(--paper); font-size:11px; letter-spacing:.1em;
   text-align:center; padding:9px 16px; position:relative; z-index:60;
 }
 .strip a{ text-decoration:underline; text-underline-offset:3px }
@@ -139,15 +139,15 @@ p{ color:var(--ink-2) }
 .btn{
   display:inline-flex; align-items:center; justify-content:center; gap:10px;
   padding:16px 34px; font-size:11px; font-weight:500; letter-spacing:.18em; text-transform:uppercase;
-  border:1px solid var(--ink); background:var(--ink); color:var(--paper);
+  border:1px solid var(--wine); background:var(--wine); color:var(--paper);
   position:relative; overflow:hidden; transition:color .5s var(--e), border-color .5s var(--e);
 }
 .btn span{ position:relative; z-index:2 }
 .btn::before{ content:""; position:absolute; inset:0; background:var(--paper); transform:translateY(101%); transition:transform .6s var(--eo) }
 .btn:hover{ color:var(--ink) }
 .btn:hover::before{ transform:none }
-.btn.ghost{ background:transparent; color:var(--ink); border-color:var(--ink) }
-.btn.ghost::before{ background:var(--ink) }
+.btn.ghost{ background:transparent; color:var(--wine); border-color:var(--wine) }
+.btn.ghost::before{ background:var(--wine) }
 .btn.ghost:hover{ color:var(--paper) }
 .btn.light{ background:var(--paper); color:var(--ink); border-color:var(--paper) }
 .btn.light::before{ background:var(--wine) }

@@ -230,7 +230,7 @@ body.open .overlay-l a{ opacity:1; transform:none; }
 /* ---------- Кнопки ---------- */
 .b{
   display:inline-flex; align-items:center; gap:14px; padding:18px 36px;
-  border:1px solid rgba(237,230,218,.24); font-size:10px; font-weight:500;
+  border:1px solid rgba(156,111,201,.45); font-size:10px; font-weight:500;
   letter-spacing:.3em; text-transform:uppercase; position:relative; overflow:hidden;
   transition:color .6s var(--ease), border-color .6s var(--ease);
 }
