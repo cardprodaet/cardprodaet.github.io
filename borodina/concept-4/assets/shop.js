@@ -61,10 +61,10 @@ function cardHTML(p, delay = 0) {
       <img class="alt"  src="${IMG(p.b)}" alt="" loading="lazy">
     </a>
     <div class="flags">${p.tag ? `<span class="flag ${p.tag === 'Хит' ? 'wine' : p.tag === 'Новинка' ? 'dark' : ''}">${p.tag}</span>` : ''}${p.old ? '<span class="flag wine">−' + Math.round((1 - p.price / p.old) * 100) + ' %</span>' : ''}</div>
-    <button class="fav${isFav ? ' on' : ''}" data-fav="${p.id}" aria-label="В избранное">
+    <button class="fav${isFav ? ' on' : ''}" data-fav="${p.id}" aria-label="В избранное" type="button">
       <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.4A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.6C19 15.4 12 20 12 20z"/></svg>
     </button>
-    <button class="quick" data-add="${p.id}">В корзину</button>
+    <button class="quick" data-add="${p.id}" type="button">В корзину</button>
     <div class="card-b">
       <h3>${p.name}</h3>
       <div class="pr"><b>${fmt(p.price)}</b>${p.old ? `<s>${fmt(p.old)}</s>` : ''}<span class="xs">${p.unit}</span></div>
@@ -111,12 +111,12 @@ function cardHTML(p, delay = 0) {
           <h4>${p.name}</h4>
           <div class="xs">${p.unit}</div>
           <div class="qty">
-            <button data-q="-" data-id="${id}">−</button><span>${q}</span><button data-q="+" data-id="${id}">+</button>
+            <button data-q="-" data-id="${id}" type="button">−</button><span>${q}</span><button data-q="+" data-id="${id}" type="button">+</button>
           </div>
         </div>
         <div style="text-align:right">
           <div style="font-size:14px">${fmt(p.price * q)}</div>
-          <button class="rm" data-rm="${id}" style="margin-top:10px">Удалить</button>
+          <button class="rm" data-rm="${id}" style="margin-top:10px" type="button">Удалить</button>
         </div>
       </div>`;
     }).join('') : `<p class="mut sm" style="padding:40px 0; text-align:center">Корзина пуста.<br>Загляните в <a href="catalog.html" style="text-decoration:underline">каталог</a>.</p>`;

@@ -529,3 +529,18 @@ body.menu-open .menu-list a{ opacity:1; transform:none; }
   .reveal,.mask-up>*,.img-reveal img{ opacity:1 !important; transform:none !important; }
   .img-reveal::after{ display:none; }
 }
+
+/* ---------- Доступность: видимый фокус с клавиатуры ---------- */
+:focus-visible{
+  outline:2px solid #9C6FC9;
+  outline-offset:3px;
+  border-radius:2px;
+}
+:focus:not(:focus-visible){ outline:none }
+
+.skip-link{
+  position:absolute; left:-9999px; top:0; z-index:200;
+  background:#9C6FC9; color:#0A0A0B; padding:12px 20px;
+  font-size:13px; letter-spacing:.06em;
+}
+.skip-link:focus{ left:12px; top:12px }

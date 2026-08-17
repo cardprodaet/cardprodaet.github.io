@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@200;300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=2">
+<link rel="stylesheet" href="assets/style.css?v=3">
 <style>
   /* Развороты «журнальной» вёрстки */
   .spread{ display:grid; grid-template-columns:1fr 1fr; min-height:92svh; }
@@ -21,17 +21,29 @@
   .spread .facts b{ display:block; font-family:var(--serif); font-size:28px; font-weight:400; line-height:1 }
   @media(max-width:900px){ .spread{ grid-template-columns:1fr } .spread.rev .m{ order:0 } }
 </style>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Завод — Мясной дом Бородина">
+<meta property="og:description" content="Документальная прогулка по заводу: цеха, лаборатория, ветеринарный контроль, холодные склады и отгрузка.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1529241160658-a8a2a0d86620?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:url" content="https://cardprodaet.github.io/borodina/concept-2/factory.html">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2335164C'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23F5F2ED' text-anchor='middle'%3E%D0%91%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#050505">
 </head>
 <body>
+<a class="skip-link" href="#content">Перейти к содержимому</a>
 
 <div class="grain"></div>
 <div class="vignette"></div>
 <div id="site-nav"></div>
 
+<main id="content">
+
 <!-- Кинематографичный вход -->
 <section class="scene" id="top">
   <div class="scene-bg" data-px="0.09">
-    <img src="https://images.unsplash.com/photo-1764565686713-de4ace49dccd?auto=format&fit=crop&w=2400&q=85" alt="Завод ночью">
+    <img src="https://images.unsplash.com/photo-1764565686713-de4ace49dccd?auto=format&fit=crop&w=2400&q=85" alt="Завод ночью" loading="eager" fetchpriority="high" decoding="async">
   </div>
   <div class="scene-in wrap">
     <p class="chapter"><b>Часть II</b> &nbsp;·&nbsp; Завод</p>
@@ -57,7 +69,7 @@
 
 <!-- 01 · ВЕТЕРИНАРНЫЙ КОНТРОЛЬ -->
 <div class="spread">
-  <div class="m imr"><img src="https://images.unsplash.com/photo-1630959302661-0005f0bb0b1c?auto=format&fit=crop&w=1600&q=85" alt="Ветеринарный контроль при приёмке"></div>
+  <div class="m imr"><img src="https://images.unsplash.com/photo-1630959302661-0005f0bb0b1c?auto=format&fit=crop&w=1600&q=85" alt="Ветеринарный контроль при приёмке" loading="lazy" decoding="async"></div>
   <div class="txt">
     <p class="caps cop rv">04:40 · Кадр 01</p>
     <h2 class="md rv d1" style="margin:20px 0 22px">Ветеринарный контроль</h2>
@@ -73,7 +85,7 @@
 
 <!-- 02 · РАЗДЕЛКА -->
 <div class="spread rev">
-  <div class="m imr"><img src="https://images.unsplash.com/photo-1560166444-441876015a70?auto=format&fit=crop&w=1600&q=85" alt="Цех первичной разделки"></div>
+  <div class="m imr"><img src="https://images.unsplash.com/photo-1560166444-441876015a70?auto=format&fit=crop&w=1600&q=85" alt="Цех первичной разделки" loading="lazy" decoding="async"></div>
   <div class="txt">
     <p class="caps cop rv">06:15 · Кадр 02</p>
     <h2 class="md rv d1" style="margin:20px 0 22px">Разделка</h2>
@@ -89,7 +101,7 @@
 
 <!-- 03 · РАБОЧИЕ -->
 <div class="spread">
-  <div class="m imr"><img src="https://images.unsplash.com/photo-1708974140638-8554bc01690d?auto=format&fit=crop&w=1600&q=85" alt="Обвальщики за работой"></div>
+  <div class="m imr"><img src="https://images.unsplash.com/photo-1708974140638-8554bc01690d?auto=format&fit=crop&w=1600&q=85" alt="Обвальщики за работой" loading="lazy" decoding="async"></div>
   <div class="txt">
     <p class="caps cop rv">07:30 · Кадр 03</p>
     <h2 class="md rv d1" style="margin:20px 0 22px">Люди у стола</h2>
@@ -105,7 +117,7 @@
 
 <!-- 04 · РОБОТИЗИРОВАННАЯ ЛИНИЯ -->
 <div class="spread rev">
-  <div class="m imr"><img src="https://images.unsplash.com/photo-1762330018258-2cf9b8f80618?auto=format&fit=crop&w=1600&q=85" alt="Автоматизированная линия"></div>
+  <div class="m imr"><img src="https://images.unsplash.com/photo-1762330018258-2cf9b8f80618?auto=format&fit=crop&w=1600&q=85" alt="Автоматизированная линия" loading="lazy" decoding="async"></div>
   <div class="txt">
     <p class="caps cop rv">09:05 · Кадр 04</p>
     <h2 class="md rv d1" style="margin:20px 0 22px">Автоматика</h2>
@@ -122,7 +134,7 @@
 <!-- Полноэкранная пауза -->
 <section class="scene center">
   <div class="scene-bg" data-px="0.07">
-    <img src="https://images.unsplash.com/photo-1529241160658-a8a2a0d86620?auto=format&fit=crop&w=2400&q=85" alt="Камера созревания">
+    <img src="https://images.unsplash.com/photo-1529241160658-a8a2a0d86620?auto=format&fit=crop&w=2400&q=85" alt="Камера созревания" loading="eager" fetchpriority="high" decoding="async">
   </div>
   <div class="scene-in wrap" style="text-align:center">
     <p class="chapter rv" style="justify-content:center">11:00 · Камеры созревания</p>
@@ -136,7 +148,7 @@
 
 <!-- 05 · ЛАБОРАТОРИЯ -->
 <div class="spread" id="lab">
-  <div class="m imr"><img src="https://images.unsplash.com/photo-1566216867955-5b2e8c77e45f?auto=format&fit=crop&w=1600&q=85" alt="Микробиологический отдел"></div>
+  <div class="m imr"><img src="https://images.unsplash.com/photo-1566216867955-5b2e8c77e45f?auto=format&fit=crop&w=1600&q=85" alt="Микробиологический отдел" loading="lazy" decoding="async"></div>
   <div class="txt">
     <p class="caps cop rv">12:20 · Кадр 05</p>
     <h2 class="md rv d1" style="margin:20px 0 22px">Лаборатория</h2>
@@ -152,7 +164,7 @@
 
 <!-- 06 · КОНТРОЛЁРЫ -->
 <div class="spread rev">
-  <div class="m imr"><img src="https://images.unsplash.com/photo-1684259498900-afdea87b1a97?auto=format&fit=crop&w=1600&q=85" alt="Контролёр качества"></div>
+  <div class="m imr"><img src="https://images.unsplash.com/photo-1684259498900-afdea87b1a97?auto=format&fit=crop&w=1600&q=85" alt="Контролёр качества" loading="lazy" decoding="async"></div>
   <div class="txt">
     <p class="caps cop rv">14:00 · Кадр 06</p>
     <h2 class="md rv d1" style="margin:20px 0 22px">Контролёры</h2>
@@ -168,7 +180,7 @@
 
 <!-- 07 · ТЕРМООБРАБОТКА -->
 <div class="spread">
-  <div class="m imr"><img src="https://images.unsplash.com/photo-1598577789978-b87168a57b69?auto=format&fit=crop&w=1600&q=85" alt="Термообработка и копчение"></div>
+  <div class="m imr"><img src="https://images.unsplash.com/photo-1598577789978-b87168a57b69?auto=format&fit=crop&w=1600&q=85" alt="Термообработка и копчение" loading="lazy" decoding="async"></div>
   <div class="txt">
     <p class="caps cop rv">16:10 · Кадр 07</p>
     <h2 class="md rv d1" style="margin:20px 0 22px">Дым</h2>
@@ -184,7 +196,7 @@
 
 <!-- 08 · УПАКОВКА -->
 <div class="spread rev">
-  <div class="m imr"><img src="https://images.unsplash.com/photo-1624772398061-bbfa87ec6b5a?auto=format&fit=crop&w=1600&q=85" alt="Упаковка продукции"></div>
+  <div class="m imr"><img src="https://images.unsplash.com/photo-1624772398061-bbfa87ec6b5a?auto=format&fit=crop&w=1600&q=85" alt="Упаковка продукции" loading="lazy" decoding="async"></div>
   <div class="txt">
     <p class="caps cop rv">18:30 · Кадр 08</p>
     <h2 class="md rv d1" style="margin:20px 0 22px">Упаковка</h2>
@@ -200,7 +212,7 @@
 
 <!-- 09 · ХОЛОДНЫЙ СКЛАД -->
 <div class="spread">
-  <div class="m imr"><img src="https://images.unsplash.com/photo-1592228533283-d78f7c1cf453?auto=format&fit=crop&w=1600&q=85" alt="Склад-холодильник"></div>
+  <div class="m imr"><img src="https://images.unsplash.com/photo-1592228533283-d78f7c1cf453?auto=format&fit=crop&w=1600&q=85" alt="Склад-холодильник" loading="lazy" decoding="async"></div>
   <div class="txt">
     <p class="caps cop rv">20:00 · Кадр 09</p>
     <h2 class="md rv d1" style="margin:20px 0 22px">Холод</h2>
@@ -216,7 +228,7 @@
 
 <!-- 10 · ОТГРУЗКА -->
 <div class="spread rev">
-  <div class="m imr"><img src="https://images.unsplash.com/photo-1671656202170-d382ace43d3c?auto=format&fit=crop&w=1600&q=85" alt="Отгрузочный терминал"></div>
+  <div class="m imr"><img src="https://images.unsplash.com/photo-1671656202170-d382ace43d3c?auto=format&fit=crop&w=1600&q=85" alt="Отгрузочный терминал" loading="lazy" decoding="async"></div>
   <div class="txt">
     <p class="caps cop rv">22:15 · Кадр 10</p>
     <h2 class="md rv d1" style="margin:20px 0 22px">Отгрузка</h2>
@@ -232,7 +244,7 @@
 
 <!-- 11 · ДОСТАВКА -->
 <div class="spread">
-  <div class="m imr"><img src="https://images.unsplash.com/photo-1584048603508-4b31894439a9?auto=format&fit=crop&w=1600&q=85" alt="Витрина магазина"></div>
+  <div class="m imr"><img src="https://images.unsplash.com/photo-1584048603508-4b31894439a9?auto=format&fit=crop&w=1600&q=85" alt="Витрина магазина" loading="lazy" decoding="async"></div>
   <div class="txt">
     <p class="caps cop rv">23:40 · Кадр 11</p>
     <h2 class="md rv d1" style="margin:20px 0 22px">Полка</h2>
@@ -259,21 +271,21 @@
     </div>
 
     <div class="pmap rv d1">
-      <div class="shot on"><img src="https://images.unsplash.com/photo-1690983325551-b922137727be?auto=format&fit=crop&w=1800&q=85" alt="Зона приёмки"></div>
-      <div class="shot"><img src="https://images.unsplash.com/photo-1560166444-441876015a70?auto=format&fit=crop&w=1800&q=85" alt="Зона разделки"></div>
-      <div class="shot"><img src="https://images.unsplash.com/photo-1762330018258-2cf9b8f80618?auto=format&fit=crop&w=1800&q=85" alt="Зона формовки"></div>
-      <div class="shot"><img src="https://images.unsplash.com/photo-1529241160658-a8a2a0d86620?auto=format&fit=crop&w=1800&q=85" alt="Камеры созревания"></div>
-      <div class="shot"><img src="https://images.unsplash.com/photo-1658387575528-88b316c42371?auto=format&fit=crop&w=1800&q=85" alt="Лаборатория"></div>
-      <div class="shot"><img src="https://images.unsplash.com/photo-1592228533283-d78f7c1cf453?auto=format&fit=crop&w=1800&q=85" alt="Холодный склад"></div>
+      <div class="shot on"><img src="https://images.unsplash.com/photo-1690983325551-b922137727be?auto=format&fit=crop&w=1800&q=85" alt="Зона приёмки" loading="lazy" decoding="async"></div>
+      <div class="shot"><img src="https://images.unsplash.com/photo-1560166444-441876015a70?auto=format&fit=crop&w=1800&q=85" alt="Зона разделки" loading="lazy" decoding="async"></div>
+      <div class="shot"><img src="https://images.unsplash.com/photo-1762330018258-2cf9b8f80618?auto=format&fit=crop&w=1800&q=85" alt="Зона формовки" loading="lazy" decoding="async"></div>
+      <div class="shot"><img src="https://images.unsplash.com/photo-1529241160658-a8a2a0d86620?auto=format&fit=crop&w=1800&q=85" alt="Камеры созревания" loading="lazy" decoding="async"></div>
+      <div class="shot"><img src="https://images.unsplash.com/photo-1658387575528-88b316c42371?auto=format&fit=crop&w=1800&q=85" alt="Лаборатория" loading="lazy" decoding="async"></div>
+      <div class="shot"><img src="https://images.unsplash.com/photo-1592228533283-d78f7c1cf453?auto=format&fit=crop&w=1800&q=85" alt="Холодный склад" loading="lazy" decoding="async"></div>
 
       <div class="pmap-ui">
         <div class="pmap-zones">
-          <button class="on" data-info='{"zone":"Зона 01","title":"Приёмка и входной контроль","text":"Закрытый разгрузочный терминал с воздушной завесой. Ветеринарный врач и лаборант работают до постановки партии на приёмку.","meta":[["38","показателей"],["+4 °C","предел"],["24/7","режим"]]}'>Приёмка</button>
-          <button data-info='{"zone":"Зона 02","title":"Разделка и обвалка","text":"Ручная обвалка на охлаждённых столах. Мышечная ткань отделяется от жировой и соединительной вручную.","meta":[["64","рабочих места"],["+2 °C","цех"],["3","сорта жиловки"]]}'>Разделка</button>
-          <button data-info='{"zone":"Зона 03","title":"Куттерование и формовка","text":"Вакуумные куттеры с непрерывным контролем температуры фарша. Девять автоматических линий формовки.","meta":[["9","линий"],["0,3 °C","точность"],["вакуум","режим"]]}'>Формовка</button>
-          <button data-info='{"zone":"Зона 04","title":"Камеры созревания","text":"Четырнадцать климатических камер, каждая со своим режимом влажности, температуры и скорости воздуха.","meta":[["14","камер"],["420","суток макс."],["±0,3 °C","стабильность"]]}'>Созревание</button>
-          <button data-info='{"zone":"Зона 05","title":"Испытательная лаборатория","text":"Микробиология, физико-химия, гистология. Две смены, право остановить любую партию.","meta":[["2 400","испытаний/мес"],["46","методик"],["5 лет","архив"]]}'>Лаборатория</button>
-          <button data-info='{"zone":"Зона 06","title":"Склад-холодильник и отгрузка","text":"Раздельные контуры хранения, отгрузка через герметичные докшелтеры, телеметрия на каждой машине.","meta":[["900 т","хранение"],["62","рефрижератора"],["12 ч","до полки"]]}'>Склад</button>
+          <button class="on" data-info='{"zone":"Зона 01","title":"Приёмка и входной контроль","text":"Закрытый разгрузочный терминал с воздушной завесой. Ветеринарный врач и лаборант работают до постановки партии на приёмку.","meta":[["38","показателей"],["+4 °C","предел"],["24/7","режим"]]}' type="button">Приёмка</button>
+          <button data-info='{"zone":"Зона 02","title":"Разделка и обвалка","text":"Ручная обвалка на охлаждённых столах. Мышечная ткань отделяется от жировой и соединительной вручную.","meta":[["64","рабочих места"],["+2 °C","цех"],["3","сорта жиловки"]]}' type="button">Разделка</button>
+          <button data-info='{"zone":"Зона 03","title":"Куттерование и формовка","text":"Вакуумные куттеры с непрерывным контролем температуры фарша. Девять автоматических линий формовки.","meta":[["9","линий"],["0,3 °C","точность"],["вакуум","режим"]]}' type="button">Формовка</button>
+          <button data-info='{"zone":"Зона 04","title":"Камеры созревания","text":"Четырнадцать климатических камер, каждая со своим режимом влажности, температуры и скорости воздуха.","meta":[["14","камер"],["420","суток макс."],["±0,3 °C","стабильность"]]}' type="button">Созревание</button>
+          <button data-info='{"zone":"Зона 05","title":"Испытательная лаборатория","text":"Микробиология, физико-химия, гистология. Две смены, право остановить любую партию.","meta":[["2 400","испытаний/мес"],["46","методик"],["5 лет","архив"]]}' type="button">Лаборатория</button>
+          <button data-info='{"zone":"Зона 06","title":"Склад-холодильник и отгрузка","text":"Раздельные контуры хранения, отгрузка через герметичные докшелтеры, телеметрия на каждой машине.","meta":[["900 т","хранение"],["62","рефрижератора"],["12 ч","до полки"]]}' type="button">Склад</button>
         </div>
         <div class="pmap-info"></div>
       </div>
@@ -296,7 +308,7 @@
 <!-- Финал -->
 <section class="scene center">
   <div class="scene-bg" data-px="0.07">
-    <img src="https://images.unsplash.com/photo-1635340038191-96eea7fbd056?auto=format&fit=crop&w=2400&q=85" alt="Финальный кадр">
+    <img src="https://images.unsplash.com/photo-1635340038191-96eea7fbd056?auto=format&fit=crop&w=2400&q=85" alt="Финальный кадр" loading="eager" fetchpriority="high" decoding="async">
   </div>
   <div class="scene-in wrap" style="text-align:center">
     <h2 class="lg rv" style="max-width:20ch; margin-inline:auto">Приходите смотреть<br>своими глазами</h2>
@@ -310,9 +322,11 @@
   </div>
 </section>
 
+</main>
+
 <div id="site-foot"></div>
 
-<script src="assets/layout.js?v=2"></script>
-<script src="assets/app.js?v=2"></script>
+<script src="assets/layout.js?v=3"></script>
+<script src="assets/app.js?v=3"></script>
 </body>
 </html>

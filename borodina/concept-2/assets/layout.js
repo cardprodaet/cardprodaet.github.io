@@ -22,7 +22,7 @@ document.getElementById('site-nav').innerHTML = `
   ${mark}
   <div class="nav-r">
     <span class="tiny">Собственный завод · Подмосковье</span>
-    <button class="menu-btn" id="menuBtn">Оглавление<span class="bars"><i></i><i></i></span></button>
+    <button class="menu-btn" id="menuBtn" type="button">Оглавление<span class="bars"><i></i><i></i></span></button>
   </div>
 </nav>
 <div class="overlay">

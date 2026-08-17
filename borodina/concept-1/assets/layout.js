@@ -31,7 +31,7 @@ document.getElementById('site-header').innerHTML = `
   </nav>
   <div class="hdr-right">
     <a class="hdr-phone" href="tel:+74955824264">+7 (495) 582-42-64</a>
-    <button class="burger" id="burger" aria-label="Все разделы"><i></i><i></i></button>
+    <button class="burger" id="burger" aria-label="Все разделы" type="button"><i></i><i></i></button>
   </div>
 </header>
 <div class="menu" id="menu">

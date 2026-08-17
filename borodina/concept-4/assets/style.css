@@ -380,3 +380,18 @@ body.nav-open .mnav{ transform:none }
   *{ animation-duration:.01ms !important; transition-duration:.01ms !important }
   .rv{ opacity:1 !important; transform:none !important }
 }
+
+/* ---------- Доступность: видимый фокус с клавиатуры ---------- */
+:focus-visible{
+  outline:2px solid #35164C;
+  outline-offset:3px;
+  border-radius:2px;
+}
+:focus:not(:focus-visible){ outline:none }
+
+.skip-link{
+  position:absolute; left:-9999px; top:0; z-index:200;
+  background:#35164C; color:#F7F5F1; padding:12px 20px;
+  font-size:13px; letter-spacing:.06em;
+}
+.skip-link:focus{ left:12px; top:12px }

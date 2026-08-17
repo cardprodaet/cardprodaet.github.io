@@ -4,14 +4,27 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Каталог — Мясной дом Бородина</title>
+<meta name="description" content="Мясной дом Бородина — производство мясной гастрономии полного цикла в Подмосковье. Собственный завод, лаборатория, контроль качества.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;350;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=2">
+<link rel="stylesheet" href="assets/style.css?v=3">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Каталог — Мясной дом Бородина">
+<meta property="og:description" content="Мясной дом Бородина — производство мясной гастрономии полного цикла в Подмосковье. Собственный завод, лаборатория, контроль качества.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1529241160658-a8a2a0d86620?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:url" content="https://cardprodaet.github.io/borodina/concept-4/catalog.html">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2335164C'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23F5F2ED' text-anchor='middle'%3E%D0%91%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F7F5F1">
 </head>
 <body>
+<a class="skip-link" href="#content">Перейти к содержимому</a>
 
 <div id="layout-top"></div>
+
+<main id="content">
 
 <section class="wrap" style="padding-top:clamp(22px,3vw,44px)">
   <p class="xs"><a href="index.html">Главная</a> — Каталог</p>
@@ -27,12 +40,12 @@
   </div>
 
   <div class="toolbar">
-    <button class="chipf on" data-f="all">Все</button>
-    <button class="chipf" data-f="delic">Деликатесы</button>
-    <button class="chipf" data-f="kolb">Колбасы</button>
-    <button class="chipf" data-f="vet">Ветчины</button>
-    <button class="chipf" data-f="sos">Сосиски</button>
-    <button class="chipf" data-f="nar">Нарезки и наборы</button>
+    <button class="chipf on" data-f="all" type="button">Все</button>
+    <button class="chipf" data-f="delic" type="button">Деликатесы</button>
+    <button class="chipf" data-f="kolb" type="button">Колбасы</button>
+    <button class="chipf" data-f="vet" type="button">Ветчины</button>
+    <button class="chipf" data-f="sos" type="button">Сосиски</button>
+    <button class="chipf" data-f="nar" type="button">Нарезки и наборы</button>
     <div class="sortbox">
       <label for="sort">Сортировка</label>
       <select id="sort">
@@ -47,14 +60,14 @@
 <section class="sec wrap" style="padding-top:clamp(24px,3vw,44px)">
   <div class="row c4" data-grid="all"></div>
   <div style="margin-top:clamp(34px,4vw,60px); text-align:center">
-    <button class="btn ghost"><span>Показать ещё 150 позиций</span></button>
+    <button class="btn ghost" type="button"><span>Показать ещё 150 позиций</span></button>
   </div>
 </section>
 
 <!-- Тёмный блок -->
 <section class="dark-blk">
   <div class="split">
-    <div class="vis"><img src="https://images.unsplash.com/photo-1592228533283-d78f7c1cf453?auto=format&fit=crop&w=1600&q=85" alt="Холодный склад"></div>
+    <div class="vis"><img src="https://images.unsplash.com/photo-1592228533283-d78f7c1cf453?auto=format&fit=crop&w=1600&q=85" alt="Холодный склад" loading="lazy" decoding="async"></div>
     <div class="txt">
       <p class="ovl rv">Как мы храним и везём</p>
       <h2 class="d2 serif rv dl1" style="margin-top:14px">Холодовая цепь<br>без единого разрыва</h2>
@@ -83,9 +96,11 @@
   </div>
 </section>
 
+</main>
+
 <div id="layout-foot"></div>
 
-<script src="assets/layout.js?v=2"></script>
-<script src="assets/shop.js?v=2"></script>
+<script src="assets/layout.js?v=3"></script>
+<script src="assets/shop.js?v=3"></script>
 </body>
 </html>

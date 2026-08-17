@@ -486,3 +486,18 @@ body.menu .sheet-l a{ opacity:1; transform:none }
   .rv,.mk>*,.ir img{ opacity:1 !important; transform:none !important }
   .ir::after{ display:none }
 }
+
+/* ---------- Доступность: видимый фокус с клавиатуры ---------- */
+:focus-visible{
+  outline:2px solid #9C6FC9;
+  outline-offset:3px;
+  border-radius:2px;
+}
+:focus:not(:focus-visible){ outline:none }
+
+.skip-link{
+  position:absolute; left:-9999px; top:0; z-index:200;
+  background:#9C6FC9; color:#0F0F10; padding:12px 20px;
+  font-size:13px; letter-spacing:.06em;
+}
+.skip-link:focus{ left:12px; top:12px }

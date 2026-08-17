@@ -33,7 +33,7 @@ document.getElementById('nav-root').innerHTML = `
   </div>
   <div class="nav-r">
     <a class="pill-btn" href="wholesale.html"><span>Оптовикам</span></a>
-    <button class="burger" id="burger" aria-label="Все разделы"><i></i><i></i></button>
+    <button class="burger" id="burger" aria-label="Все разделы" type="button"><i></i><i></i></button>
   </div>
 </nav>
 

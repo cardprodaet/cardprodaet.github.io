@@ -4,10 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Рецепты и рекомендации шефов — Мясной дом Бородина</title>
+<meta name="description" content="Мясной дом Бородина — производство мясной гастрономии полного цикла в Подмосковье. Собственный завод, лаборатория, контроль качества.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=2">
+<link rel="stylesheet" href="assets/style.css?v=3">
 <style>
   .video-card{ position:relative; overflow:hidden; }
   .video-card img{ aspect-ratio:16/9; width:100%; object-fit:cover; transition:transform 1.5s var(--ease-out), filter 1s; filter:brightness(.72); }
@@ -30,14 +31,26 @@
   .ingr li span{ color:var(--steel); white-space:nowrap; }
   @media(max-width:900px){ .recipe-hero{ grid-template-columns:1fr; } }
 </style>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Рецепты и рекомендации шефов — Мясной дом Бородина">
+<meta property="og:description" content="Мясной дом Бородина — производство мясной гастрономии полного цикла в Подмосковье. Собственный завод, лаборатория, контроль качества.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1529241160658-a8a2a0d86620?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:url" content="https://cardprodaet.github.io/borodina/concept-1/recipes.html">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2335164C'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23F5F2ED' text-anchor='middle'%3E%D0%91%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0A0A0B">
 </head>
 <body>
+<a class="skip-link" href="#content">Перейти к содержимому</a>
 
 <div id="site-header"></div>
 
+<main id="content">
+
 <section class="page-hero">
   <div class="hero-media" data-px="0.1">
-    <img src="https://images.unsplash.com/photo-1663530761401-15eefb544889?auto=format&fit=crop&w=2400&q=85" alt="Шеф-повар за подачей">
+    <img src="https://images.unsplash.com/photo-1663530761401-15eefb544889?auto=format&fit=crop&w=2400&q=85" alt="Шеф-повар за подачей" loading="eager" fetchpriority="high" decoding="async">
   </div>
   <div class="hero-inner wrap">
     <div class="crumbs"><a href="index.html">Главная</a> — Рецепты</div>
@@ -60,7 +73,7 @@
   </div>
 
   <div class="recipe-hero">
-    <div class="media img-reveal"><img style="width:100%;height:100%;object-fit:cover;min-height:56vh" src="https://images.unsplash.com/photo-1686994562893-001a18e5bc43?auto=format&fit=crop&w=1600&q=85" alt="Ростбиф су-вид"></div>
+    <div class="media img-reveal"><img style="width:100%;height:100%;object-fit:cover;min-height:56vh" src="https://images.unsplash.com/photo-1686994562893-001a18e5bc43?auto=format&fit=crop&w=1600&q=85" alt="Ростбиф су-вид" loading="lazy" decoding="async"></div>
     <div class="txt">
       <div class="reveal" style="display:flex; gap:26px; flex-wrap:wrap; margin-bottom:34px">
         <div><div class="small muted">Время</div><div style="font-family:var(--serif); font-size:24px">6 часов</div></div>
@@ -97,11 +110,11 @@
 
     <div class="grid g2">
       <a class="video-card img-reveal reveal" href="#">
-        <img src="https://images.unsplash.com/photo-1577219492769-b63a779fac28?auto=format&fit=crop&w=1400&q=85" alt="Как правильно нарезать деликатесы">
+        <img src="https://images.unsplash.com/photo-1577219492769-b63a779fac28?auto=format&fit=crop&w=1400&q=85" alt="Как правильно нарезать деликатесы" loading="lazy" decoding="async">
         <span class="play-s"><i></i></span><span class="dur">07:24</span>
       </a>
       <a class="video-card img-reveal reveal d1" href="#">
-        <img src="https://images.unsplash.com/photo-1681270543584-8e541a1bb056?auto=format&fit=crop&w=1400&q=85" alt="Мясная доска: сборка и баланс">
+        <img src="https://images.unsplash.com/photo-1681270543584-8e541a1bb056?auto=format&fit=crop&w=1400&q=85" alt="Мясная доска: сборка и баланс" loading="lazy" decoding="async">
         <span class="play-s"><i></i></span><span class="dur">11:08</span>
       </a>
     </div>
@@ -122,41 +135,41 @@
 <section class="section">
   <div class="wrap">
     <div class="tabs reveal" style="margin-bottom:clamp(40px,5vh,64px)">
-      <button class="tab active">Все рецепты</button>
-      <button class="tab">Горячее</button>
-      <button class="tab">Закуски</button>
-      <button class="tab">Гриль</button>
-      <button class="tab">Для гостей</button>
+      <button class="tab active" type="button">Все рецепты</button>
+      <button class="tab" type="button">Горячее</button>
+      <button class="tab" type="button">Закуски</button>
+      <button class="tab" type="button">Гриль</button>
+      <button class="tab" type="button">Для гостей</button>
     </div>
 
     <div class="grid g3">
       <a class="prod reveal" href="#">
-        <div class="media img-reveal"><img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?auto=format&fit=crop&w=1000&q=85" alt="Стейк с обжаркой"></div>
+        <div class="media img-reveal"><img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?auto=format&fit=crop&w=1000&q=85" alt="Стейк с обжаркой" loading="lazy" decoding="async"></div>
         <div class="prod-b"><h3>Стейк на чугуне</h3><span class="price">25 мин</span></div>
         <div class="sub">Шеф Артём Волошин · «Обсерватория»</div>
       </a>
       <a class="prod reveal d1" href="#">
-        <div class="media img-reveal"><img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=1000&q=85" alt="Мясо с овощами"></div>
+        <div class="media img-reveal"><img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=1000&q=85" alt="Мясо с овощами" loading="lazy" decoding="async"></div>
         <div class="prod-b"><h3>Ветчина, запечённая с травами</h3><span class="price">1 ч 10 мин</span></div>
         <div class="sub">Домашняя классика</div>
       </a>
       <a class="prod reveal d2" href="#">
-        <div class="media img-reveal"><img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1460122109654-7e46ab4fc9b9?auto=format&fit=crop&w=1000&q=85" alt="Мясная доска"></div>
+        <div class="media img-reveal"><img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1460122109654-7e46ab4fc9b9?auto=format&fit=crop&w=1000&q=85" alt="Мясная доска" loading="lazy" decoding="async"></div>
         <div class="prod-b"><h3>Доска деликатесов на четверых</h3><span class="price">15 мин</span></div>
         <div class="sub">Закуска · подача для гостей</div>
       </a>
       <a class="prod reveal" href="#">
-        <div class="media img-reveal"><img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1766589152317-2bafe6f2923c?auto=format&fit=crop&w=1000&q=85" alt="Колбаски на гриле"></div>
+        <div class="media img-reveal"><img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1766589152317-2bafe6f2923c?auto=format&fit=crop&w=1000&q=85" alt="Колбаски на гриле" loading="lazy" decoding="async"></div>
         <div class="prod-b"><h3>Охотничьи на углях</h3><span class="price">20 мин</span></div>
         <div class="sub">Гриль · с горчичным соусом</div>
       </a>
       <a class="prod reveal d1" href="#">
-        <div class="media img-reveal"><img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1579366948929-444eb79881eb?auto=format&fit=crop&w=1000&q=85" alt="Подача с вином"></div>
+        <div class="media img-reveal"><img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1579366948929-444eb79881eb?auto=format&fit=crop&w=1000&q=85" alt="Подача с вином" loading="lazy" decoding="async"></div>
         <div class="prod-b"><h3>Хамон с грушей и пармезаном</h3><span class="price">10 мин</span></div>
         <div class="sub">Закуска · сомелье рекомендует</div>
       </a>
       <a class="prod reveal d2" href="#">
-        <div class="media img-reveal"><img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1676300185292-e23bb3db50fa?auto=format&fit=crop&w=1000&q=85" alt="Ужин"></div>
+        <div class="media img-reveal"><img style="aspect-ratio:4/5" src="https://images.unsplash.com/photo-1676300185292-e23bb3db50fa?auto=format&fit=crop&w=1000&q=85" alt="Ужин" loading="lazy" decoding="async"></div>
         <div class="prod-b"><h3>Ростбиф с корневым пюре</h3><span class="price">45 мин</span></div>
         <div class="sub">Горячее · ресторанная подача</div>
       </a>
@@ -166,7 +179,7 @@
 
 <!-- Шеф -->
 <section class="cine">
-  <img src="https://images.unsplash.com/photo-1488992783499-418eb1f62d08?auto=format&fit=crop&w=2400&q=85" alt="Шеф на кухне" data-px="0.09">
+  <img src="https://images.unsplash.com/photo-1488992783499-418eb1f62d08?auto=format&fit=crop&w=2400&q=85" alt="Шеф на кухне" data-px="0.09" loading="lazy" decoding="async">
   <div class="cine-txt wrap">
     <div style="align-self:center; max-width:52ch">
       <div class="quote reveal">
@@ -178,7 +191,7 @@
 </section>
 
 <section class="cta">
-  <img src="https://images.unsplash.com/photo-1598577789978-b87168a57b69?auto=format&fit=crop&w=2000&q=85" alt="" data-px="0.08">
+  <img src="https://images.unsplash.com/photo-1598577789978-b87168a57b69?auto=format&fit=crop&w=2000&q=85" alt="" data-px="0.08" loading="lazy" decoding="async">
   <div class="wrap">
     <h2 class="h1 reveal" style="max-width:20ch; margin-inline:auto">Соберите ужин<br>из нашего каталога</h2>
     <div class="reveal d2" style="margin-top:44px; display:flex; justify-content:center; gap:16px; flex-wrap:wrap">
@@ -188,8 +201,10 @@
   </div>
 </section>
 
+</main>
+
 <div id="site-footer"></div>
-<script src="assets/layout.js?v=2"></script>
-<script src="assets/app.js?v=2"></script>
+<script src="assets/layout.js?v=3"></script>
+<script src="assets/app.js?v=3"></script>
 </body>
 </html>

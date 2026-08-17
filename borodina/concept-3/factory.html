@@ -4,10 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Завод — Мясной дом Бородина</title>
+<meta name="description" content="Мясной дом Бородина — производство мясной гастрономии полного цикла в Подмосковье. Собственный завод, лаборатория, контроль качества.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=2">
+<link rel="stylesheet" href="assets/style.css?v=3">
 <style>
   .hall{ display:grid; grid-template-columns:1fr 1fr; min-height:86svh }
   .hall .m{ height:100% }
@@ -19,16 +20,28 @@
   .hall .sp b{ display:block; font-family:var(--serif); font-size:27px; font-weight:300; line-height:1 }
   @media(max-width:900px){ .hall{ grid-template-columns:1fr } .hall.rev .m{ order:0 } }
 </style>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Завод — Мясной дом Бородина">
+<meta property="og:description" content="Мясной дом Бородина — производство мясной гастрономии полного цикла в Подмосковье. Собственный завод, лаборатория, контроль качества.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1529241160658-a8a2a0d86620?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:url" content="https://cardprodaet.github.io/borodina/concept-3/factory.html">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2335164C'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23F5F2ED' text-anchor='middle'%3E%D0%91%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0F0F10">
 </head>
 <body>
+<a class="skip-link" href="#content">Перейти к содержимому</a>
 
 <div class="cur"></div><div class="cur-d"></div>
 <div id="nav-root"></div>
 
+<main id="content">
+
 <!-- Вход -->
 <section class="hero">
   <div class="hero-bg" data-px="0.09">
-    <img src="https://images.unsplash.com/photo-1764565686713-de4ace49dccd?auto=format&fit=crop&w=2400&q=88" alt="Завод ночью">
+    <img src="https://images.unsplash.com/photo-1764565686713-de4ace49dccd?auto=format&fit=crop&w=2400&q=88" alt="Завод ночью" loading="eager" fetchpriority="high" decoding="async">
   </div>
   <div class="hero-in wrap">
     <div class="crumb"><a href="index.html">Главная</a> — Завод</div>
@@ -55,8 +68,8 @@
 <section class="sec">
   <div class="wrap">
     <div class="vid ir rv">
-      <img src="https://images.unsplash.com/photo-1774887810190-5de1cc9cb06e?auto=format&fit=crop&w=2400&q=88" alt="Фильм о заводе">
-      <div class="vid-ui"><button class="play" aria-label="Смотреть фильм"></button></div>
+      <img src="https://images.unsplash.com/photo-1774887810190-5de1cc9cb06e?auto=format&fit=crop&w=2400&q=88" alt="Фильм о заводе" loading="lazy" decoding="async">
+      <div class="vid-ui"><button class="play" aria-label="Смотреть фильм" type="button"></button></div>
       <div class="vid-meta">
         <div><p class="caps">Съёмка с воздуха</p><p class="note" style="color:var(--cream)">Площадка Бородино</p></div>
         <div><p class="caps">Формат</p><p class="note" style="color:var(--cream)">4K · без монтажа</p></div>
@@ -68,7 +81,7 @@
 
 <!-- Залы -->
 <div class="hall">
-  <div class="m ir"><img src="https://images.unsplash.com/photo-1630959302661-0005f0bb0b1c?auto=format&fit=crop&w=1600&q=85" alt="Ветеринарный контроль"></div>
+  <div class="m ir"><img src="https://images.unsplash.com/photo-1630959302661-0005f0bb0b1c?auto=format&fit=crop&w=1600&q=85" alt="Ветеринарный контроль" loading="lazy" decoding="async"></div>
   <div class="txt">
     <p class="caps br rv">Зал 01 · 04:40</p>
     <h2 class="t-sm rv d1" style="margin:18px 0 20px">Ветеринарное отделение</h2>
@@ -83,7 +96,7 @@
 </div>
 
 <div class="hall rev">
-  <div class="m ir"><img src="https://images.unsplash.com/photo-1560166444-441876015a70?auto=format&fit=crop&w=1600&q=85" alt="Свежая разделка"></div>
+  <div class="m ir"><img src="https://images.unsplash.com/photo-1560166444-441876015a70?auto=format&fit=crop&w=1600&q=85" alt="Свежая разделка" loading="lazy" decoding="async"></div>
   <div class="txt">
     <p class="caps br rv">Зал 02 · 06:15</p>
     <h2 class="t-sm rv d1" style="margin:18px 0 20px">Разделка свежего мяса</h2>
@@ -98,7 +111,7 @@
 </div>
 
 <div class="hall">
-  <div class="m ir"><img src="https://images.unsplash.com/photo-1708974140638-8554bc01690d?auto=format&fit=crop&w=1600&q=85" alt="Точная обвалка"></div>
+  <div class="m ir"><img src="https://images.unsplash.com/photo-1708974140638-8554bc01690d?auto=format&fit=crop&w=1600&q=85" alt="Точная обвалка" loading="lazy" decoding="async"></div>
   <div class="txt">
     <p class="caps br rv">Зал 03 · 07:30</p>
     <h2 class="t-sm rv d1" style="margin:18px 0 20px">Точная обвалка</h2>
@@ -113,7 +126,7 @@
 </div>
 
 <div class="hall rev">
-  <div class="m ir"><img src="https://images.unsplash.com/photo-1762330018258-2cf9b8f80618?auto=format&fit=crop&w=1600&q=85" alt="Роботизированная линия"></div>
+  <div class="m ir"><img src="https://images.unsplash.com/photo-1762330018258-2cf9b8f80618?auto=format&fit=crop&w=1600&q=85" alt="Роботизированная линия" loading="lazy" decoding="async"></div>
   <div class="txt">
     <p class="caps br rv">Зал 04 · 09:05</p>
     <h2 class="t-sm rv d1" style="margin:18px 0 20px">Роботизированное производство</h2>
@@ -129,7 +142,7 @@
 
 <!-- Пауза -->
 <section class="band">
-  <img src="https://images.unsplash.com/photo-1529241160658-a8a2a0d86620?auto=format&fit=crop&w=2400&q=88" alt="Камеры созревания" data-px="0.08">
+  <img src="https://images.unsplash.com/photo-1529241160658-a8a2a0d86620?auto=format&fit=crop&w=2400&q=88" alt="Камеры созревания" data-px="0.08" loading="lazy" decoding="async">
   <div class="band-in wrap">
     <div style="max-width:48ch">
       <p class="caps br rv">Зал 05 · 11:00</p>
@@ -143,7 +156,7 @@
 </section>
 
 <div class="hall" id="lab">
-  <div class="m ir"><img src="https://images.unsplash.com/photo-1566216867955-5b2e8c77e45f?auto=format&fit=crop&w=1600&q=85" alt="Лаборатория качества"></div>
+  <div class="m ir"><img src="https://images.unsplash.com/photo-1566216867955-5b2e8c77e45f?auto=format&fit=crop&w=1600&q=85" alt="Лаборатория качества" loading="lazy" decoding="async"></div>
   <div class="txt">
     <p class="caps br rv">Зал 06 · 12:20</p>
     <h2 class="t-sm rv d1" style="margin:18px 0 20px">Лаборатория качества</h2>
@@ -158,7 +171,7 @@
 </div>
 
 <div class="hall rev">
-  <div class="m ir"><img src="https://images.unsplash.com/photo-1624772398061-bbfa87ec6b5a?auto=format&fit=crop&w=1600&q=85" alt="Упаковка"></div>
+  <div class="m ir"><img src="https://images.unsplash.com/photo-1624772398061-bbfa87ec6b5a?auto=format&fit=crop&w=1600&q=85" alt="Упаковка" loading="lazy" decoding="async"></div>
   <div class="txt">
     <p class="caps br rv">Зал 07 · 18:30</p>
     <h2 class="t-sm rv d1" style="margin:18px 0 20px">Упаковка</h2>
@@ -173,7 +186,7 @@
 </div>
 
 <div class="hall">
-  <div class="m ir"><img src="https://images.unsplash.com/photo-1592228533283-d78f7c1cf453?auto=format&fit=crop&w=1600&q=85" alt="Холодное хранение"></div>
+  <div class="m ir"><img src="https://images.unsplash.com/photo-1592228533283-d78f7c1cf453?auto=format&fit=crop&w=1600&q=85" alt="Холодное хранение" loading="lazy" decoding="async"></div>
   <div class="txt">
     <p class="caps br rv">Зал 08 · 20:00</p>
     <h2 class="t-sm rv d1" style="margin:18px 0 20px">Холодное хранение</h2>
@@ -188,7 +201,7 @@
 </div>
 
 <div class="hall rev">
-  <div class="m ir"><img src="https://images.unsplash.com/photo-1671656202170-d382ace43d3c?auto=format&fit=crop&w=1600&q=85" alt="Отгрузка и распределение"></div>
+  <div class="m ir"><img src="https://images.unsplash.com/photo-1671656202170-d382ace43d3c?auto=format&fit=crop&w=1600&q=85" alt="Отгрузка и распределение" loading="lazy" decoding="async"></div>
   <div class="txt">
     <p class="caps br rv">Зал 09 · 22:15</p>
     <h2 class="t-sm rv d1" style="margin:18px 0 20px">Отгрузка и распределение</h2>
@@ -220,18 +233,18 @@
     <p class="kicker rv">Фотохроника</p>
     <h2 class="t-lg rv d1" style="max-width:14ch">Как это выглядит<br>изнутри</h2>
     <div class="grid g3" style="margin-top:clamp(42px,6vh,78px)">
-      <div class="m ir r34"><img src="https://images.unsplash.com/photo-1651525670114-2b8117390b28?auto=format&fit=crop&w=900&q=85" alt="Смена в цехе"></div>
-      <div class="m ir r34" style="margin-top:clamp(18px,5vw,68px)"><img src="https://images.unsplash.com/photo-1617448570768-09ae7a069496?auto=format&fit=crop&w=900&q=85" alt="Технолог"></div>
-      <div class="m ir r34"><img src="https://images.unsplash.com/photo-1502333052765-1424f32cf5ca?auto=format&fit=crop&w=900&q=85" alt="Ручная работа"></div>
-      <div class="m ir r34" style="margin-top:clamp(18px,5vw,68px)"><img src="https://images.unsplash.com/photo-1684259498900-afdea87b1a97?auto=format&fit=crop&w=900&q=85" alt="Лаборант"></div>
-      <div class="m ir r34"><img src="https://images.unsplash.com/photo-1592686092916-672fa9e86866?auto=format&fit=crop&w=900&q=85" alt="Готовая продукция"></div>
-      <div class="m ir r34" style="margin-top:clamp(18px,5vw,68px)"><img src="https://images.unsplash.com/photo-1652211955967-99c892925469?auto=format&fit=crop&w=900&q=85" alt="Производственная линия"></div>
+      <div class="m ir r34"><img src="https://images.unsplash.com/photo-1651525670114-2b8117390b28?auto=format&fit=crop&w=900&q=85" alt="Смена в цехе" loading="lazy" decoding="async"></div>
+      <div class="m ir r34" style="margin-top:clamp(18px,5vw,68px)"><img src="https://images.unsplash.com/photo-1617448570768-09ae7a069496?auto=format&fit=crop&w=900&q=85" alt="Технолог" loading="lazy" decoding="async"></div>
+      <div class="m ir r34"><img src="https://images.unsplash.com/photo-1502333052765-1424f32cf5ca?auto=format&fit=crop&w=900&q=85" alt="Ручная работа" loading="lazy" decoding="async"></div>
+      <div class="m ir r34" style="margin-top:clamp(18px,5vw,68px)"><img src="https://images.unsplash.com/photo-1684259498900-afdea87b1a97?auto=format&fit=crop&w=900&q=85" alt="Лаборант" loading="lazy" decoding="async"></div>
+      <div class="m ir r34"><img src="https://images.unsplash.com/photo-1592686092916-672fa9e86866?auto=format&fit=crop&w=900&q=85" alt="Готовая продукция" loading="lazy" decoding="async"></div>
+      <div class="m ir r34" style="margin-top:clamp(18px,5vw,68px)"><img src="https://images.unsplash.com/photo-1652211955967-99c892925469?auto=format&fit=crop&w=900&q=85" alt="Производственная линия" loading="lazy" decoding="async"></div>
     </div>
   </div>
 </section>
 
 <section class="cta">
-  <img src="https://images.unsplash.com/photo-1652211955967-99c892925469?auto=format&fit=crop&w=2200&q=88" alt="" data-px="0.07">
+  <img src="https://images.unsplash.com/photo-1652211955967-99c892925469?auto=format&fit=crop&w=2200&q=88" alt="" data-px="0.07" loading="lazy" decoding="async">
   <div class="wrap">
     <p class="kicker mid plain rv">Открытое производство</p>
     <h2 class="t-lg rv d1" style="max-width:18ch; margin-inline:auto">Экскурсия<br>по заводу</h2>
@@ -245,8 +258,10 @@
   </div>
 </section>
 
+</main>
+
 <div id="foot-root"></div>
-<script src="assets/layout.js?v=2"></script>
-<script src="assets/app.js?v=2"></script>
+<script src="assets/layout.js?v=3"></script>
+<script src="assets/app.js?v=3"></script>
 </body>
 </html>

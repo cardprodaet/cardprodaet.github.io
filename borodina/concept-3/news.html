@@ -4,10 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Новости — Мясной дом Бородина</title>
+<meta name="description" content="Мясной дом Бородина — производство мясной гастрономии полного цикла в Подмосковье. Собственный завод, лаборатория, контроль качества.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=2">
+<link rel="stylesheet" href="assets/style.css?v=3">
 <style>
   .feat{ display:grid; grid-template-columns:1.25fr .75fr }
   .feat .txt{ background:var(--surface); padding:clamp(32px,5vw,84px); display:flex; flex-direction:column; justify-content:center }
@@ -19,15 +20,27 @@
   .prow .dt{ font-size:12px; color:var(--mute-2); text-align:right }
   @media(max-width:900px){ .feat{ grid-template-columns:1fr } .prow{ grid-template-columns:1fr; gap:6px } .prow .dt{ text-align:left } }
 </style>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Новости — Мясной дом Бородина">
+<meta property="og:description" content="Мясной дом Бородина — производство мясной гастрономии полного цикла в Подмосковье. Собственный завод, лаборатория, контроль качества.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1529241160658-a8a2a0d86620?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:url" content="https://cardprodaet.github.io/borodina/concept-3/news.html">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2335164C'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23F5F2ED' text-anchor='middle'%3E%D0%91%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0F0F10">
 </head>
 <body>
+<a class="skip-link" href="#content">Перейти к содержимому</a>
 
 <div class="cur"></div><div class="cur-d"></div>
 <div id="nav-root"></div>
 
+<main id="content">
+
 <section class="page-hero" style="min-height:58svh">
   <div class="hero-bg" data-px="0.1">
-    <img src="https://images.unsplash.com/photo-1648197752056-86e65cbfe0cb?auto=format&fit=crop&w=2400&q=88" alt="Хозяйство-партнёр">
+    <img src="https://images.unsplash.com/photo-1648197752056-86e65cbfe0cb?auto=format&fit=crop&w=2400&q=88" alt="Хозяйство-партнёр" loading="eager" fetchpriority="high" decoding="async">
   </div>
   <div class="hero-in wrap">
     <div class="crumb"><a href="index.html">Главная</a> — Новости</div>
@@ -39,7 +52,7 @@
 <section class="sec" style="padding-bottom:0">
   <div class="wrap"><p class="kicker rv">Главное</p></div>
   <div class="feat" style="margin-top:32px">
-    <div class="m ir"><img style="width:100%;height:100%;object-fit:cover;min-height:50svh" src="https://images.unsplash.com/photo-1566216867955-5b2e8c77e45f?auto=format&fit=crop&w=1600&q=85" alt="Аккредитация лаборатории"></div>
+    <div class="m ir"><img style="width:100%;height:100%;object-fit:cover;min-height:50svh" src="https://images.unsplash.com/photo-1566216867955-5b2e8c77e45f?auto=format&fit=crop&w=1600&q=85" alt="Аккредитация лаборатории" loading="lazy" decoding="async"></div>
     <div class="txt">
       <p class="caps br">20 июля 2026 · Производство</p>
       <h2 class="t-md rv" style="margin-top:18px">Лаборатория получила международную аккредитацию</h2>
@@ -56,38 +69,38 @@
 <section class="sec">
   <div class="wrap">
     <div class="tabs rv" style="margin-bottom:clamp(38px,5vh,60px)">
-      <button class="tab on">Все материалы</button><button class="tab">Новости</button>
-      <button class="tab">Производство</button><button class="tab">Культура еды</button><button class="tab">Люди</button>
+      <button class="tab on" type="button">Все материалы</button><button class="tab" type="button">Новости</button>
+      <button class="tab" type="button">Производство</button><button class="tab" type="button">Культура еды</button><button class="tab" type="button">Люди</button>
     </div>
 
     <div class="grid g3">
       <a class="card rv" href="#">
-        <div class="m ir"><img class="r32" src="https://images.unsplash.com/photo-1663530761401-15eefb544889?auto=format&fit=crop&w=1000&q=85" alt="Пресс-бранч"></div>
+        <div class="m ir"><img class="r32" src="https://images.unsplash.com/photo-1663530761401-15eefb544889?auto=format&fit=crop&w=1000&q=85" alt="Пресс-бранч" loading="lazy" decoding="async"></div>
         <div class="row"><h3>Пресс-бранч Novikov School</h3><span class="pr">3 авг 2026</span></div>
         <p class="sb">Снова стали партнёром «Школы Шефа: Кухня нового времени».</p>
       </a>
       <a class="card rv d1" href="#">
-        <div class="m ir"><img class="r32" src="https://images.unsplash.com/photo-1648197752056-86e65cbfe0cb?auto=format&fit=crop&w=1000&q=85" alt="Новое хозяйство"></div>
+        <div class="m ir"><img class="r32" src="https://images.unsplash.com/photo-1648197752056-86e65cbfe0cb?auto=format&fit=crop&w=1000&q=85" alt="Новое хозяйство" loading="lazy" decoding="async"></div>
         <div class="row"><h3>Новое хозяйство в Тульской области</h3><span class="pr">26 июн 2026</span></div>
         <p class="sb">Ещё 1 200 гектаров под наблюдением наших ветврачей.</p>
       </a>
       <a class="card rv d2" href="#">
-        <div class="m ir"><img class="r32" src="https://images.unsplash.com/photo-1529241160658-a8a2a0d86620?auto=format&fit=crop&w=1000&q=85" alt="Выдержка"></div>
+        <div class="m ir"><img class="r32" src="https://images.unsplash.com/photo-1529241160658-a8a2a0d86620?auto=format&fit=crop&w=1000&q=85" alt="Выдержка" loading="lazy" decoding="async"></div>
         <div class="row"><h3>Почему выдержка не терпит спешки</h3><span class="pr">14 июн 2026</span></div>
         <p class="sb">Что происходит с продуктом на 60-е и на 400-е сутки.</p>
       </a>
       <a class="card rv" href="#">
-        <div class="m ir"><img class="r32" src="https://images.unsplash.com/photo-1617448570768-09ae7a069496?auto=format&fit=crop&w=1000&q=85" alt="Люди завода"></div>
+        <div class="m ir"><img class="r32" src="https://images.unsplash.com/photo-1617448570768-09ae7a069496?auto=format&fit=crop&w=1000&q=85" alt="Люди завода" loading="lazy" decoding="async"></div>
         <div class="row"><h3>Одиннадцать лет у одной линии</h3><span class="pr">2 июн 2026</span></div>
         <p class="sb">История главного технолога, пришедшей стажёром в 2015 году.</p>
       </a>
       <a class="card rv d1" href="#">
-        <div class="m ir"><img class="r32" src="https://images.unsplash.com/photo-1592686092916-672fa9e86866?auto=format&fit=crop&w=1000&q=85" alt="Этикетка"></div>
+        <div class="m ir"><img class="r32" src="https://images.unsplash.com/photo-1592686092916-672fa9e86866?auto=format&fit=crop&w=1000&q=85" alt="Этикетка" loading="lazy" decoding="async"></div>
         <div class="row"><h3>Как читать состав на этикетке</h3><span class="pr">21 мая 2026</span></div>
         <p class="sb">Что скрывается за «мясным продуктом» и Е-индексами.</p>
       </a>
       <a class="card rv d2" href="#">
-        <div class="m ir"><img class="r32" src="https://images.unsplash.com/photo-1758646352078-dd1c83ef7027?auto=format&fit=crop&w=1000&q=85" alt="Новый магазин"></div>
+        <div class="m ir"><img class="r32" src="https://images.unsplash.com/photo-1758646352078-dd1c83ef7027?auto=format&fit=crop&w=1000&q=85" alt="Новый магазин" loading="lazy" decoding="async"></div>
         <div class="row"><h3>Открылся гастробутик на Патриарших</h3><span class="pr">8 мая 2026</span></div>
         <p class="sb">Первый магазин нового формата с нарезкой при госте.</p>
       </a>
@@ -112,7 +125,7 @@
 </section>
 
 <section class="cta">
-  <img src="https://images.unsplash.com/photo-1635340038191-96eea7fbd056?auto=format&fit=crop&w=2200&q=88" alt="" data-px="0.07">
+  <img src="https://images.unsplash.com/photo-1635340038191-96eea7fbd056?auto=format&fit=crop&w=2200&q=88" alt="" data-px="0.07" loading="lazy" decoding="async">
   <div class="wrap">
     <h2 class="t-lg rv" style="max-width:19ch; margin-inline:auto">Подпишитесь<br>на письма завода</h2>
     <p class="lead rv d2" style="margin:26px auto 0; text-align:center">Раз в месяц: новые позиции, рецепты шефов, материалы о производстве.</p>
@@ -124,8 +137,10 @@
   </div>
 </section>
 
+</main>
+
 <div id="foot-root"></div>
-<script src="assets/layout.js?v=2"></script>
-<script src="assets/app.js?v=2"></script>
+<script src="assets/layout.js?v=3"></script>
+<script src="assets/app.js?v=3"></script>
 </body>
 </html>

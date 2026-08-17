@@ -4,10 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Доставка, магазины и контакты — Мясной дом Бородина</title>
+<meta name="description" content="Мясной дом Бородина — производство мясной гастрономии полного цикла в Подмосковье. Собственный завод, лаборатория, контроль качества.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;350;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=2">
+<link rel="stylesheet" href="assets/style.css?v=3">
 <style>
   .zone{ display:grid; grid-template-columns:2fr 1.2fr 1.2fr 1fr; gap:clamp(12px,2vw,36px);
     padding:clamp(18px,2.2vw,30px) 0; border-bottom:1px solid var(--line); align-items:center }
@@ -23,10 +24,22 @@
   @keyframes pl{ to{ box-shadow:0 0 0 26px rgba(53,22,76,0) } }
   @media(max-width:900px){ .zone,.shop{ grid-template-columns:1fr; gap:6px } }
 </style>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Доставка, магазины и контакты — Мясной дом Бородина">
+<meta property="og:description" content="Мясной дом Бородина — производство мясной гастрономии полного цикла в Подмосковье. Собственный завод, лаборатория, контроль качества.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1529241160658-a8a2a0d86620?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:url" content="https://cardprodaet.github.io/borodina/concept-4/delivery.html">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2335164C'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23F5F2ED' text-anchor='middle'%3E%D0%91%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F7F5F1">
 </head>
 <body>
+<a class="skip-link" href="#content">Перейти к содержимому</a>
 
 <div id="layout-top"></div>
+
+<main id="content">
 
 <section class="wrap" style="padding-top:clamp(22px,3vw,44px)">
   <p class="xs"><a href="index.html">Главная</a> — Доставка и оплата</p>
@@ -68,7 +81,7 @@
 <!-- Тёмный блок: холодовая цепь -->
 <section class="dark-blk">
   <div class="split">
-    <div class="vis"><img src="https://images.unsplash.com/photo-1592228533283-d78f7c1cf453?auto=format&fit=crop&w=1600&q=85" alt="Холодный склад"></div>
+    <div class="vis"><img src="https://images.unsplash.com/photo-1592228533283-d78f7c1cf453?auto=format&fit=crop&w=1600&q=85" alt="Холодный склад" loading="lazy" decoding="async"></div>
     <div class="txt">
       <p class="ovl rv">Почему это важно</p>
       <h2 class="d2 serif rv dl1" style="margin-top:14px">Свежесть — это логистика,<br>а не надпись на этикетке</h2>
@@ -94,7 +107,7 @@
   </div>
 
   <div class="mapbox rv" style="margin-bottom:clamp(24px,3vw,44px)">
-    <img src="https://images.unsplash.com/photo-1671656202170-d382ace43d3c?auto=format&fit=crop&w=1800&q=85" alt="Карта магазинов">
+    <img src="https://images.unsplash.com/photo-1671656202170-d382ace43d3c?auto=format&fit=crop&w=1800&q=85" alt="Карта магазинов" loading="lazy" decoding="async">
     <span class="pin" style="left:31%; top:44%"></span>
     <span class="pin" style="left:47%; top:37%; animation-delay:.4s"></span>
     <span class="pin" style="left:58%; top:57%; animation-delay:.8s"></span>
@@ -114,7 +127,7 @@
   </div>
 
   <div style="margin-top:clamp(26px,3vw,44px); text-align:center">
-    <button class="btn ghost"><span>Показать все 34 адреса</span></button>
+    <button class="btn ghost" type="button"><span>Показать все 34 адреса</span></button>
   </div>
 </section>
 
@@ -124,22 +137,22 @@
     <div><p class="ovl rv">Вопросы</p><h2 class="d3 serif rv" style="margin-top:8px">Частые вопросы</h2></div>
     <div>
       <div class="acc-i open">
-        <button class="acc-h">Как сохраняется температура в пути?<i></i></button>
+        <button class="acc-h" type="button">Как сохраняется температура в пути?<i></i></button>
         <div class="acc-c" style="max-height:140px"><div><p class="sm">Курьер везёт в термоконтейнере с хладоэлементами,
         межгородская доставка — рефрижератором с непрерывной записью температурного графика.</p></div></div>
       </div>
       <div class="acc-i">
-        <button class="acc-h">Можно заказать нарезку под мероприятие?<i></i></button>
+        <button class="acc-h" type="button">Можно заказать нарезку под мероприятие?<i></i></button>
         <div class="acc-c"><div><p class="sm">Да, оформление за трое суток. Возможна нестандартная фасовка,
         подарочная упаковка и подбор ассортимента вместе с технологом.</p></div></div>
       </div>
       <div class="acc-i">
-        <button class="acc-h">Доставляете в другие регионы?<i></i></button>
+        <button class="acc-h" type="button">Доставляете в другие регионы?<i></i></button>
         <div class="acc-c"><div><p class="sm">Регулярная доставка — в пределах Московской области.
         В другие регионы работаем через дистрибьюторов с собственным холодным складом.</p></div></div>
       </div>
       <div class="acc-i">
-        <button class="acc-h">Есть бонусная программа?<i></i></button>
+        <button class="acc-h" type="button">Есть бонусная программа?<i></i></button>
         <div class="acc-c"><div><p class="sm">Да, 5 % от суммы покупки возвращается баллами,
         баллом можно оплатить до 30 % следующего заказа. Регистрация по номеру телефона на кассе.</p></div></div>
       </div>
@@ -174,7 +187,7 @@
 
 <!-- Промо -->
 <section class="promo wrap" style="min-height:min(56svh,440px)">
-  <img src="https://images.unsplash.com/photo-1695606452981-bd5e7dab4e6d?auto=format&fit=crop&w=2000&q=85" alt="Наборы">
+  <img src="https://images.unsplash.com/photo-1695606452981-bd5e7dab4e6d?auto=format&fit=crop&w=2000&q=85" alt="Наборы" loading="lazy" decoding="async">
   <div class="promo-in">
     <p class="ovl" style="color:rgba(255,255,255,.72)">Быстро и без раздумий</p>
     <h2 class="d2 serif rv" style="margin-top:12px; color:#fff">Наборы к столу<br>с доставкой сегодня</h2>
@@ -182,9 +195,11 @@
   </div>
 </section>
 
+</main>
+
 <div id="layout-foot"></div>
 
-<script src="assets/layout.js?v=2"></script>
-<script src="assets/shop.js?v=2"></script>
+<script src="assets/layout.js?v=3"></script>
+<script src="assets/shop.js?v=3"></script>
 </body>
 </html>
